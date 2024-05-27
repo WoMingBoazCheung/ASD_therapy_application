@@ -1,2 +1,34 @@
 # AI Assisted ASD Therapy Enhancement App
 
+## Note for Future Contributors
+
+All selected dependencies have undergone strict scrutiny in their content. 
+Significant priority is given to free and open source packages, and non web-dependent (offline) packages.
+
+
+## Virtual Environment Setup 
+
+This app uses a Python Virtual Environment (through virtualenv) with Python version 3.12.3.
+Note that the virtual environment itself is NOT included in the repository, and needs to be set up locally.
+To set up the virtual environment, run "virtualenv venv" (or "virtualenv [environment_name]", since "venv" here is just the name of the virtual environment here) with the virtualenv package installed via pip3 (make sure to check that the Python version is >= 3.12.3).
+To activate the virtual environment, run "source venv/bin/activate" in your terminal (UNIX-based OSes only);
+to deactivate it, simply run "deactivate".
+To delete the current virtual environment (e.g. for the purposes of setting up a new one), just remove the folder containing the virutal environment ("venv" in this example).
+
+
+## Dependency Installation
+
+The app (and each package & subpackage in it) currently has its dependencies stored in requirements.txt.
+To install all the dependencies in a virtual environment, run "pip3 install -r requirements.txt".
+
+### Notable Dependencies
+
+- virtualenv
+- pyannote.audio (https://github.com/pyannote/pyannote-audio?tab=readme-ov-file)
+- whisper_timestamped (https://github.com/linto-ai/whisper-timestamped?tab=readme-ov-file#example-output)
+
+## Helpful Materials
+
+- https://github.com/lablab-ai/Whisper-transcription_and_diarization-speaker-identification-/tree/main
+
+

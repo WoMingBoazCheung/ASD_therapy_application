@@ -1,7 +1,7 @@
 
 import whisper_timestamped as wsp
 
-WHISPER_MODEL = 'base'
+WHISPER_MODEL = 'tiny'
 WHISPER_DEVICE = 'cpu'
 
 
@@ -16,7 +16,7 @@ def transcribe_recording(file_path: str):
     audio = wsp.load_audio(file_path)
     model = wsp.load_model(WHISPER_MODEL, device=WHISPER_DEVICE)
 
-    # transcription is a JSON-like dictionary that needs to be parsed
+    # transcription is a JSON-like dictionary that needs to be parsed;
     # here we include default whisper parameters
     transcription = wsp.transcribe(model, audio,
                                    beam_size=5, best_of=5,
