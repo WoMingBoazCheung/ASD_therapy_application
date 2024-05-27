@@ -1,6 +1,11 @@
 
 from pyannote.audio import Pipeline
 
+# NOTE: In order to use Pyannote-Audio's pretrained diarization model,
+# we would have to go on the HuggingFace AI model marketplace and
+# agree to a set of terms and conditions and provide contact info,
+# even though the model itself is free. This might be considered
+# a bit of hindrance to the independence of the software.
 PYANNOTE_AUDIO_AUTH_TOKEN = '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'
 
 
@@ -8,7 +13,7 @@ def diarize_recording(file_path: str):
     """
     Performs diarization on the audio file given (.wav format preferred).
     Currently diarizes using a very basic pretrained model, but note that
-    we are able to use pyannote.audio to train our own model instead.
+    we are also able to use pyannote.audio to train our own model instead.
 
     @param file_path file path to recording
     @return list of tuples denoting audio segments extracted, in the form of
