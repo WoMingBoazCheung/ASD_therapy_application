@@ -24,6 +24,8 @@ def diarize_recording(file_path: str) -> list[tuple[int, int, str]]:
     @return list of tuples denoting audio segments extracted, in the form of
             (start time in ms, end time in ms, speaker name)
     """
+    # TODO: Error checking & handling
+
     pl = Pipeline.from_pretrained(DIARIZATION_MODEL_NAME,
                                   use_auth_token=PYANNOTE_AUDIO_AUTH_TOKEN)
     diarization = pl(file_path)

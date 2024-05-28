@@ -27,8 +27,13 @@ def transcribe_recording(file_path: str, model_name: str = 'base',
                     be the CPU or the GPU
     @return transcription result, which is a JSON-like dictionary
     """
+    # TODO: Error checking & handling
+
     audio = wsp.load_audio(file_path)
     model = wsp.load_model(model_name, device=device)
+    # TODO: In the future, the models should be decided by the user
+    # (e.g. transcription precision), and the device should be GPU whenever
+    # possible, and then CPU if no GPU device is available.
 
     # Transcription is a JSON-like dictionary that needs to be parsed.
     # (To use default whisper parameters, add the following parameters:
