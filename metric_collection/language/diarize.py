@@ -1,5 +1,6 @@
 
 from pyannote.audio import Pipeline
+from .helpers import to_ms
 
 # NOTE: In order to use Pyannote-Audio's pretrained diarization model,
 # we would have to go on the HuggingFace AI model marketplace and
@@ -9,13 +10,13 @@ from pyannote.audio import Pipeline
 PYANNOTE_AUDIO_AUTH_TOKEN = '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'
 
 
-def diarize_recording(file_path: str):
+def diarize_recording(file_path: str) -> list[tuple[int, int, str]]:
     """
-    Performs diarization on the audio file given (.wav format preferred).
+    Performs diarization on the audio file given (.wav format mandatory).
     Currently diarizes using a very basic pretrained model, but note that
     we are also able to use pyannote.audio to train our own model instead.
 
-    @param file_path file path to recording
+    @param file_path file path to recording (needs to be a .wav file)
     @return list of tuples denoting audio segments extracted, in the form of
             (start time in ms, end time in ms, speaker name)
     """
@@ -30,13 +31,4 @@ def diarize_recording(file_path: str):
         )
 
     # print(*dz_list[:10], sep='\n')
-
     return dz_list
-
-
-def to_ms(sec: float) -> int:
-    """
-    Helper function that converts a floating point second value to
-    its corresponding millisecond value as an integer.
-    """
-    return int(sec * 1000)

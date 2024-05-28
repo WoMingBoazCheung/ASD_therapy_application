@@ -1,15 +1,18 @@
 
 import whisper_timestamped as wsp
+import string
 
-WHISPER_MODEL = 'small'  # Available models: tiny, base, small, medium, large
-WHISPER_DEVICE = 'cpu'
+from .helpers import to_ms
+
+# WHISPER_MODEL = 'small'  # Available models: tiny, base, small, medium, large
+# WHISPER_DEVICE = 'cpu'
 
 
 def transcribe_recording(file_path: str, model_name: str = 'base',
                          device: str = 'cpu') -> dict:
     """
     Performs word-by-word transcription on the audio file given
-    (.wav preferred, but other formats like .m4a and .mp3 should also work).
+    (.wav format mandatory, because diazrization only works with .wav files).
 
     @param file_path : file path to recording (can be relative or absolute)
     @param model_name : name of the AI model to be used, built in ones are:
@@ -24,20 +27,47 @@ def transcribe_recording(file_path: str, model_name: str = 'base',
 
     # Transcription is a JSON-like dictionary that needs to be parsed.
     # (To use default whisper parameters, add the following parameters:
-    # beam_size=5, best_of=5, temperature=(0.0, 0.2, 0.4, 0.6, 0.8, 1.0))
+    #     beam_size=5, best_of=5, temperature=(0.0, 0.2, 0.4, 0.6, 0.8, 1.0))
     transcription = wsp.transcribe(model, audio)
 
     return transcription
 
 
-def parse_transcription(transcription: dict):
+def get_transcribed_text(transcription: dict) -> str:
     """
-    Parses the result of a whisper_timestamped transcription into something
-    that can be combined with the result of diarization to obtain a timeline
-    of who said which words at which times.
+    Parses the result of a whisper_timestamped transcription and returns
+    the full transcribed text as a single string (including punctuation).
 
-    @param
+    @param transcription : a transcription returned by transcribe_recording
+    @return the full transcribed text as a string
     """
 
-    # TODO
-    pass
+    return transcription['text'][1:]
+
+
+def get_timestamped_words(transcription: dict) -> list[tuple[int, int, str]]:
+    """
+    Parses the result of a whisper_timestamped transcription and returns
+    a list of all the individual words transcribed, in order, with timestamps
+    attached to each word.
+
+    @param transcription : a transcription returned by transcribe_recording
+    @return a list of tuples, each describing one transcribed word, like so:
+            (start time in ms, end time in ms, word)
+    """
+
+    segments = transcription['segments']
+
+    timestamped_words = []
+    for segment in segments:
+        words = segment['words']
+        for word in words:
+            # We must remove any punctuation attached, and make it lower-cased:
+            translation_table = str.maketrans('', '', string.punctuation)
+            word_pure = word['text'].translate(translation_table).lower()
+
+            timestamped_words.append(
+                (to_ms(word['start']), to_ms(word['end']), word_pure)
+            )
+
+    return timestamped_words

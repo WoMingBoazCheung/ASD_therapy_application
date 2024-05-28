@@ -14,7 +14,7 @@ This app uses a Python Virtual Environment (through `virtualenv`) with Python ve
 
 Note that the virtual environment itself is NOT included in the repository, and needs to be set up locally.
 
-To set up the virtual environment, run `virtualenv venv` (or `virtualenv [environment_name]`, since "venv" here is just the name of the virtual environment here) with the virtualenv package installed via pip3 (make sure to check that the Python version is >= 3.12.3).
+To set up the virtual environment, run `virtualenv venv` in the root directory of the project (i.e. where `main.py` is; or run `virtualenv [environment_name]`, since "venv" here is just the name of the virtual environment here) with the virtualenv package installed via pip3 (make sure to check that the Python version is >= 3.12.3).
 
 To activate the virtual environment, run `source venv/bin/activate` in your terminal (or `source [environment_name]/bin/activate`; works in UNIX-based OSes only).
 
