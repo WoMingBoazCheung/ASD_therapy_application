@@ -13,6 +13,8 @@ def transcribe_recording(file_path: str, model_name: str = 'base',
     """
     Performs word-by-word transcription on the audio file given
     (.wav format mandatory, because diazrization only works with .wav files).
+    Note that different models may have different hardware performance
+    requirements.
 
     @param file_path : file path to recording (can be relative or absolute)
     @param model_name : name of the AI model to be used, built in ones are:

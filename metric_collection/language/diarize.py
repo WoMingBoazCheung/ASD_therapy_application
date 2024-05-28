@@ -7,6 +7,7 @@ from .helpers import to_ms
 # agree to a set of terms and conditions and provide contact info,
 # even though the model itself is free. This might be considered
 # a bit of hindrance to the independence of the software.
+DIARIZATION_MODEL_NAME = 'pyannote/speaker-diarization-3.1'
 PYANNOTE_AUDIO_AUTH_TOKEN = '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'
 
 
@@ -20,7 +21,7 @@ def diarize_recording(file_path: str) -> list[tuple[int, int, str]]:
     @return list of tuples denoting audio segments extracted, in the form of
             (start time in ms, end time in ms, speaker name)
     """
-    pl = Pipeline.from_pretrained('pyannote/speaker-diarization-3.1',
+    pl = Pipeline.from_pretrained(DIARIZATION_MODEL_NAME,
                                   use_auth_token=PYANNOTE_AUDIO_AUTH_TOKEN)
     diarization = pl(file_path)
 
