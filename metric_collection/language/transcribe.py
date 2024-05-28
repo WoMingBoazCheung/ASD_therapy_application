@@ -1,3 +1,6 @@
+"""
+Functions for transcribing the audio recording of a therapy session.
+"""
 
 import whisper_timestamped as wsp
 import string

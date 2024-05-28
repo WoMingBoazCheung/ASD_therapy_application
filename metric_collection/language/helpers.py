@@ -1,3 +1,7 @@
+"""
+Various helper functions for functions within the current module.
+"""
+
 
 def to_ms(sec: float) -> int:
     """

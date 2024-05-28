@@ -1,3 +1,6 @@
+"""
+Functions for diarizing the audio recording of a therapy session.
+"""
 
 from pyannote.audio import Pipeline
 from .helpers import to_ms
