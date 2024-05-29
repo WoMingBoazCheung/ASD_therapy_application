@@ -5,12 +5,13 @@ Functions for transcribing the audio recording of a therapy session.
 import whisper_timestamped as wsp
 import string
 
-from .helpers import to_ms
+from .helpers import to_ms, timed
 
 # WHISPER_MODEL = 'small'  # Available models: tiny, base, small, medium, large
 # WHISPER_DEVICE = 'cpu'
 
 
+@timed
 def transcribe_recording(file_path: str, model_name: str = 'base',
                          device: str = 'cpu') -> dict:
     """
