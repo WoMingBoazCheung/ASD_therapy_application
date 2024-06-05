@@ -39,8 +39,8 @@ def preprocess_recording(file_path: str) -> \
 
     # TODO features:
     #   - auto patient identification (given # of patients perhaps)
-    #   - verbal interaction group identification
-    # ALSO TODO: Error handling!!! (for all the above steps + file path check)
+    #   - verbal interaction group identification (algorithm TBD)
+    # + error handling!!! (for all the above steps + file path check)
 
     return {
         'words': w_transcription_helper(diarization, timestamped_words),

@@ -6,7 +6,7 @@ the audio data of a therapy session.
 
 def m_language_complexity(p_transcription: dict) -> list[tuple[str, int]]:
     """
-    Obtain the language complexity metric from a proprocessed transcription.
+    Obtains the language complexity metric from a proprocessed transcription.
 
     @param p_transcription : a preprocessed transcription returned by
                              preprocess_recording()
@@ -32,7 +32,7 @@ def m_language_complexity(p_transcription: dict) -> list[tuple[str, int]]:
 
 def m_response_latency(p_transcription: dict):
     """
-    Obtain data on the response latency (or "inter-response time") during
+    Obtains data on the response latency (or "inter-response time") during
     reciprocal interactions between patient(s) and therapist(s).
     """
     pass
@@ -40,6 +40,6 @@ def m_response_latency(p_transcription: dict):
 
 def m_response_frequency(p_transcription: dict):
     """
-    Obtain the response frequency (or "social responsiveness") of patient(s).
+    Obtains the response frequency (or "social responsiveness") of patient(s).
     """
     pass
