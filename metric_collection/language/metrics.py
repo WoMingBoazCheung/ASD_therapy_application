@@ -15,7 +15,6 @@ def m_language_complexity(p_transcription: dict) -> list[tuple[str, int]]:
             spoken by a given speaker, which is a list of tuples:
             (speaker, number of unique words spoken by the speaker)
     """
-    # TODO: auto patient determination (or manually specify who's the patient)
 
     word_sets = {}  # speaker name -> set of unique words spoken by the speaker
     for word in p_transcription['words']:
