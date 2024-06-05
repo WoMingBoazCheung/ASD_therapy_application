@@ -5,46 +5,117 @@ different metrics can be obtained.
 """
 
 from .diarize import diarize_recording
-from .transcribe import transcribe_recording, get_timestamped_words
+from .transcribe import transcribe_recording, get_timestamped_words, \
+                        get_timestamped_segments
 
 
-def preprocess_recording(file_path: str) -> list[tuple[int, int, str, str]]:
+def preprocess_recording(file_path: str) -> \
+        dict[str, list[tuple[int, int, str, str]]]:
     """
-    Preprocesses the audio recording of a therapy session into
-    a word-by-word diarized transcription for metric extrapolation.
+    Preprocesses the audio recording of a therapy session into:
+      - a word-by-word diarized transcription
+      - a segment-by-segment diarized transcription
+    for metric extrapolation.
 
     @param file_path : file path to recording (can be relative or absolute)
                        also must be of .wav format, since diarization library
                        only supports .wav files
-    @return a list of tuples, each describing one transcribed word, like so:
-            (start time in ms, end time in ms, word, speaker)
+    @return a dicitonary containing the following data:
+            'words': a list of tuples, each describing one transcribed word:
+                (start time in ms, end time in ms, word, speaker)
+            'segments': a list of tuples, each describing one segment (which
+                        can be a full sentence, or part of a sentence):
+                (start time in ms, end time in ms, segement text, speaker)
     """
 
-    diarized_segments = diarize_recording(file_path)
+    diarization = diarize_recording(file_path)
 
-    # TODO: The user should be able to choose the model used (and thus the
-    # precision of the transcription) in the future.
+    # NOTE: Later on, the user should be able to choose the model used
+    # (and thus the precision of the transcription) in the future.
     transcription = transcribe_recording(file_path)
-    timestamped_words = get_timestamped_words(transcription)
 
+    timestamped_words = get_timestamped_words(transcription)
+    timestamped_segments = get_timestamped_segments(transcription)
+
+    # TODO features:
+    #   - auto patient identification (given # of patients perhaps)
+    #   - verbal interaction group identification
     # ALSO TODO: Error handling!!! (for all the above steps + file path check)
 
-    diarized_transcription = []
+    return {
+        'words': w_transcription_helper(diarization, timestamped_words),
+        'segments': s_transcription_helper(diarization, timestamped_segments),
+    }
+
+
+def w_transcription_helper(diarization, timestamped_words):
+    """
+    Helper function that returns a word-by-word diarized transcription,
+    given timestamped words and the result of diarization.
+    To be used by preprocess_recording only!
+    """
+    word_transcription = []
+
     for word in timestamped_words:
         word_start = word[0]
         word_end = word[1]
         word_text = word[2]
 
-        for segment in diarized_segments:
-            segment_start = segment[0]
-            segment_end = segment[1]
-            segment_speaker = segment[2]
+        for d_segment in diarization:
+            d_start = d_segment[0]
+            d_end = d_segment[1]
+            d_speaker = d_segment[2]
 
-            # Criterion: the segment and the word are not completely disjoint
-            if not (segment_end < word_start or segment_start > word_end):
-                diarized_transcription.append(
-                    (word_start, word_end, word_text, segment_speaker)
+            # Criterion: the d_segment and the word are not completely disjoint
+            if not (d_end < word_start or d_start > word_end):
+                word_transcription.append(
+                    (word_start, word_end, word_text, d_speaker)
                 )
                 break  # greedy approach, may need fine-tuning
 
-    return diarized_transcription
+    return word_transcription
+
+
+def s_transcription_helper(diarization, timestamped_segments):
+    """
+    Helper function that returns a segment-by-segment diarized transcription,
+    given timestamped segments and the result of diarization.
+    To be used by preprocess_recording only!
+    """
+    segment_transcription = []
+
+    for segment in timestamped_segments:
+        segment_start = segment[0]
+        segment_end = segment[1]
+        segment_text = segment[2]
+
+        # The idea is to see which speaker is most likely to be speaking during
+        # a given segment by accumulating speaking time from the diarization
+        # results.
+        potential_speakers = {}  # speaker -> total overlap length
+
+        for d_segment in diarization:
+            d_start = d_segment[0]
+            d_end = d_segment[1]
+            d_speaker = d_segment[2]
+
+            # If the two segments are disjoint, then skip:
+            if d_start > segment_end or d_end < segment_start:
+                continue
+
+            # If there is overlap, then record / accumulate the length of the
+            # overlap for the given d_speaker:
+            overlap_len = min(segment_end, d_end) - max(segment_start, d_start)
+
+            if d_speaker not in potential_speakers:
+                potential_speakers[d_speaker] = overlap_len
+            else:
+                potential_speakers[d_speaker] += overlap_len
+
+        speaker = list(sorted(potential_speakers.items(),
+                              key=lambda e: e[1], reverse=True))[0][0]
+        segment_transcription.append(
+            (segment_start, segment_end, segment_text, speaker)
+        )
+
+    return segment_transcription

@@ -11,8 +11,9 @@ from .helpers import to_ms, timed
 # WHISPER_DEVICE = 'cpu'
 
 
+# NOTE: Default model here is arbitrary.
 @timed
-def transcribe_recording(file_path: str, model_name: str = 'base',
+def transcribe_recording(file_path: str, model_name: str = 'medium',
                          device: str = 'cpu') -> dict:
     """
     Performs word-by-word transcription on the audio file given
@@ -82,3 +83,28 @@ def get_timestamped_words(transcription: dict) -> list[tuple[int, int, str]]:
             )
 
     return timestamped_words
+
+
+def get_timestamped_segments(transcription: dict) \
+        -> list[tuple[int, int, str]]:
+    """
+    Parses the result of a whisper_timestamped transcription and returns
+    a list of all the segments (may or may not be full sentences) transcribed,
+    in order, with timestamps attached to each segment.
+
+    @param transcription : a transcription returned by transcribe_recording
+    @return a list of tuples, each describing one transcribed word, like so:
+            (start time in ms, end time in ms, segment)
+    """
+    segments = transcription['segments']
+
+    timestamped_segments = []
+    for segment in segments:
+        # Removing the extra space character at the front:
+        text_pure = segment['text'][1:]
+
+        timestamped_segments.append(
+            (to_ms(segment['start']), to_ms(segment['end']), text_pure)
+        )
+
+    return timestamped_segments
