@@ -15,27 +15,31 @@ PYANNOTE_AUDIO_AUTH_TOKEN = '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'
 
 
 @timed
-def diarize_recording(file_path: str) -> list[tuple[int, int, str]]:
+def diarize_recording(file_path: str) -> \
+        tuple[list[tuple[int, int, str]], int]:
     """
     Performs diarization on the audio file given (.wav format mandatory).
     Currently diarizes using a very basic pretrained model, but note that
     we are also able to use pyannote.audio to train our own model instead.
 
     @param file_path file path to recording (needs to be a .wav file)
-    @return list of tuples denoting audio segments extracted, in the form of
-            (start time in ms, end time in ms, speaker name)
+    @return a tuple containing:
+            list of tuples denoting audio segments extracted, in the form of:
+                (start time in ms, end time in ms, speaker name)
+            and the total number of speakers detected
     """
-    # TODO: Error checking & handling
-
     pl = Pipeline.from_pretrained(DIARIZATION_MODEL_NAME,
                                   use_auth_token=PYANNOTE_AUDIO_AUTH_TOKEN)
     diarization = pl(file_path)
 
     dz_list = []
+    speakers = set()  # used for accumulating the total number of speakers
+
     for turn, _, speaker in diarization.itertracks(yield_label=True):
         dz_list.append(
             (to_ms(turn.start), to_ms(turn.end), speaker)
         )
+        speakers.add(speaker)
 
     # print(*dz_list[:10], sep='\n')
-    return dz_list
+    return dz_list, len(speakers)

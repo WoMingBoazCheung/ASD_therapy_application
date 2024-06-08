@@ -26,9 +26,9 @@ def preprocess_recording(file_path: str) -> \
             'segments': a list of tuples, each describing one segment (which
                         can be a full sentence, or part of a sentence):
                 (start time in ms, end time in ms, segement text, speaker)
+            'num_speakers': the total number of speakers in the recording
     """
-
-    diarization = diarize_recording(file_path)
+    diarization, num_speakers = diarize_recording(file_path)
 
     # NOTE: Later on, the user should be able to choose the model used
     # (and thus the precision of the transcription) in the future.
@@ -45,6 +45,7 @@ def preprocess_recording(file_path: str) -> \
     return {
         'words': w_transcription_helper(diarization, timestamped_words),
         'segments': s_transcription_helper(diarization, timestamped_segments),
+        'num_speakers': num_speakers,
     }
 
 

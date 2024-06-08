@@ -29,8 +29,6 @@ def transcribe_recording(file_path: str, model_name: str = 'medium',
                     be the CPU or the GPU
     @return transcription result, which is a JSON-like dictionary
     """
-    # TODO: Error checking & handling
-
     audio = wsp.load_audio(file_path)
     model = wsp.load_model(model_name, device=device)
     # TODO: In the future, the models should be decided by the user
