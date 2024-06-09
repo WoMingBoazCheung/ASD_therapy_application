@@ -47,12 +47,15 @@ def visualize_preprocessing(file_path: str):
     # NOTE: Need to do custom visualization later in production.
     offsets = [2 * (x + 1) for x in range(num_speakers)]  # offsets for graph
 
+    colors = ['C' + str(x) for x in speaker_ids.values()]
+
     fig, axs = plt.subplots(2, 1)
 
     axs[0].eventplot(word_start_times,
-                     lineoffsets=offsets)  # , linewidths=word_durations)
+                     lineoffsets=offsets, colors=colors)
 
+    # TODO: fix event lengths to encompass entire segments
     axs[1].eventplot(segment_start_times,
-                     lineoffsets=offsets)  # , linewidths=segment_durations)
+                     lineoffsets=offsets, colors=colors)
 
     plt.show()
