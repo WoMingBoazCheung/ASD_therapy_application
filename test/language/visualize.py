@@ -9,18 +9,50 @@ from metric_collection.language.preprocessing import preprocess_recording
 
 def visualize_preprocessing(file_path: str):
     """
-    Visualizes the result of preprocessing a recording with matplotlib.
+    Preprocesses a recording and visualizes the result with matplotlib.
     """
     p_result = preprocess_recording(file_path)
 
     num_speakers = p_result['num_speakers']
+    p_speakers = p_result['speakers']
     p_words = p_result['words']
-    # p_segments = p_result['segments']
+    p_segments = p_result['segments']
 
-    # words = []
+    # Step 0: Map each speaker to an interger ID starting at 0.
+    # This is critical for steps 1 and 2 below.
+    curr_id = 0
+    speaker_ids = {}
+    for speaker in p_speakers:
+        if speaker not in speaker_ids:  # speaker's name
+            speaker_ids[speaker] = curr_id
+            curr_id += 1
 
-    fig, ax = plt.subplot()  # subplots(2, 1) for later
-    ax.eventplot()
-    # ax.set(...)
+    # Step 1: Organize the words transcribed, by speaker, where each speaker
+    # has their own list of word start times and durations packed into 2 lists
+    # of lists.
+    word_start_times = [[] for _ in range(num_speakers)]
+    word_durations = [[] for _ in range(num_speakers)]
+    for entry in p_words:
+        word_start_times[speaker_ids[entry[3]]].append(entry[0])
+        word_durations[speaker_ids[entry[3]]].append(entry[1] - entry[0])
+
+    # Step 2: Organize the segments transcribed, by speaker, with lengths.
+    segment_start_times = [[] for _ in range(num_speakers)]
+    segment_durations = [[] for _ in range(num_speakers)]
+    for entry in p_segments:
+        segment_start_times[speaker_ids[entry[3]]].append(entry[0])
+        segment_durations[speaker_ids[entry[3]]].append(entry[1] - entry[0])
+
+    # Step 3: Transform the data into a graph.
+    # NOTE: Need to do custom visualization later in production.
+    offsets = [2 * (x + 1) for x in range(num_speakers)]  # offsets for graph
+
+    fig, axs = plt.subplots(2, 1)
+
+    axs[0].eventplot(word_start_times,
+                     lineoffsets=offsets)  # , linewidths=word_durations)
+
+    axs[1].eventplot(segment_start_times,
+                     lineoffsets=offsets)  # , linewidths=segment_durations)
 
     plt.show()

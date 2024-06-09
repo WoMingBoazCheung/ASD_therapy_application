@@ -9,8 +9,7 @@ from .transcribe import transcribe_recording, get_timestamped_words, \
                         get_timestamped_segments
 
 
-def preprocess_recording(file_path: str) -> \
-        dict[str, list[tuple[int, int, str, str]]]:
+def preprocess_recording(file_path: str) -> dict:
     """
     Preprocesses the audio recording of a therapy session into:
       - a word-by-word diarized transcription
@@ -21,14 +20,15 @@ def preprocess_recording(file_path: str) -> \
                        also must be of .wav format, since diarization library
                        only supports .wav files
     @return a dicitonary containing the following data:
-            'words': a list of tuples, each describing one transcribed word:
+            - 'words': a list of tuples, each describing one transcribed word:
                 (start time in ms, end time in ms, word, speaker)
-            'segments': a list of tuples, each describing one segment (which
+            - 'segments': a list of tuples, each describing one segment (which
                         can be a full sentence, or part of a sentence):
                 (start time in ms, end time in ms, segement text, speaker)
-            'num_speakers': the total number of speakers in the recording
+            - 'num_speakers': the total number of speakers in the recording
+            - 'speakers': a set of speakers detected during diarization
     """
-    diarization, num_speakers = diarize_recording(file_path)
+    diarization, num_speakers, speakers = diarize_recording(file_path)
 
     # NOTE: Later on, the user should be able to choose the model used
     # (and thus the precision of the transcription) in the future.
@@ -46,6 +46,7 @@ def preprocess_recording(file_path: str) -> \
         'words': w_transcription_helper(diarization, timestamped_words),
         'segments': s_transcription_helper(diarization, timestamped_segments),
         'num_speakers': num_speakers,
+        'speakers': speakers,
     }
 
 
@@ -112,6 +113,10 @@ def s_transcription_helper(diarization, timestamped_segments):
                 potential_speakers[d_speaker] = overlap_len
             else:
                 potential_speakers[d_speaker] += overlap_len
+
+        # (rare case where the transcribed sections has no speaker assigned?)
+        if len(potential_speakers) == 0:
+            continue
 
         speaker = list(sorted(potential_speakers.items(),
                               key=lambda e: e[1], reverse=True))[0][0]

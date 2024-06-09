@@ -16,7 +16,7 @@ PYANNOTE_AUDIO_AUTH_TOKEN = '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'
 
 @timed
 def diarize_recording(file_path: str) -> \
-        tuple[list[tuple[int, int, str]], int]:
+        tuple[list[tuple[int, int, str]], int, set[str]]:
     """
     Performs diarization on the audio file given (.wav format mandatory).
     Currently diarizes using a very basic pretrained model, but note that
@@ -24,9 +24,10 @@ def diarize_recording(file_path: str) -> \
 
     @param file_path file path to recording (needs to be a .wav file)
     @return a tuple containing:
-            list of tuples denoting audio segments extracted, in the form of:
+            - list of tuples denoting audio segments extracted, in the form of:
                 (start time in ms, end time in ms, speaker name)
-            and the total number of speakers detected
+            - the total number of speakers detected
+            - the set of speakers detected (names)
     """
     pl = Pipeline.from_pretrained(DIARIZATION_MODEL_NAME,
                                   use_auth_token=PYANNOTE_AUDIO_AUTH_TOKEN)
@@ -42,4 +43,4 @@ def diarize_recording(file_path: str) -> \
         speakers.add(speaker)
 
     # print(*dz_list[:10], sep='\n')
-    return dz_list, len(speakers)
+    return dz_list, len(speakers), speakers
