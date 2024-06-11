@@ -4,13 +4,15 @@ of a therapy session, for testing purposes.
 """
 
 import matplotlib.pyplot as plt
-from metric_collection.language.preprocessing import preprocess_recording
+from metric_collection.language.preprocessing import preprocess_recording, \
+                                                     PResults
 
 
 def visualize_preprocessing(file_path: str, therapist_inputs: list[str],
-                            num_participants: int) -> None:
+                            num_participants: int) -> PResults:
     """
     Preprocesses a recording and visualizes the result with matplotlib.
+    Also returns the result of preprocessing.
     """
     p_result = preprocess_recording(file_path, therapist_inputs,
                                     num_participants)
@@ -64,3 +66,5 @@ def visualize_preprocessing(file_path: str, therapist_inputs: list[str],
     ax.eventplot(word_start_times, lineoffsets=offsets, colors=colors)
 
     plt.show()
+
+    return p_result

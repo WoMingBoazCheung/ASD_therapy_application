@@ -14,6 +14,22 @@ def to_ms(sec: float) -> int:
     return int(sec * 1000)
 
 
+def to_sec(ms: int) -> int:
+    """
+    Helper function that converts an integer millisecond value to
+    its corresponding rounded second value as an integer.
+    """
+    return int(round(ms / 1000.0))
+
+
+def to_hour(sec: int) -> float:
+    """
+    Helper function that converts an integer second value to
+    its corresponding hour value as an float.
+    """
+    return float(sec) / 3600.0
+
+
 def timed(func):
     """
     Decorator for timing a function when run, displaying the time it took.

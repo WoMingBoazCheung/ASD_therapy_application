@@ -10,6 +10,7 @@ from .diarize import diarize_recording, Diarization, Speakers
 from .transcribe import transcribe_recording, \
                         get_timestamped_words, get_timestamped_segments, \
                         TWords, TSegments
+from .helpers import to_sec
 
 type DWords = list[tuple[int, int, str, str]]     # diarized words
 type DSegments = list[tuple[int, int, str, str]]  # diarized segments
@@ -47,6 +48,7 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
             - 'speakers': a set of speakers detected during diarization
             - 'therapists': a set of all therapists inferred
             - 'patients': a set of all the patients inferred
+            - 'session_time': total time of session in seconds (not ms)
     """
     # TODO: error handling!!! (for all steps below + file validity check)
 
@@ -58,6 +60,7 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     # Step 2: Process session recording, attaching therapist inputs at the
     # front to make a new file for the diarization algorithm to use
     session_recording = AudioSegment.from_wav(file_path)
+    session_length = len(session_recording)  # session total time (ms)
 
     stiched_audio = AudioSegment.empty()
     for clip in therapist_clips:
@@ -116,6 +119,7 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
         'speakers': speakers,
         'therapists': therapists,
         'patients': patients,
+        'session_time': to_sec(session_length),
     }
 
 
