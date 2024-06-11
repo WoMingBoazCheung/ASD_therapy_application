@@ -33,6 +33,7 @@ To install all the dependencies in a virtual environment, run `pip3 install -r r
 - virtualenv
 - pyannote.audio (https://github.com/pyannote/pyannote-audio?tab=readme-ov-file)
 - whisper_timestamped (https://github.com/linto-ai/whisper-timestamped?tab=readme-ov-file#example-output)
+- pydub (https://github.com/jiaaro/pydub)
 
 ## Helpful Materials
 
