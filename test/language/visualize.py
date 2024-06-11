@@ -4,6 +4,7 @@ of a therapy session, for testing purposes.
 """
 
 import matplotlib.pyplot as plt
+
 from metric_collection.language.preprocessing import preprocess_recording, \
                                                      PResults
 

@@ -3,6 +3,7 @@ Functions for diarizing the audio recording of a therapy session.
 """
 
 from pyannote.audio import Pipeline
+
 from .helpers import to_ms, timed
 
 # NOTE: In order to use Pyannote-Audio's pretrained diarization model,
@@ -12,6 +13,7 @@ from .helpers import to_ms, timed
 # a bit of hindrance to the independence of the software.
 DIARIZATION_MODEL_NAME = 'pyannote/speaker-diarization-3.1'
 PYANNOTE_AUDIO_AUTH_TOKEN = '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'
+
 
 # Note that custom type definitions require Python 3.12 or above.
 type Diarization = list[tuple[int, int, str]]

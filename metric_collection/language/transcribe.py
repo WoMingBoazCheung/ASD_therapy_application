@@ -10,6 +10,7 @@ from .helpers import to_ms, timed
 # WHISPER_MODEL = 'small'  # Available models: tiny, base, small, medium, large
 # WHISPER_DEVICE = 'cpu'
 
+
 type TWords = list[tuple[int, int, str]]     # timestamped words
 type TSegments = list[tuple[int, int, str]]  # timestamped segments
 type Transcription = dict  # looks useless, but necessary for type checking
