@@ -13,10 +13,13 @@ from .helpers import to_ms, timed
 DIARIZATION_MODEL_NAME = 'pyannote/speaker-diarization-3.1'
 PYANNOTE_AUDIO_AUTH_TOKEN = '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'
 
+# Note that custom type definitions require Python 3.12 or above.
+type Diarization = list[tuple[int, int, str]]
+type Speakers = set[str]
+
 
 @timed
-def diarize_recording(file_path: str) -> \
-        tuple[list[tuple[int, int, str]], int, set[str]]:
+def diarize_recording(file_path: str) -> tuple[Diarization, int, Speakers]:
     """
     Performs diarization on the audio file given (.wav format mandatory).
     Currently diarizes using a very basic pretrained model, but note that

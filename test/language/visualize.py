@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from metric_collection.language.preprocessing import preprocess_recording
 
 
-def visualize_preprocessing(file_path: str):
+def visualize_preprocessing(file_path: str) -> None:
     """
     Preprocesses a recording and visualizes the result with matplotlib.
     """

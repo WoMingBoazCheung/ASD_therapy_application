@@ -3,8 +3,12 @@ Functions that return metrics related to language and can be obtained from
 the audio data of a therapy session.
 """
 
+from .preprocessing import PResults
 
-def m_language_complexity(p_transcription: dict) -> list[tuple[str, int]]:
+type LanguageComplexity = list[tuple[str, int]]
+
+
+def m_language_complexity(p_transcription: PResults) -> LanguageComplexity:
     """
     Obtains the language complexity metric from a proprocessed transcription.
 
@@ -30,7 +34,7 @@ def m_language_complexity(p_transcription: dict) -> list[tuple[str, int]]:
     return list(sorted(word_nums.items(), key=lambda item: item[1]))
 
 
-def m_response_latency(p_transcription: dict):
+def m_response_latency(p_transcription: PResults):
     """
     Obtains data on the response latency (or "inter-response time") during
     reciprocal interactions between patient(s) and therapist(s).
@@ -38,7 +42,7 @@ def m_response_latency(p_transcription: dict):
     pass
 
 
-def m_response_frequency(p_transcription: dict):
+def m_response_frequency(p_transcription: PResults):
     """
     Obtains the response frequency (or "social responsiveness") of patient(s).
     """

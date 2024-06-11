@@ -4,12 +4,18 @@ transforming it into a word-by-word diarized transcription from which
 different metrics can be obtained.
 """
 
-from .diarize import diarize_recording
-from .transcribe import transcribe_recording, get_timestamped_words, \
-                        get_timestamped_segments
+from .diarize import diarize_recording, Diarization, Speakers
+from .transcribe import transcribe_recording, \
+                        get_timestamped_words, get_timestamped_segments, \
+                        TWords, TSegments
+
+type DWords = list[tuple[int, int, str, str]]     # diarized words
+type DSegments = list[tuple[int, int, str, str]]  # diarized segments
+
+type PResults = dict[str, DWords | DSegments | Speakers | int]
 
 
-def preprocess_recording(file_path: str) -> dict:
+def preprocess_recording(file_path: str) -> PResults:
     """
     Preprocesses the audio recording of a therapy session into:
       - a word-by-word diarized transcription
@@ -50,7 +56,8 @@ def preprocess_recording(file_path: str) -> dict:
     }
 
 
-def w_transcription_helper(diarization, timestamped_words):
+def w_transcription_helper(diarization: Diarization,
+                           timestamped_words: TWords) -> DWords:
     """
     Helper function that returns a word-by-word diarized transcription,
     given timestamped words and the result of diarization.
@@ -78,7 +85,8 @@ def w_transcription_helper(diarization, timestamped_words):
     return word_transcription
 
 
-def s_transcription_helper(diarization, timestamped_segments):
+def s_transcription_helper(diarization: Diarization,
+                           timestamped_segments: TSegments) -> DSegments:
     """
     Helper function that returns a segment-by-segment diarized transcription,
     given timestamped segments and the result of diarization.

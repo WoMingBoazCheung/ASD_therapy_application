@@ -10,11 +10,15 @@ from .helpers import to_ms, timed
 # WHISPER_MODEL = 'small'  # Available models: tiny, base, small, medium, large
 # WHISPER_DEVICE = 'cpu'
 
+type TWords = list[tuple[int, int, str]]     # timestamped words
+type TSegments = list[tuple[int, int, str]]  # timestamped segments
+type Transcription = dict  # looks useless, but necessary for type checking
+
 
 # NOTE: Default model here is arbitrary.
 @timed
 def transcribe_recording(file_path: str, model_name: str = 'medium',
-                         device: str = 'cpu') -> dict:
+                         device: str = 'cpu') -> Transcription:
     """
     Performs word-by-word transcription on the audio file given
     (.wav format mandatory, because diazrization only works with .wav files).
@@ -43,7 +47,7 @@ def transcribe_recording(file_path: str, model_name: str = 'medium',
     return transcription
 
 
-def get_transcribed_text(transcription: dict) -> str:
+def get_transcribed_text(transcription: Transcription) -> str:
     """
     Parses the result of a whisper_timestamped transcription and returns
     the full transcribed text as a single string (including punctuation).
@@ -55,7 +59,7 @@ def get_transcribed_text(transcription: dict) -> str:
     return transcription['text'][1:]
 
 
-def get_timestamped_words(transcription: dict) -> list[tuple[int, int, str]]:
+def get_timestamped_words(transcription: Transcription) -> TWords:
     """
     Parses the result of a whisper_timestamped transcription and returns
     a list of all the individual words transcribed, in order, with timestamps
@@ -83,8 +87,7 @@ def get_timestamped_words(transcription: dict) -> list[tuple[int, int, str]]:
     return timestamped_words
 
 
-def get_timestamped_segments(transcription: dict) \
-        -> list[tuple[int, int, str]]:
+def get_timestamped_segments(transcription: Transcription) -> TSegments:
     """
     Parses the result of a whisper_timestamped transcription and returns
     a list of all the segments (may or may not be full sentences) transcribed,
