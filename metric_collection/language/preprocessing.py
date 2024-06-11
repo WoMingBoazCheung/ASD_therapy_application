@@ -53,6 +53,10 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
             - 'session_time': total time of session in seconds (not ms)
     """
     # TODO: error handling!!! (for all steps below + file validity check)
+    # Potential ideas:
+    #     - one big try-catch block to catch any errors & handle it right away
+    #     - this function throws errors and let other functions handle them
+    #     - since we are doing things step by step, we can use MONADS :D
 
     # Step 1: Process therapist inputs and obtain metadata for recovery later
     therapist_clips = [AudioSegment.from_wav(f) for f in therapist_inputs]
