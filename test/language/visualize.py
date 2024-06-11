@@ -54,17 +54,14 @@ def visualize_preprocessing(file_path: str, therapist_inputs: list[str],
 
     colors = ['C' + str(x) for x in speaker_ids.values()]
 
-    # fig, axs = plt.subplots(2, 1)
-    #
-    # axs[0].eventplot(word_start_times,
-    #                  lineoffsets=offsets, colors=colors)
-    #
+    fig, axs = plt.subplots(1, 1)
+
+    axs[0].eventplot(word_start_times,
+                     lineoffsets=offsets, colors=colors)
+
     # # TODO: fix event lengths to encompass entire segments
     # axs[1].eventplot(segment_start_times,
     #                  lineoffsets=offsets, colors=colors)
-
-    fig, ax = plt.subplot()
-    ax.eventplot(word_start_times, lineoffsets=offsets, colors=colors)
 
     plt.show()
 
