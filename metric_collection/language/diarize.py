@@ -19,13 +19,15 @@ type Speakers = set[str]
 
 
 @timed
-def diarize_recording(file_path: str) -> tuple[Diarization, int, Speakers]:
+def diarize_recording(file_path: str,
+                      num_speakers: int) -> tuple[Diarization, int, Speakers]:
     """
     Performs diarization on the audio file given (.wav format mandatory).
     Currently diarizes using a very basic pretrained model, but note that
     we are also able to use pyannote.audio to train our own model instead.
 
-    @param file_path file path to recording (needs to be a .wav file)
+    @param file_path : file path to recording (needs to be a .wav file)
+    @param num_speakers : total # of speakers present in the recording
     @return a tuple containing:
             - list of tuples denoting audio segments extracted, in the form of:
                 (start time in ms, end time in ms, speaker name)
@@ -34,7 +36,7 @@ def diarize_recording(file_path: str) -> tuple[Diarization, int, Speakers]:
     """
     pl = Pipeline.from_pretrained(DIARIZATION_MODEL_NAME,
                                   use_auth_token=PYANNOTE_AUDIO_AUTH_TOKEN)
-    diarization = pl(file_path)
+    diarization = pl(file_path, num_speakers=num_speakers)  # may need min-max?
 
     dz_list = []
     speakers = set()  # used for accumulating the total number of speakers

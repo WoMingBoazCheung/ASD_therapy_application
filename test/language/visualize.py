@@ -7,11 +7,13 @@ import matplotlib.pyplot as plt
 from metric_collection.language.preprocessing import preprocess_recording
 
 
-def visualize_preprocessing(file_path: str) -> None:
+def visualize_preprocessing(file_path: str, therapist_inputs: list[str],
+                            num_participants: int) -> None:
     """
     Preprocesses a recording and visualizes the result with matplotlib.
     """
-    p_result = preprocess_recording(file_path)
+    p_result = preprocess_recording(file_path, therapist_inputs,
+                                    num_participants)
 
     num_speakers = p_result['num_speakers']
     p_speakers = p_result['speakers']
@@ -49,13 +51,16 @@ def visualize_preprocessing(file_path: str) -> None:
 
     colors = ['C' + str(x) for x in speaker_ids.values()]
 
-    fig, axs = plt.subplots(2, 1)
+    # fig, axs = plt.subplots(2, 1)
+    #
+    # axs[0].eventplot(word_start_times,
+    #                  lineoffsets=offsets, colors=colors)
+    #
+    # # TODO: fix event lengths to encompass entire segments
+    # axs[1].eventplot(segment_start_times,
+    #                  lineoffsets=offsets, colors=colors)
 
-    axs[0].eventplot(word_start_times,
-                     lineoffsets=offsets, colors=colors)
-
-    # TODO: fix event lengths to encompass entire segments
-    axs[1].eventplot(segment_start_times,
-                     lineoffsets=offsets, colors=colors)
+    fig, ax = plt.subplot()
+    ax.eventplot(word_start_times, lineoffsets=offsets, colors=colors)
 
     plt.show()
