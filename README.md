@@ -25,8 +25,16 @@ To delete the current virtual environment (e.g. for the purposes of setting up a
 
 ## Dependency Installation
 
+**IMPORTANT NOTE**: If on MacOS, make sure the run the following commands before proceeding with installing dependencies (since we are building certain libraries from source).
+```
+export GRPC_PYTHON_BUILD_SYSTEM_OPENSSL=1
+export GRPC_PYTHON_BUILD_SYSTEM_ZLIB=1
+export MACOSX_DEPLOYMENT_TARGET=[your current MacOS version, e.g. 14.3.1]
+```
+
 The app (and each package & subpackage in it) currently has its dependencies stored in requirements.txt.
-To install all the dependencies in a virtual environment, run `pip3 install -r requirements.txt`.
+To install all the dependencies in a virtual environment, simply run `pip3 install -r requirements.txt`.
+
 
 ### Notable Dependencies
 
@@ -34,6 +42,9 @@ To install all the dependencies in a virtual environment, run `pip3 install -r r
 - pyannote.audio (https://github.com/pyannote/pyannote-audio?tab=readme-ov-file)
 - whisper_timestamped (https://github.com/linto-ai/whisper-timestamped?tab=readme-ov-file#example-output)
 - pydub (https://github.com/jiaaro/pydub)
+- DensePose (sub-project within https://github.com/facebookresearch/detectron2)
+    - Detectron2 (https://github.com/facebookresearch/detectron2)
+    - PyTorch, Wheel, SetupTools, Cython
 
 ## Helpful Materials
 
