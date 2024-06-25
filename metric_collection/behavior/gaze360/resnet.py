@@ -63,7 +63,8 @@ class Bottleneck(nn.Module):
         self.conv2 = nn.Conv2d(planes, planes, kernel_size=3, stride=stride,
                                padding=1, bias=False)
         self.bn2 = nn.BatchNorm2d(planes)
-        self.conv3 = nn.Conv2d(planes, planes * self.expansion, kernel_size=1, bias=False)
+        self.conv3 = nn.Conv2d(planes, planes * self.expansion,
+                               kernel_size=1, bias=False)
         self.bn3 = nn.BatchNorm2d(planes * self.expansion)
         self.relu = nn.ReLU(inplace=True)
         self.downsample = downsample
@@ -106,14 +107,15 @@ class ResNet(nn.Module):
         self.layer2 = self._make_layer(block, 128, layers[1], stride=2)
         self.layer3 = self._make_layer(block, 256, layers[2], stride=2)
         self.layer4 = self._make_layer(block, 512, layers[3], stride=2)
-        self.avgpool = nn.AdaptiveAvgPool2d((1,1))
-        #self.avgpool = nn.AdaptativeAvgPool((1,1), stride=1)
+        self.avgpool = nn.AdaptiveAvgPool2d((1, 1))
+        # self.avgpool = nn.AdaptativeAvgPool((1,1), stride=1)
         self.fc1 = nn.Linear(512 * block.expansion, 1000)
         self.fc2 = nn.Linear(1000, 3)
 
         for m in self.modules():
             if isinstance(m, nn.Conv2d):
-                nn.init.kaiming_normal_(m.weight, mode='fan_out', nonlinearity='relu')
+                nn.init.kaiming_normal_(m.weight, mode='fan_out',
+                                        nonlinearity='relu')
             elif isinstance(m, nn.BatchNorm2d):
                 nn.init.constant_(m.weight, 1)
                 nn.init.constant_(m.bias, 0)
@@ -144,15 +146,14 @@ class ResNet(nn.Module):
         feat_D = self.layer2(x)
         x = self.layer3(feat_D)
         x = self.layer4(x)
-        #print('Size at output',x.size())
+        # print('Size at output',x.size())
         x = self.avgpool(x)
         x = x.view(x.size(0), -1)
-        #x = nn.Dropout()(x)
+        # x = nn.Dropout()(x)
         x = nn.ReLU()(self.fc1(x))
         x = self.fc2(x)
 
         return x
-
 
 
 class ResNetCAM(nn.Module):
@@ -175,7 +176,8 @@ class ResNetCAM(nn.Module):
 
         for m in self.modules():
             if isinstance(m, nn.Conv2d):
-                nn.init.kaiming_normal_(m.weight, mode='fan_out', nonlinearity='relu')
+                nn.init.kaiming_normal_(m.weight, mode='fan_out',
+                                        nonlinearity='relu')
             elif isinstance(m, nn.BatchNorm2d):
                 nn.init.constant_(m.weight, 1)
                 nn.init.constant_(m.bias, 0)
@@ -206,8 +208,9 @@ class ResNetCAM(nn.Module):
         x2 = self.layer2(x)
         x2 = self.layer3(x2)
         x2 = self.layer4(x2)
-        return x,x2
-        
+        return x, x2
+
+
 def resnetCAM(pretrained=False, **kwargs):
     """Constructs a ResNet-18 model.
     Args:
@@ -216,6 +219,7 @@ def resnetCAM(pretrained=False, **kwargs):
     model = ResNetCAM(BasicBlock, [2, 2, 2, 2], **kwargs)
     return model
 
+
 def resnet18(pretrained=False, **kwargs):
     """Constructs a ResNet-18 model.
     Args:
@@ -223,7 +227,8 @@ def resnet18(pretrained=False, **kwargs):
     """
     model = ResNet(BasicBlock, [2, 2, 2, 2], **kwargs)
     if pretrained:
-        model.load_state_dict(model_zoo.load_url(model_urls['resnet18']),strict=False)
+        model.load_state_dict(model_zoo.load_url(model_urls['resnet18']),
+                              strict=False)
     return model
 
 
@@ -245,7 +250,8 @@ def resnet50(pretrained=False, **kwargs):
     """
     model = ResNet(Bottleneck, [3, 4, 6, 3], **kwargs)
     if pretrained:
-        model.load_state_dict(model_zoo.load_url(model_urls['resnet50']),strict=False)
+        model.load_state_dict(model_zoo.load_url(model_urls['resnet50']),
+                              strict=False)
     return model
 
 
@@ -269,4 +275,3 @@ def resnet152(pretrained=False, **kwargs):
     if pretrained:
         model.load_state_dict(model_zoo.load_url(model_urls['resnet152']))
     return model
-
