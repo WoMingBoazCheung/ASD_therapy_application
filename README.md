@@ -1,16 +1,19 @@
 # AI Assisted ASD Therapy Enhancement App
 
 
-## Note for Future Contributors
+## Project Setup
 
-All selected dependencies have undergone strict scrutiny in their content. 
+### Note on Git LFS
 
-Significant priority should be given to free and open source packages, and non web-dependent (offline) packages.
+This project uses Git Large File Storage (Git FLS) to store large AI models.
 
+Please ensure that you have Git LFS installed before cloning the project.
 
-## Virtual Environment Setup 
+Details can be found at: `https://git-lfs.com`.
 
-This app uses a Python Virtual Environment (through `virtualenv`) with Python version 3.12.3.
+### Virtual Environment Setup 
+
+This project uses a Python Virtual Environment (through `virtualenv`) with Python version 3.12.3.
 
 Note that the virtual environment itself is NOT included in the repository, and needs to be set up locally.
 
@@ -22,8 +25,7 @@ To deactivate the virtual environment, simply run `deactivate`.
 
 To delete the current virtual environment (e.g. for the purposes of setting up a new one), just remove the folder containing the virutal environment ("venv" in this example).
 
-
-## Dependency Installation
+### Dependency Installation
 
 **IMPORTANT NOTE**: If on MacOS, make sure the run the following commands before proceeding with installing dependencies (since we are building certain libraries from source).
 ```
@@ -33,8 +35,7 @@ export MACOSX_DEPLOYMENT_TARGET=[your current MacOS version, e.g. 14.3.1]
 ```
 
 The app (and each package & subpackage in it) currently has its dependencies stored in requirements.txt.
-To install all the dependencies in a virtual environment, simply run `pip3 install -r requirements.txt`.
-
+To install all the dependencies in a virtual environment, simply run `pip3 install -r requirements.txt` while in the projects root directory.
 
 ### Notable Dependencies
 
@@ -46,7 +47,7 @@ To install all the dependencies in a virtual environment, simply run `pip3 insta
     - Detectron2 (https://github.com/facebookresearch/detectron2)
     - PyTorch, Wheel, SetupTools, Cython
 
-## Helpful Materials
+### Extra Helpful Materials
 
 - https://github.com/lablab-ai/Whisper-transcription_and_diarization-speaker-identification-/tree/main
 

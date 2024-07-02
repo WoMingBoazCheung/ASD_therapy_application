@@ -18,6 +18,7 @@ def preprocess_video(file_path: str, gaze360_model_path: str):
         model = torch.nn.DataParallel(model).cpu()
         checkpoint = torch.load(gaze360_model_path, map_location='cpu')
     # model.cuda() or model.cpu() can be printed for debugging purposes btw
+    # (Also note that in Python, an if-else block does not create a new scope.)
 
     model.load_state_dict(checkpoint['state_dict'])
     # print(model.eval())

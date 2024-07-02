@@ -1,5 +1,9 @@
-#!/usr/bin/env python3
-# Copyright (c) Facebook, Inc. and its affiliates.
+"""
+A slightly modified version of DensePose's apply_net script, which is a
+standalone script that has several argument-passed options available for usage.
+"""
+# !/usr/bin/env python3
+# Copyright (c) Facebook, Inc. and its affiliates? (code is modified so idk)
 
 import argparse
 import glob
@@ -16,7 +20,8 @@ from detectron2.structures.instances import Instances
 from detectron2.utils.logger import setup_logger
 
 from densepose import add_densepose_config
-from densepose.structures import DensePoseChartPredictorOutput, DensePoseEmbeddingPredictorOutput
+from densepose.structures import DensePoseChartPredictorOutput, \
+                                 DensePoseEmbeddingPredictorOutput
 from densepose.utils.logger import verbosity_to_level
 from densepose.vis.base import CompoundVisualizer
 from densepose.vis.bounding_box import ScoredBoundingBoxVisualizer
@@ -80,7 +85,8 @@ class InferenceAction(Action):
         parser.add_argument("input", metavar="<input>", help="Input data")
         parser.add_argument(
             "--opts",
-            help="Modify config options using the command-line 'KEY VALUE' pairs",
+            help=("Modify config options using the"
+                  " command-line 'KEY VALUE' pairs"),
             default=[],
             nargs=argparse.REMAINDER,
         )
@@ -99,15 +105,19 @@ class InferenceAction(Action):
             return
         context = cls.create_context(args, cfg)
         for file_name in file_list:
-            img = read_image(file_name, format="BGR")  # predictor expects BGR image.
+            # predictor expects BGR image.
+            img = read_image(file_name, format="BGR")
             with torch.no_grad():
                 outputs = predictor(img)["instances"]
-                cls.execute_on_outputs(context, {"file_name": file_name, "image": img}, outputs)
+                cls.execute_on_outputs(context,
+                                       {"file_name": file_name, "image": img},
+                                       outputs)
         cls.postexecute(context)
 
     @classmethod
     def setup_config(
-        cls: type, config_fpath: str, model_fpath: str, args: argparse.Namespace, opts: List[str]
+        cls: type, config_fpath: str, model_fpath: str,
+        args: argparse.Namespace, opts: List[str]
     ):
         cfg = get_cfg()
         add_densepose_config(cfg)
@@ -149,7 +159,8 @@ class DumpAction(InferenceAction):
 
     @classmethod
     def add_parser(cls: type, subparsers: argparse._SubParsersAction):
-        parser = subparsers.add_parser(cls.COMMAND, help="Dump model outputs to a file.")
+        parser = subparsers.add_parser(cls.COMMAND,
+                                       help="Dump model outputs to a file.")
         cls.add_arguments(parser)
         parser.set_defaults(func=cls.execute)
 
@@ -165,7 +176,8 @@ class DumpAction(InferenceAction):
 
     @classmethod
     def execute_on_outputs(
-        cls: type, context: Dict[str, Any], entry: Dict[str, Any], outputs: Instances
+        cls: type, context: Dict[str, Any], entry: Dict[str, Any],
+        outputs: Instances
     ):
         image_fpath = entry["file_name"]
         logger.info(f"Processing {image_fpath}")
@@ -175,9 +187,11 @@ class DumpAction(InferenceAction):
         if outputs.has("pred_boxes"):
             result["pred_boxes_XYXY"] = outputs.get("pred_boxes").tensor.cpu()
             if outputs.has("pred_densepose"):
-                if isinstance(outputs.pred_densepose, DensePoseChartPredictorOutput):
+                if isinstance(outputs.pred_densepose,
+                              DensePoseChartPredictorOutput):
                     extractor = DensePoseResultExtractor()
-                elif isinstance(outputs.pred_densepose, DensePoseEmbeddingPredictorOutput):
+                elif isinstance(outputs.pred_densepose,
+                                DensePoseEmbeddingPredictorOutput):
                     extractor = DensePoseOutputsExtractor()
                 result["pred_densepose"] = extractor(outputs)[0]
         context["results"].append(result)
@@ -194,7 +208,9 @@ class DumpAction(InferenceAction):
         if len(out_dir) > 0 and not os.path.exists(out_dir):
             os.makedirs(out_dir)
         with open(out_fname, "wb") as hFile:
-            torch.save(context["results"], hFile)  # , _use_new_zipfile_serialization=False)
+            # If the line below has problems, we can add the parameter:
+            #     _use_new_zipfile_serialization=False
+            torch.save(context["results"], hFile)
             logger.info(f"Output saved to {out_fname}")
 
 
@@ -218,7 +234,8 @@ class ShowAction(InferenceAction):
 
     @classmethod
     def add_parser(cls: type, subparsers: argparse._SubParsersAction):
-        parser = subparsers.add_parser(cls.COMMAND, help="Visualize selected entries")
+        parser = subparsers.add_parser(cls.COMMAND,
+                                       help="Visualize selected entries")
         cls.add_arguments(parser)
         parser.set_defaults(func=cls.execute)
 
@@ -239,7 +256,8 @@ class ShowAction(InferenceAction):
             help="Minimum detection score to visualize",
         )
         parser.add_argument(
-            "--nms_thresh", metavar="<threshold>", default=None, type=float, help="NMS threshold"
+            "--nms_thresh", metavar="<threshold>", default=None, type=float,
+            help="NMS threshold"
         )
         parser.add_argument(
             "--texture_atlas",
@@ -251,7 +269,8 @@ class ShowAction(InferenceAction):
             "--texture_atlases_map",
             metavar="<texture_atlases_map>",
             default=None,
-            help="JSON string of a dict containing texture atlas files for each mesh",
+            help=("JSON string of a dict containing texture atlas files"
+                  " for each mesh"),
         )
         parser.add_argument(
             "--output",
@@ -262,19 +281,22 @@ class ShowAction(InferenceAction):
 
     @classmethod
     def setup_config(
-        cls: type, config_fpath: str, model_fpath: str, args: argparse.Namespace, opts: List[str]
+        cls: type, config_fpath: str, model_fpath: str,
+        args: argparse.Namespace, opts: List[str]
     ):
         opts.append("MODEL.ROI_HEADS.SCORE_THRESH_TEST")
         opts.append(str(args.min_score))
         if args.nms_thresh is not None:
             opts.append("MODEL.ROI_HEADS.NMS_THRESH_TEST")
             opts.append(str(args.nms_thresh))
-        cfg = super(ShowAction, cls).setup_config(config_fpath, model_fpath, args, opts)
+        cfg = super(ShowAction, cls).setup_config(config_fpath, model_fpath,
+                                                  args, opts)
         return cfg
 
     @classmethod
     def execute_on_outputs(
-        cls: type, context: Dict[str, Any], entry: Dict[str, Any], outputs: Instances
+        cls: type, context: Dict[str, Any], entry: Dict[str, Any],
+        outputs: Instances
     ):
         import cv2
         import numpy as np
@@ -306,13 +328,17 @@ class ShowAction(InferenceAction):
         return base + ".{0:04d}".format(entry_idx) + ext
 
     @classmethod
-    def create_context(cls: type, args: argparse.Namespace, cfg: CfgNode) -> Dict[str, Any]:
+    def create_context(
+        cls: type, args: argparse.Namespace, cfg: CfgNode
+    ) -> Dict[str, Any]:
         vis_specs = args.visualizations.split(",")
         visualizers = []
         extractors = []
         for vis_spec in vis_specs:
             texture_atlas = get_texture_atlas(args.texture_atlas)
-            texture_atlases_dict = get_texture_atlases(args.texture_atlases_map)
+            texture_atlases_dict = \
+                get_texture_atlases(args.texture_atlases_map)
+
             vis = cls.VISUALIZERS[vis_spec](
                 cfg=cfg,
                 texture_atlas=texture_atlas,
@@ -335,7 +361,8 @@ class ShowAction(InferenceAction):
 def create_argument_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description=DOC,
-        formatter_class=lambda prog: argparse.HelpFormatter(prog, max_help_position=120),
+        formatter_class=lambda prog:
+            argparse.HelpFormatter(prog, max_help_position=120),
     )
     parser.set_defaults(func=lambda _: parser.print_help(sys.stdout))
     subparsers = parser.add_subparsers(title="Actions")
