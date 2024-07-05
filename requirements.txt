@@ -78,9 +78,11 @@ pyannote.pipeline==3.0.1
 pycocotools==2.0.8
 pycparser==2.22
 pydub==0.25.1
+pyee==11.1.0
 Pygments==2.18.0
 pyparsing==3.1.2
 python-dateutil==2.9.0.post0
+python-ffmpeg==2.0.12
 pytorch-lightning==2.2.4
 pytorch-metric-learning==2.5.0
 pytz==2024.1

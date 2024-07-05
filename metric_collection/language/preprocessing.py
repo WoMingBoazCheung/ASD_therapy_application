@@ -5,6 +5,7 @@ different metrics can be obtained.
 """
 
 import tempfile
+from pathlib import Path
 from pydub import AudioSegment
 
 from .diarize import diarize_recording, Diarization, Speakers
@@ -79,7 +80,8 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     # (Note: "with" does not create new scope, and the temp directory is
     # cleared after the "with" block.)
     with tempfile.TemporaryDirectory() as tempdir_name:
-        temp_path = tempdir_name + '/temp.wav'  # should work on Windows?
+        # TODO: Test if the line below works on various operating systems:
+        temp_path = Path(tempdir_name) / 'temp.wav'  # should work on Windows?
 
         stiched_audio.export(temp_path, format='wav')
 

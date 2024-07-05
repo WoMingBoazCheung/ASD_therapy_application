@@ -47,6 +47,10 @@ To install all the dependencies in a virtual environment, simply run `pip3 insta
     - Detectron2 (https://github.com/facebookresearch/detectron2)
     - PyTorch, Wheel, SetupTools, Cython
 
+- python-ffmpeg (https://python-ffmpeg.readthedocs.io/en/latest/)
+
+- ffmpeg (Command line tool, needs to be installed separately; see https://ffmpeg.org)
+
 ### Extra Helpful Materials
 
 - https://github.com/lablab-ai/Whisper-transcription_and_diarization-speaker-identification-/tree/main

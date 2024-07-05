@@ -1,23 +1,28 @@
+"""
+File for postprocessing the raw output data from DensePose into bounding boxes.
+"""
 
 import numpy as np
 from pathlib import Path
-import torch
 
 
-def process_densepose_result(file_path: str):
+def process_densepose_result(data: list[dict], file_name_digits: int) -> dict:
     """
     Processes the result from DensePose, after it's been applied to a video
     (more specifically a video's frames).
 
-    @param file_path the path to the .pkl data file returned from running
-                     densepose_apply_model.py
+    @param data : the results returned by the densepose_apply_net function
+                  in the densepose_apply_net module
+    @param file_name_digits : the total number of numerical digits used for
+                              indexing the frames, needed for the first step
+    @return the postprocessed result, which contains, for each frame that
+            contains at least a person, the persons' IDs mapped to their
+            heads' bounding boxes, and their eye positions.
     """
-    with Path(file_path).open('rb') as f:
-        data = torch.load(f, map_location='cpu')
-
     # First extract all the bounding boxes of all the heads in the video.
     names = np.array(
-        [int(Path(frame['file_name']).stem[-4:]) - 1 for frame in data],
+        [int(Path(frame['file_name']).stem[-file_name_digits:]) - 1
+            for frame in data],
         object
     )
     bboxes = np.array([extract_heads_bbox(frame) for frame in data], object)
