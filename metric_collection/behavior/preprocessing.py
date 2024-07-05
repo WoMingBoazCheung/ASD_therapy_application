@@ -169,12 +169,12 @@ def gaze360_algorithm(densepose_data, video_path):
             gaze = sperical_to_cantesian_vec(output).detach().numpy()
 
             # Fix eye position to be relative to original image size:
-            # (TODO: CHECK!!!)
+            # (TODO: CHECK WHAT IT DOES!!!)
             eyes2 = np.asarray(eyes).astype(float)
             eyes2[0] = eyes2[0] / float(frames[frame_index].shape[1])
             eyes2[1] = eyes2[1] / float(frames[frame_index].shape[0])
 
-            # gaze = gaze.reshape((-1))  # TODO: CHECK!!!
+            # gaze = gaze.reshape((-1))  # TODO: CHECK WHAT IT DOES!!!
 
             gaze360_result[frame_index][person_id] = {
                 'eye_position': eyes,
