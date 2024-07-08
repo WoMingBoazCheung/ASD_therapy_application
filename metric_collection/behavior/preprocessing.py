@@ -161,6 +161,7 @@ def gaze360_algorithm(densepose_data, video_path):
             bbox = np.asarray(bbox).astype(int)
 
             # Apply model on input:
+            print(f"[INFO] About to run Gaze360 on frame {frame_index}")
             if torch.cuda.is_available():
                 output, _ = model(input_images.view(1, 7, 3, 224, 224).cuda())
             else:
