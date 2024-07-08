@@ -10,6 +10,7 @@ from pathlib import Path
 import json
 from ffmpeg import FFmpeg
 import numpy as np
+import gc
 
 import imageio.v3 as iio
 from PIL import Image
@@ -186,6 +187,7 @@ def gaze360_algorithm(densepose_data, video_path):
             }
 
             # Clear out the cache for CUDA after getting result from 1 frame:
+            gc.collect()
             if torch.cuda.is_available():
                 torch.cuda.empty_cache()
 
