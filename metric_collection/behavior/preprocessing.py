@@ -185,6 +185,10 @@ def gaze360_algorithm(densepose_data, video_path):
                 'gaze_direction_reshped': gaze.reshape((-1)),
             }
 
+            # Clear out the cache for CUDA after getting result from 1 frame:
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+
     return gaze360_result
 
 
