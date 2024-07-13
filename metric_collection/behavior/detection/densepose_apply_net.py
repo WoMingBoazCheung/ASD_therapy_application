@@ -80,7 +80,8 @@ def densepose_apply_net(input_path: str) -> list[dict]:
         img = read_image(file_name, format='BGR')
 
         # Running DensePose on one image:
-        with torch.no_grad():
+        with torch.no_grad():  # CRITICAL!!! Otherwise RAM will overflow.
+
             outputs = predictor(img)['instances']
 
             logger.info(f"Processing image: {file_name}")

@@ -27,7 +27,6 @@ from .gaze_estimation import gaze360
 DEFAULT_GAZE360_MODEL_PATH = 'gaze360_model.pth.tar'
 
 
-@torch.no_grad()
 def preprocess_video(file_path: str, use_body_position: bool = False):
     """
     Preprocesses a given video into gaze direction data (& more) for
@@ -83,6 +82,7 @@ def preprocess_video(file_path: str, use_body_position: bool = False):
     return result
 
 
+@torch.no_grad()
 def gaze360_algorithm(densepose_data, video_path):
     """
     Helper function to preprocess_video, that uses the Gaze360 algorithm.
