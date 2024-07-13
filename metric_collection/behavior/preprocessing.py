@@ -76,13 +76,14 @@ def preprocess_video(file_path: str, use_body_position: bool = False):
 
     # Step 4: Apply the appropriate gaze estimation algorithm on the data.
     if not use_body_position:
-        result = gaze360_algorithm(dp_data, file_path)
+        result = gaze360_algorithm(dp_data, file_path)  # TODO: fix
     else:
         result = kyoto_uni_algorithm(dp_data)  # TODO: implement
 
     return result
 
 
+@torch.no_grad()
 def gaze360_algorithm(densepose_data, video_path):
     """
     Helper function to preprocess_video, that uses the Gaze360 algorithm.
