@@ -28,6 +28,7 @@ from .gaze_estimation import gaze360
 DEFAULT_GAZE360_MODEL_PATH = 'gaze360_model.pth.tar'
 
 
+# @torch.no_grad()
 def preprocess_video(file_path: str, use_body_position: bool = False):
     """
     Preprocesses a given video into gaze direction data (& more) for
@@ -186,11 +187,6 @@ def gaze360_algorithm(densepose_data, video_path):
                 'gaze_direction': gaze,
                 'gaze_direction_reshped': gaze.reshape((-1)),
             }
-
-            # Clear out the cache for CUDA after getting result from 1 frame:
-            gc.collect()
-            if torch.cuda.is_available():
-                torch.cuda.empty_cache()
 
     return gaze360_result
 
