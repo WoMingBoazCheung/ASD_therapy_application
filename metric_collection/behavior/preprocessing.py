@@ -10,7 +10,6 @@ from pathlib import Path
 import json
 from ffmpeg import FFmpeg
 import numpy as np
-import gc
 
 import imageio.v3 as iio
 from PIL import Image
@@ -28,7 +27,7 @@ from .gaze_estimation import gaze360
 DEFAULT_GAZE360_MODEL_PATH = 'gaze360_model.pth.tar'
 
 
-# @torch.no_grad()
+@torch.no_grad()
 def preprocess_video(file_path: str, use_body_position: bool = False):
     """
     Preprocesses a given video into gaze direction data (& more) for
@@ -77,14 +76,13 @@ def preprocess_video(file_path: str, use_body_position: bool = False):
 
     # Step 4: Apply the appropriate gaze estimation algorithm on the data.
     if not use_body_position:
-        result = gaze360_algorithm(dp_data, file_path)  # TODO: fix
+        result = gaze360_algorithm(dp_data, file_path)
     else:
         result = kyoto_uni_algorithm(dp_data)  # TODO: implement
 
     return result
 
 
-@torch.no_grad()
 def gaze360_algorithm(densepose_data, video_path):
     """
     Helper function to preprocess_video, that uses the Gaze360 algorithm.
