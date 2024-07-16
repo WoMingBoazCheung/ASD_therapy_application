@@ -197,7 +197,7 @@ def gaze360_algorithm(densepose_data, video_path):
                 'gaze_direction': gaze,
                 # 'gaze_direction_spherical': vec.detach().numpy(),
 
-                'gaze_direction_angular_variance': var.detach().numpy(),
+                'gaze_direction_angular_variance': var.cpu().detach().numpy(),
             }
 
     return gaze360_result
