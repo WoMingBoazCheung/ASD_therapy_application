@@ -24,8 +24,8 @@ from .detection.densepose_postprocessing import process_densepose_result
 from .gaze_estimation.gaze360.model import GazeLSTM
 from .gaze_estimation import gaze360
 
-from .gaze_estimation.kyoto_gazenet.models.gazenet import GazeNet
-from .gaze_estimation import kyoto_gazenet
+# from .gaze_estimation.kyoto_gazenet.models.gazenet import GazeNet
+# from .gaze_estimation import kyoto_gazenet
 
 DEFAULT_GAZE360_MODEL_PATH = 'gaze360_model.pth.tar'
 DEFAULT_GAZENET_MODEL_PATH = 'gazenet_model.pth'
@@ -147,10 +147,10 @@ def gaze360_algorithm(densepose_data, video_path):
             for j in range(frame_index - 3 * gap, frame_index + 4 * gap, gap):
                 if j in densepose_data and person_id in densepose_data[j]:
                     new_image = Image.fromarray(frames[j], 'RGB')
-                    bbox, eyes = densepose_data[j][person_id]
+                    bbox, eyes, _ = densepose_data[j][person_id]
                 else:
                     new_image = Image.fromarray(frames[frame_index], 'RGB')
-                    bbox, eyes = densepose_data[frame_index][person_id]
+                    bbox, eyes, _ = densepose_data[frame_index][person_id]
 
                 # Cropping out the headbox:
                 new_image = new_image.crop(
@@ -165,7 +165,7 @@ def gaze360_algorithm(densepose_data, video_path):
                 )
                 image_count += 1
 
-            bbox, eyes = densepose_data[frame_index][person_id]
+            bbox, eyes, _ = densepose_data[frame_index][person_id]
             bbox = np.asarray(bbox).astype(int)
 
             # Apply model on input:
@@ -201,7 +201,7 @@ def gaze360_algorithm(densepose_data, video_path):
 
 
 @torch.no_grad()  # CRUCIAL!!!
-def kyoto_uni_algorithm():
+def kyoto_uni_algorithm(densepose_data):
     """
     Helper Function to preprocess_video, that uses the algorithm provided by
     Kyoto University.
@@ -209,13 +209,13 @@ def kyoto_uni_algorithm():
 
     # Step 1: Load the ML model.
     # (n_frames is a hyper-parameter: the # of adjacent frames to process)
-    model = GazeNet(n_frames=7)
-
-    model_resource_dir = resources.files(kyoto_gazenet)
-    model_path = model_resource_dir / DEFAULT_GAZENET_MODEL_PATH
-
-    checkpoint = torch.load(model_path, map_location='cpu')
-
-    model.load_state_dict(checkpoint['state_dict'])
+    # model = GazeNet(n_frames=7)
+    #
+    # model_resource_dir = resources.files(kyoto_gazenet)
+    # model_path = model_resource_dir / DEFAULT_GAZENET_MODEL_PATH
+    #
+    # checkpoint = torch.load(model_path, map_location='cpu')
+    #
+    # model.load_state_dict(checkpoint['state_dict'])
 
     pass  # TODO implement

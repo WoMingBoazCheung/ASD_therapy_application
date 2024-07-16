@@ -36,11 +36,14 @@ def process_densepose_result(data: list[dict], file_name_digits: int) -> dict:
     frames_with_people = list(final_results.keys())
 
     frames_with_people.sort()
+
     for i in frames_with_people:
         speople = final_results[i]
         identity_next = dict()
+
         for j in range(len(speople)):
-            bbox_head = speople[j]
+            bbox_head = speople[j][0]
+            bbox_body = speople[j][1]
 
             if bbox_head is None:
                 continue
@@ -53,7 +56,7 @@ def process_densepose_result(data: list[dict], file_name_digits: int) -> dict:
             # Future work: Improve eye location
             eyes = [(bbox_head[0] + bbox_head[2]) / 2.0,
                     (0.65 * bbox_head[1] + 0.35 * bbox_head[3])]
-            identity_next[id_val] = (bbox_head, eyes)
+            identity_next[id_val] = (bbox_head, eyes, bbox_body)
 
         identity_last = identity_next
         tracking_id[i] = identity_last
@@ -66,20 +69,25 @@ def process_densepose_result(data: list[dict], file_name_digits: int) -> dict:
 def extract_heads_bbox(frame):
     """
     Helper function to process_densepose_result.
-    Extracts the head bounding boxes (bboxes) of the heads in a video frame.
+    Extracts the head bounding boxes (bboxes) and body bounding boxes
+    (body_bboxes) of the heads in a video frame.
     """
     N = len(frame['pred_densepose'])
     if N == 0:
         return []
 
     bbox_list = []
-    for i in range(N - 1, -1, -1):
+    for i in range(N - 1, -1, -1):  # [N-1 -> 0]
         dp_record = frame['pred_densepose'][i]
         body_bbox = frame['pred_boxes_XYXY'][i].cpu().numpy()
         bbox = get_head_bbox(body_bbox, dp_record)
+
         if bbox is None:
             continue
-        bbox_list.append(bbox)
+
+        bbox_list.append(
+            (bbox, body_bbox)
+        )
 
     return bbox_list
 
