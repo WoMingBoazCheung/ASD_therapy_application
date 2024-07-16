@@ -10,6 +10,7 @@ from pathlib import Path
 import json
 from ffmpeg import FFmpeg
 import numpy as np
+import importlib.resources as resources
 
 import imageio.v3 as iio
 from PIL import Image
@@ -19,12 +20,15 @@ from .helpers import sperical_to_cantesian_vec
 
 from .detection.densepose_apply_net import densepose_apply_net
 from .detection.densepose_postprocessing import process_densepose_result
-from .gaze_estimation.gaze360.model import GazeLSTM
 
-import importlib.resources as resources
+from .gaze_estimation.gaze360.model import GazeLSTM
 from .gaze_estimation import gaze360
 
+from .gaze_estimation.kyoto_gazenet.models.gazenet import GazeNet
+from .gaze_estimation import kyoto_gazenet
+
 DEFAULT_GAZE360_MODEL_PATH = 'gaze360_model.pth.tar'
+DEFAULT_GAZENET_MODEL_PATH = 'gazenet_model.pth'
 
 
 def preprocess_video(file_path: str, use_body_position: bool = False):
@@ -71,6 +75,8 @@ def preprocess_video(file_path: str, use_body_position: bool = False):
     # Step 3: Postprocess the raw data from the DensePose algorithm
     # to get the head boxes & eye positions of all the people in all
     # the frames.
+    # TODO: If need to use KyotoU algorithm, then need to add body
+    # bounding box too.
     dp_data = process_densepose_result(dp_raw_data, num_frame_digits)
 
     # Step 4: Apply the appropriate gaze estimation algorithm on the data.
@@ -82,7 +88,7 @@ def preprocess_video(file_path: str, use_body_position: bool = False):
     return result
 
 
-@torch.no_grad()
+@torch.no_grad()  # CRUCIAL!!! Otherwise RAM usage blows up.
 def gaze360_algorithm(densepose_data, video_path):
     """
     Helper function to preprocess_video, that uses the Gaze360 algorithm.
@@ -120,8 +126,9 @@ def gaze360_algorithm(densepose_data, video_path):
     gaze360_result = {}
 
     # Step 3: Loop through all the video frames to analyze them.
-    # NOTE: Can optimize it by looping through the frames already obtained
-    # via ffmpeg, but beed to make sure that the temp directory is available.
+    # NOTE: Can further optimize it by looping through the frames already
+    # obtained via ffmpeg, but beed to make sure that the temp directory is
+    # available during this process.
     frames = iio.imread(video_path, plugin='pyav')
 
     for frame_index, frame in enumerate(frames):
@@ -163,36 +170,52 @@ def gaze360_algorithm(densepose_data, video_path):
 
             # Apply model on input:
             print(f"[INFO] About to run Gaze360 on frame {frame_index}")
-            if torch.cuda.is_available():
-                output, _ = model(input_images.view(1, 7, 3, 224, 224).cuda())
-            else:
-                output, _ = model(input_images.view(1, 7, 3, 224, 224).cpu())
 
-            gaze = sperical_to_cantesian_vec(output).detach().numpy()
+            if torch.cuda.is_available():
+                # Outputs an angular vector, and angular variance.
+                vec, var = model(input_images.view(1, 7, 3, 224, 224).cuda())
+            else:
+                vec, var = model(input_images.view(1, 7, 3, 224, 224).cpu())
+
+            gaze = sperical_to_cantesian_vec(vec).detach().numpy()
+            gaze = gaze.reshape((-1))  # ensure it's an array just in case
 
             # Fix eye position to be relative to original image size:
-            # (TODO: CHECK WHAT IT DOES!!!)
-            eyes2 = np.asarray(eyes).astype(float)
-            eyes2[0] = eyes2[0] / float(frames[frame_index].shape[1])
-            eyes2[1] = eyes2[1] / float(frames[frame_index].shape[0])
-
-            # gaze = gaze.reshape((-1))  # TODO: CHECK WHAT IT DOES!!!
+            eyes = np.asarray(eyes).astype(float)
+            eyes[0] = eyes[0] / float(frames[frame_index].shape[1])
+            eyes[1] = eyes[1] / float(frames[frame_index].shape[0])
 
             gaze360_result[frame_index][person_id] = {
+                # Relative eye position, values in range [0, 1],
+                # format is [X, Y], where X axis runs horizonally left to right
+                # and Y axis runs vertically from top to bottom.
                 'eye_position': eyes,
-                'eye_position_fixed': eyes2,
-                'gaze_direction_spherical': output,
+
+                # TODO: Determine the coordinate system for the gaze directions
                 'gaze_direction': gaze,
-                'gaze_direction_reshped': gaze.reshape((-1)),
+                'gaze_direction_spherical': vec,
+                'gaze_direction_angular_variance': var,
             }
 
     return gaze360_result
 
 
+@torch.no_grad()  # CRUCIAL!!!
 def kyoto_uni_algorithm():
     """
     Helper Function to preprocess_video, that uses the algorithm provided by
     Kyoto University.
     """
 
-    pass
+    # Step 1: Load the ML model.
+    # (n_frames is a hyper-parameter: the # of adjacent frames to process)
+    model = GazeNet(n_frames=7)
+
+    model_resource_dir = resources.files(kyoto_gazenet)
+    model_path = model_resource_dir / DEFAULT_GAZENET_MODEL_PATH
+
+    checkpoint = torch.load(model_path, map_location='cpu')
+
+    model.load_state_dict(checkpoint['state_dict'])
+
+    pass  # TODO implement
