@@ -179,6 +179,7 @@ def gaze360_algorithm(densepose_data, video_path):
 
             gaze = sperical_to_cantesian_vec(vec).detach().numpy()
             gaze = gaze.reshape((-1))  # ensure it's an array just in case
+            gaze[0] = -gaze[0]
 
             # Fix eye position to be relative to original image size:
             eyes = np.asarray(eyes).astype(float)
@@ -191,10 +192,12 @@ def gaze360_algorithm(densepose_data, video_path):
                 # and Y axis runs vertically from top to bottom.
                 'eye_position': eyes,
 
-                # TODO: Determine the coordinate system for the gaze directions
+                # 3D gaze unit vector with length 1, format is [X, Y, Z],
+                # where X axis runs ...
                 'gaze_direction': gaze,
-                'gaze_direction_spherical': vec,
-                'gaze_direction_angular_variance': var,
+                # 'gaze_direction_spherical': vec.detach().numpy(),
+
+                'gaze_direction_angular_variance': var.detach().numpy(),
             }
 
     return gaze360_result
