@@ -4,7 +4,7 @@ the vieo data of a therapy session.
 """
 
 
-def m_mutual_attention_span(p_gaze1, p_gaze2) -> float:
+def m_mutual_attention_span(video_metadata, p_gaze1, p_gaze2) -> float:
     """
     Obtains the mutual attention span metric between a therapist and a patient
     from preprocessed video recording data.
@@ -15,6 +15,9 @@ def m_mutual_attention_span(p_gaze1, p_gaze2) -> float:
 
     The algorthm performs best when there is 1 therapist & 1 patient.
 
+    @param video_metadata : a dictionary conatining metatdata of the video
+                            that we are deriving metrics from, including fps,
+                            running time, etc.
     @param p_gaze1 : preprocessed gaze data returned by preprocess_video() from
                      camera 1
     @param p_gaze2 : preprocessed gaze data returned by preprocess_video() from
@@ -26,7 +29,7 @@ def m_mutual_attention_span(p_gaze1, p_gaze2) -> float:
     pass
 
 
-def m_mutual_attention_rate():
+def m_mutual_attention_rate(video_metadata, p_gaze1, p_gaze2) -> float:
     """
     Obtains the mutual attention rate metric between a therapist and a patient
     from preprocessed video recording data.
@@ -37,6 +40,9 @@ def m_mutual_attention_rate():
 
     The algorthm performs best when there is 1 therapist & 1 patient.
 
+    @param video_metadata : a dictionary conatining metatdata of the video
+                            that we are deriving metrics from, including fps,
+                            running time, etc.
     @param p_gaze1 : preprocessed gaze data returned by preprocess_video() from
                      camera 1
     @param p_gaze2 : preprocessed gaze data returned by preprocess_video() from
@@ -48,7 +54,7 @@ def m_mutual_attention_rate():
     pass
 
 
-def m_joint_attention_span():
+def m_joint_attention_span(video_metadata, p_gaze1, p_gaze2) -> float:
     """
     Obtains the joint attention span metric between a therapist and a patient
     from preprocessed video recording data.
@@ -59,6 +65,9 @@ def m_joint_attention_span():
 
     The algorthm performs best when there is 1 therapist & 1 patient.
 
+    @param video_metadata : a dictionary conatining metatdata of the video
+                            that we are deriving metrics from, including fps,
+                            running time, etc.
     @param p_gaze1 : preprocessed gaze data returned by preprocess_video() from
                      camera 1
     @param p_gaze2 : preprocessed gaze data returned by preprocess_video() from
@@ -70,7 +79,7 @@ def m_joint_attention_span():
     pass
 
 
-def m_joint_attention_rate():
+def m_joint_attention_rate(video_metadata, p_gaze1, p_gaze2) -> float:
     """
     Obtains the joint attention rate metric between a therapist and a patient
     from preprocessed video recording data.
@@ -81,6 +90,9 @@ def m_joint_attention_rate():
 
     The algorthm performs best when there is 1 therapist & 1 patient.
 
+    @param video_metadata : a dictionary conatining metatdata of the video
+                            that we are deriving metrics from, including fps,
+                            running time, etc.
     @param p_gaze1 : preprocessed gaze data returned by preprocess_video() from
                      camera 1
     @param p_gaze2 : preprocessed gaze data returned by preprocess_video() from

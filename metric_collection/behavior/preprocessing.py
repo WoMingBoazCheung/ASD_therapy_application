@@ -40,6 +40,8 @@ def preprocess_video(file_path: str, use_body_position: bool = False):
                      (assume that the file exists and is a valid video file)
     @param use_body_position incorporate body position in gaze estimation,
                              affects the algorithm being used
+    @return a tuple: (video metadata dicitonary, preprocessed result data)
+            both of which need to be used in the metric algorithms
     """
     # Step 0: Gather metadata of the video that we are about to process.
     ffprobe = (
@@ -85,7 +87,17 @@ def preprocess_video(file_path: str, use_body_position: bool = False):
     else:
         result = kyoto_uni_algorithm(dp_data)  # TODO: implement
 
-    return result
+    # Before Returning: Gather some metadata about the video so that
+    # the metric algorithms can use them.
+    video_fps = iio.immeta(file_path, plugin='pyav')['fps']
+
+    video_metadata_dict = {
+        'num_frames': num_frames,
+        'fps': video_fps,
+        'running_time_sec': num_frames / video_fps,
+    }
+
+    return video_metadata_dict, result
 
 
 @torch.no_grad()  # CRUCIAL!!! Otherwise RAM usage blows up.
