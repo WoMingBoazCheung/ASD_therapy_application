@@ -77,15 +77,13 @@ def preprocess_video(file_path: str, use_body_position: bool = False):
     # Step 3: Postprocess the raw data from the DensePose algorithm
     # to get the head boxes & eye positions of all the people in all
     # the frames.
-    # TODO: If need to use KyotoU algorithm, then need to add body
-    # bounding box too.
     dp_data = process_densepose_result(dp_raw_data, num_frame_digits)
 
     # Step 4: Apply the appropriate gaze estimation algorithm on the data.
     if not use_body_position:
         result = gaze360_algorithm(dp_data, file_path)
     else:
-        result = kyoto_uni_algorithm(dp_data)  # TODO: implement
+        result = kyoto_uni_algorithm(dp_data)
 
     # Before Returning: Gather some metadata about the video so that
     # the metric algorithms can use them.
