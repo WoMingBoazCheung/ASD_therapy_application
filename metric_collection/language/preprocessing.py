@@ -12,7 +12,7 @@ from .diarize import diarize_recording, Diarization, Speakers
 from .transcribe import transcribe_recording, \
                         get_timestamped_words, get_timestamped_segments, \
                         TWords, TSegments
-from .helpers import to_sec
+from ..helpers import to_sec
 
 
 type DWords = list[tuple[int, int, str, str]]     # diarized words

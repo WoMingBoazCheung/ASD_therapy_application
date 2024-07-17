@@ -16,7 +16,7 @@ import imageio.v3 as iio
 from PIL import Image
 import torchvision.transforms as transforms
 
-from .helpers import sperical_to_cantesian_vec
+from ..helpers import sperical_to_cantesian_vec
 
 from .detection.densepose_apply_net import densepose_apply_net
 from .detection.densepose_postprocessing import process_densepose_result

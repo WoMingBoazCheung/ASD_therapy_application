@@ -6,7 +6,7 @@ the audio data of a therapy session.
 from functools import reduce
 
 from .preprocessing import PResults
-from .helpers import to_hour, to_sec
+from ..helpers import to_hour, to_sec
 
 
 type LanguageComplexity = dict[str, int]

@@ -3,6 +3,8 @@ Functions that return metrics related to behavior and can be obtained from
 the vieo data of a therapy session.
 """
 
+from ..helpers import to_hour
+
 
 def m_mutual_attention_span(video_metadata, p_gaze1, p_gaze2) -> float:
     """
@@ -51,7 +53,10 @@ def m_mutual_attention_rate(video_metadata, p_gaze1, p_gaze2) -> float:
             time the therapist and the patient are paying attention to each
             other (i.e. looking at each other) per unit hour
     """
-    pass
+    video_running_time = video_metadata['running_time_sec']
+    attention_span = m_mutual_attention_span(video_metadata, p_gaze1, p_gaze2)
+
+    return attention_span / to_hour(video_running_time)
 
 
 def m_joint_attention_span(video_metadata, p_gaze1, p_gaze2) -> float:
@@ -102,4 +107,7 @@ def m_joint_attention_rate(video_metadata, p_gaze1, p_gaze2) -> float:
             thing (i.e. looking at the same thing), but not each other, per
             unit hour
     """
-    pass
+    video_running_time = video_metadata['running_time_sec']
+    attention_span = m_joint_attention_span(video_metadata, p_gaze1, p_gaze2)
+
+    return attention_span / to_hour(video_running_time)
