@@ -37,6 +37,7 @@ CONFIG_FILE_PATH = 'densepose_rcnn_R_101_FPN_s1x.yaml'
 ML_MODEL_PATH = 'densepose_model.pkl'
 
 
+@torch.no_grad()  # CRITICAL!!! Otherwise RAM will overflow.
 def densepose_apply_net(input_path: str) -> list[dict]:
     """
     Runs DensePose on the input provided (may be an image or a directory of
@@ -80,32 +81,31 @@ def densepose_apply_net(input_path: str) -> list[dict]:
         img = read_image(file_name, format='BGR')
 
         # Running DensePose on one image:
-        with torch.no_grad():  # CRITICAL!!! Otherwise RAM will overflow.
+        outputs = predictor(img)['instances']
+        logger.info(f"Processing image: {file_name}")
 
-            outputs = predictor(img)['instances']
+        result = {"file_name": file_name}
 
-            logger.info(f"Processing image: {file_name}")
-            result = {"file_name": file_name}
-            if outputs.has('scores'):
-                result['scores'] = outputs.get('scores').cpu()
+        if outputs.has('scores'):
+            result['scores'] = outputs.get('scores').cpu()
 
-            if outputs.has('pred_boxes'):
-                result['pred_boxes_XYXY'] = (
-                    outputs
-                    .get('pred_boxes')
-                    .tensor
-                    .cpu()
-                )
-                if outputs.has('pred_densepose'):
-                    if isinstance(outputs.pred_densepose,
-                                  DensePoseChartPredictorOutput):
-                        extractor = DensePoseResultExtractor()
-                    elif isinstance(outputs.pred_densepose,
-                                    DensePoseEmbeddingPredictorOutput):
-                        extractor = DensePoseOutputsExtractor()
-                    result['pred_densepose'] = extractor(outputs)[0]
+        if outputs.has('pred_boxes'):
+            result['pred_boxes_XYXY'] = (
+                outputs
+                .get('pred_boxes')
+                .tensor
+                .cpu()
+            )
+            if outputs.has('pred_densepose'):
+                if isinstance(outputs.pred_densepose,
+                              DensePoseChartPredictorOutput):
+                    extractor = DensePoseResultExtractor()
+                elif isinstance(outputs.pred_densepose,
+                                DensePoseEmbeddingPredictorOutput):
+                    extractor = DensePoseOutputsExtractor()
+                result['pred_densepose'] = extractor(outputs)[0]
 
-            results.append(result)
+        results.append(result)
 
     # Returning the output data:
     logger.info("Results obtained and about to return from apply_net.")
