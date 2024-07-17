@@ -193,9 +193,15 @@ def gaze360_algorithm(densepose_data, video_path):
                 'eye_position': eyes,
 
                 # 3D gaze unit vector with length 1, format is [X, Y, Z],
-                # where X axis runs ...
+                # where X axis runs left to right, origin point at eye position
+                #     (at least it should be the case)
+                # where Y axis runs BOTTOM TO UP, origin point at eye position;
+                # where Z axis runs outward to inward;
+                # (Z = -1 means directly looking at camera, 1 means facing
+                # directly away from the camera)
                 'gaze_direction': gaze,
-                # 'gaze_direction_spherical': vec.detach().numpy(),
+
+                'gaze_direction_spherical': vec.cpu().detach().numpy(),
 
                 'gaze_direction_angular_variance': var.cpu().detach().numpy(),
             }
