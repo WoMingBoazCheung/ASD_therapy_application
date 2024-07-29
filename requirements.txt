@@ -22,6 +22,7 @@ detectron2 @ git+https://github.com/facebookresearch/detectron2.git@70f454304e1a
 detectron2-densepose @ git+https://github.com/facebookresearch/detectron2@70f454304e1a38378200459dd2dbca0f0f4a5ab4#subdirectory=projects/DensePose
 docopt==0.6.2
 dtw-python==1.4.4
+efficientnet_pytorch==0.7.1
 einops==0.8.0
 filelock==3.14.0
 fonttools==4.51.0
