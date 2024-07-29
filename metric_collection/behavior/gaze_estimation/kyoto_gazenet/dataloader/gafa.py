@@ -25,7 +25,7 @@ class GazeSeqDataset(Dataset):
         self.body_pos = anno_data["body_pos"]
         self.head_pos = anno_data["head_pos"]
         self.img_index = anno_data['index']
-        self.keypoints = anno_data['keypoins']
+        self.keypoints = anno_data['keypoints']
 
         # abort if no data
         if len(self.gazes) < n_frames:
@@ -119,7 +119,7 @@ class GazeSeqDataset(Dataset):
         idx = self.valid_index[idx]
 
         item_allframe = defaultdict(list)
-        for j in range(idx, idx+self.n_frames):
+        for j in range(idx, idx + self.n_frames):
 
             # read image
             img = cv2.imread(
