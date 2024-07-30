@@ -5,6 +5,7 @@ the vieo data of a therapy session.
 
 from itertools import combinations
 import numpy as np
+import math
 
 from ..helpers import to_hour
 
@@ -46,8 +47,8 @@ def m_mutual_attention_span(video_metadata, p_gaze) -> float:
                 var1 = frame[person_id1]['gaze_direction_angular_variance']
                 var2 = frame[person_id2]['gaze_direction_angular_variance']
             else:
-                var1 = np.radians(DEFAULT_FOV_DEG)
-                var2 = np.radians(DEFAULT_FOV_DEG)
+                var1 = math.radians(DEFAULT_FOV_DEG)
+                var2 = math.radians(DEFAULT_FOV_DEG)
 
             cross_prod = np.cross(vec1, vec2)
             cross_prod_mag = np.linalg.norm(cross_prod)
@@ -120,8 +121,8 @@ def m_joint_attention_span(video_metadata, p_gaze) -> float:
                 var1 = frame[person_id1]['gaze_direction_angular_variance']
                 var2 = frame[person_id2]['gaze_direction_angular_variance']
             else:
-                var1 = np.radians(DEFAULT_FOV_DEG)
-                var2 = np.radians(DEFAULT_FOV_DEG)
+                var1 = math.radians(DEFAULT_FOV_DEG)
+                var2 = math.radians(DEFAULT_FOV_DEG)
 
             cross_prod = np.cross(vec1, vec2)
             cross_prod_mag = np.linalg.norm(cross_prod)
