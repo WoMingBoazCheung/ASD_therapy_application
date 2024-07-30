@@ -209,8 +209,8 @@ def gaze360_algorithm(densepose_data, video_path):
                 # 3D gaze unit vector with length 1, format is [X, Y, Z],
                 # where X axis runs left to right, origin point at eye position
                 #     (at least it should be the case)
-                # where Y axis runs BOTTOM TO UP, origin point at eye position;
-                # where Z axis runs outward to inward;
+                # where Y axis runs BOTTOM TO UP, origin point at eye position
+                # where Z axis runs outward to inward
                 # (Z = -1 means directly looking at camera, 1 means facing
                 # directly away from the camera)
                 'gaze_direction': gaze,
@@ -372,14 +372,34 @@ def kyoto_uni_algorithm(densepose_data, video_path):
                 dvs = input_body_dvs.cpu().unsqueeze(0)
                 gaze_result, _, _ = model(images, head_masks, dvs)
 
-            gaze_direction = gaze_result['direction'][0].cpu()
-            gaze_confidence = gaze_result['kappa'][0].cpu()
+            # Fix eye position to be relative to original image size:
+            eyes = np.asarray(eyes).astype(float)
+            eyes[0] = eyes[0] / float(frames[frame_index].shape[1])
+            eyes[1] = eyes[1] / float(frames[frame_index].shape[0])
 
+            gaze_direction = gaze_result['direction'][0].cpu().detach().numpy()
+            gaze_confidence = gaze_result['kappa'][0].cpu().detach().numpy()
+
+            # Original algorithm returns gaze directions of all input frames,
+            # but the final result only needs the first frame's result.
+            # (the frame that we're actually calculating the result for)
             gazenet_result[frame_index][person_id] = {
-                'gaze_dir': gaze_direction,
-                'gaze_confidence': gaze_confidence,
+                # Relative eye position, values in range [0, 1],
+                # format is [X, Y], where X axis runs horizonally left to right
+                # and Y axis runs vertically from top to bottom.
+                'eye_position': eyes,
 
-                'gaze_raw': gaze_result,
+                # The gaze direction returned is already cartesian.
+                # 3D gaze unit vector with length 1, format is [X, Y, Z],
+                # (the X, Y, Z values can be negative or positive)
+                # where X axis runs left to right, origin point at eye position
+                # where Y axis runs TOP TO BOTTOM, origin point at eye position
+                # where Z axis runs outward to inward
+                # (Z = -1 means directly looking at camera, 1 means facing
+                # directly away from the camera)
+                'gaze_direction': gaze_direction[0],
+
+                'gaze_confidence': gaze_confidence[0],
             }
 
     return gazenet_result
