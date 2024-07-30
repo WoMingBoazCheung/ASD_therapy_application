@@ -31,7 +31,10 @@ def m_mutual_attention_span(video_metadata, p_gaze) -> float:
     video_fps = video_metadata['fps']
 
     frame_count = 0
-    for frame in p_gaze:
+
+    for frame_id in p_gaze:  # loops through keys btw
+        frame = p_gaze[frame_id]
+
         if len(frame.keys) < 2:
             continue
 
@@ -98,7 +101,10 @@ def m_joint_attention_span(video_metadata, p_gaze) -> float:
     video_fps = video_metadata['fps']
 
     frame_count = 0
-    for frame in p_gaze:
+
+    for frame_id in p_gaze:
+        frame = p_gaze[frame_id]
+
         if len(frame.keys) < 2:
             continue
 
