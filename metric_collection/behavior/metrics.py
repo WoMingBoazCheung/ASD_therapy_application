@@ -35,7 +35,7 @@ def m_mutual_attention_span(video_metadata, p_gaze) -> float:
     for frame_id in p_gaze:  # loops through keys btw
         frame = p_gaze[frame_id]
 
-        if len(frame.keys) < 2:
+        if len(frame.keys()) < 2:
             continue
 
         for person_id1, person_id2 in combinations(frame, 2):
@@ -105,12 +105,13 @@ def m_joint_attention_span(video_metadata, p_gaze) -> float:
     for frame_id in p_gaze:
         frame = p_gaze[frame_id]
 
-        if len(frame.keys) < 2:
+        if len(frame.keys()) < 2:
             continue
 
         for person_id1, person_id2 in combinations(frame, 2):
-            eye1 = np.reshape(frame[person_id1]['eye_position'], 3)
-            eye2 = np.reshape(frame[person_id2]['eye_position'], 3)
+            # Array of 2 to array of 3 elements:
+            eye1 = np.append(frame[person_id1]['eye_position'], 0)
+            eye2 = np.append(frame[person_id2]['eye_position'], 0)
 
             vec1 = frame[person_id1]['gaze_direction']
             vec2 = frame[person_id2]['gaze_direction']

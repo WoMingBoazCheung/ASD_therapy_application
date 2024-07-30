@@ -55,7 +55,7 @@ def m_mutual_attention_span(video_1_metadata, video_2_metadata,
         frame1 = p_frames1[frame_id]
         frame2 = p_frames2[frame_id]
 
-        if len(frame1.keys) < 2 or len(frame2.keys) < 2:
+        if len(frame1.keys()) < 2 or len(frame2.keys()) < 2:
             continue
 
         frame1_pass = False
@@ -184,13 +184,14 @@ def m_joint_attention_span(video_1_metadata, video_2_metadata,
         frame1 = p_frames1[frame_id]
         frame2 = p_frames2[frame_id]
 
-        if len(frame1.keys) < 2 or len(frame2.keys) < 2:
+        if len(frame1.keys()) < 2 or len(frame2.keys()) < 2:
             continue
 
         frame1_pass = False
         for person_id1, person_id2 in combinations(frame1, 2):
-            eye1 = np.reshape(frame1[person_id1]['eye_position'], 3)
-            eye2 = np.reshape(frame1[person_id2]['eye_position'], 3)
+            # Array of 2 to array of 3 elements:
+            eye1 = np.append(frame1[person_id1]['eye_position'], 0)
+            eye2 = np.append(frame1[person_id2]['eye_position'], 0)
 
             vec1 = frame1[person_id1]['gaze_direction']
             vec2 = frame1[person_id2]['gaze_direction']
@@ -219,8 +220,9 @@ def m_joint_attention_span(video_1_metadata, video_2_metadata,
 
         frame2_pass = False
         for person_id1, person_id2 in combinations(frame2, 2):
-            eye1 = np.reshape(frame2[person_id1]['eye_position'], 3)
-            eye2 = np.reshape(frame2[person_id2]['eye_position'], 3)
+            # Array of 2 to array of 3 elements:
+            eye1 = np.append(frame2[person_id1]['eye_position'], 0)
+            eye2 = np.append(frame2[person_id2]['eye_position'], 0)
 
             vec1 = frame2[person_id1]['gaze_direction']
             vec2 = frame2[person_id2]['gaze_direction']
