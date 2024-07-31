@@ -63,9 +63,9 @@ def m_mutual_attention_span(video_1_metadata, video_2_metadata,
             vec1 = frame1[person_id1]['gaze_direction']
             vec2 = frame1[person_id2]['gaze_direction']
 
-            if 'gaze_direction_angular_variance' in frame1[person_id1]:
-                var1 = frame1[person_id1]['gaze_direction_angular_variance'][0]
-                var2 = frame1[person_id2]['gaze_direction_angular_variance'][0]
+            if 'gaze_angular_variance' in frame1[person_id1]:
+                var1 = frame1[person_id1]['gaze_angular_variance']
+                var2 = frame1[person_id2]['gaze_angular_variance']
             else:
                 var1 = np.radians(DEFAULT_FOV_DEG)
                 var2 = np.radians(DEFAULT_FOV_DEG)
@@ -83,9 +83,9 @@ def m_mutual_attention_span(video_1_metadata, video_2_metadata,
             vec1 = frame2[person_id1]['gaze_direction']
             vec2 = frame2[person_id2]['gaze_direction']
 
-            if 'gaze_direction_angular_variance' in frame2[person_id1]:
-                var1 = frame2[person_id1]['gaze_direction_angular_variance'][0]
-                var2 = frame2[person_id2]['gaze_direction_angular_variance'][0]
+            if 'gaze_angular_variance' in frame2[person_id1]:
+                var1 = frame2[person_id1]['gaze_angular_variance']
+                var2 = frame2[person_id2]['gaze_angular_variance']
             else:
                 var1 = np.radians(DEFAULT_FOV_DEG)
                 var2 = np.radians(DEFAULT_FOV_DEG)
@@ -196,9 +196,9 @@ def m_joint_attention_span(video_1_metadata, video_2_metadata,
             vec1 = frame1[person_id1]['gaze_direction']
             vec2 = frame1[person_id2]['gaze_direction']
 
-            if 'gaze_direction_angular_variance' in frame1[person_id1]:
-                var1 = frame1[person_id1]['gaze_direction_angular_variance'][0]
-                var2 = frame1[person_id2]['gaze_direction_angular_variance'][0]
+            if 'gaze_angular_variance' in frame1[person_id1]:
+                var1 = frame1[person_id1]['gaze_angular_variance']
+                var2 = frame1[person_id2]['gaze_angular_variance']
             else:
                 var1 = np.radians(DEFAULT_FOV_DEG)
                 var2 = np.radians(DEFAULT_FOV_DEG)
@@ -227,9 +227,9 @@ def m_joint_attention_span(video_1_metadata, video_2_metadata,
             vec1 = frame2[person_id1]['gaze_direction']
             vec2 = frame2[person_id2]['gaze_direction']
 
-            if 'gaze_direction_angular_variance' in frame2[person_id1]:
-                var1 = frame2[person_id1]['gaze_direction_angular_variance'][0]
-                var2 = frame2[person_id2]['gaze_direction_angular_variance'][0]
+            if 'gaze_angular_variance' in frame2[person_id1]:
+                var1 = frame2[person_id1]['gaze_angular_variance']
+                var2 = frame2[person_id2]['gaze_angular_variance']
             else:
                 var1 = np.radians(DEFAULT_FOV_DEG)
                 var2 = np.radians(DEFAULT_FOV_DEG)
