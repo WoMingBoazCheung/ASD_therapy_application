@@ -239,6 +239,7 @@ def kyoto_uni_algorithm(densepose_data, video_path):
 
     if torch.cuda.is_available():
         checkpoint = torch.load(model_path)
+        model.cuda()
     else:
         checkpoint = torch.load(model_path, map_location='cpu')
 
