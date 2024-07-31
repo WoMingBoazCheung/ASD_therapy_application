@@ -7,12 +7,11 @@ each other.
 
 from itertools import combinations
 import numpy as np
-import math
 
 from ..helpers import to_hour
 
 # Default FOV degree of a person; hyperparameter
-DEFAULT_FOV_DEG = 15 / 2  # Divide by 2 cause FOV is cone shaped
+DEFAULT_FOV_DEG = 30 / 2  # Divide by 2 cause FOV is cone shaped
 
 
 def m_mutual_attention_span(video_1_metadata, video_2_metadata,
@@ -65,11 +64,11 @@ def m_mutual_attention_span(video_1_metadata, video_2_metadata,
             vec2 = frame1[person_id2]['gaze_direction']
 
             if 'gaze_direction_angular_variance' in frame1[person_id1]:
-                var1 = frame1[person_id1]['gaze_direction_angular_variance']
-                var2 = frame1[person_id2]['gaze_direction_angular_variance']
+                var1 = frame1[person_id1]['gaze_direction_angular_variance'][0]
+                var2 = frame1[person_id2]['gaze_direction_angular_variance'][0]
             else:
-                var1 = math.radians(DEFAULT_FOV_DEG)
-                var2 = math.radians(DEFAULT_FOV_DEG)
+                var1 = np.radians(DEFAULT_FOV_DEG)
+                var2 = np.radians(DEFAULT_FOV_DEG)
 
             cross_prod = np.cross(vec1, vec2)
             cross_prod_mag = np.linalg.norm(cross_prod)
@@ -85,11 +84,11 @@ def m_mutual_attention_span(video_1_metadata, video_2_metadata,
             vec2 = frame2[person_id2]['gaze_direction']
 
             if 'gaze_direction_angular_variance' in frame2[person_id1]:
-                var1 = frame2[person_id1]['gaze_direction_angular_variance']
-                var2 = frame2[person_id2]['gaze_direction_angular_variance']
+                var1 = frame2[person_id1]['gaze_direction_angular_variance'][0]
+                var2 = frame2[person_id2]['gaze_direction_angular_variance'][0]
             else:
-                var1 = math.radians(DEFAULT_FOV_DEG)
-                var2 = math.radians(DEFAULT_FOV_DEG)
+                var1 = np.radians(DEFAULT_FOV_DEG)
+                var2 = np.radians(DEFAULT_FOV_DEG)
 
             cross_prod = np.cross(vec1, vec2)
             cross_prod_mag = np.linalg.norm(cross_prod)
@@ -198,11 +197,11 @@ def m_joint_attention_span(video_1_metadata, video_2_metadata,
             vec2 = frame1[person_id2]['gaze_direction']
 
             if 'gaze_direction_angular_variance' in frame1[person_id1]:
-                var1 = frame1[person_id1]['gaze_direction_angular_variance']
-                var2 = frame1[person_id2]['gaze_direction_angular_variance']
+                var1 = frame1[person_id1]['gaze_direction_angular_variance'][0]
+                var2 = frame1[person_id2]['gaze_direction_angular_variance'][0]
             else:
-                var1 = math.radians(DEFAULT_FOV_DEG)
-                var2 = math.radians(DEFAULT_FOV_DEG)
+                var1 = np.radians(DEFAULT_FOV_DEG)
+                var2 = np.radians(DEFAULT_FOV_DEG)
 
             cross_prod = np.cross(vec1, vec2)
             cross_prod_mag = np.linalg.norm(cross_prod)
@@ -229,11 +228,11 @@ def m_joint_attention_span(video_1_metadata, video_2_metadata,
             vec2 = frame2[person_id2]['gaze_direction']
 
             if 'gaze_direction_angular_variance' in frame2[person_id1]:
-                var1 = frame2[person_id1]['gaze_direction_angular_variance']
-                var2 = frame2[person_id2]['gaze_direction_angular_variance']
+                var1 = frame2[person_id1]['gaze_direction_angular_variance'][0]
+                var2 = frame2[person_id2]['gaze_direction_angular_variance'][0]
             else:
-                var1 = math.radians(DEFAULT_FOV_DEG)
-                var2 = math.radians(DEFAULT_FOV_DEG)
+                var1 = np.radians(DEFAULT_FOV_DEG)
+                var2 = np.radians(DEFAULT_FOV_DEG)
 
             cross_prod = np.cross(vec1, vec2)
             cross_prod_mag = np.linalg.norm(cross_prod)
