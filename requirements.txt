@@ -18,8 +18,8 @@ contourpy==1.2.1
 cycler==0.12.1
 Cython==3.0.10
 decorator==5.1.1
-detectron2 @ git+https://github.com/facebookresearch/detectron2.git@70f454304e1a38378200459dd2dbca0f0f4a5ab4
-detectron2-densepose @ git+https://github.com/facebookresearch/detectron2@70f454304e1a38378200459dd2dbca0f0f4a5ab4#subdirectory=projects/DensePose
+detectron2 @ git+https://github.com/facebookresearch/detectron2.git
+detectron2-densepose @ git+https://github.com/facebookresearch/detectron2#subdirectory=projects/DensePose
 docopt==0.6.2
 dtw-python==1.4.4
 efficientnet_pytorch==0.7.1
