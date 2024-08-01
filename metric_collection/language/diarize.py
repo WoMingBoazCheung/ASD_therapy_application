@@ -4,7 +4,7 @@ Functions for diarizing the audio recording of a therapy session.
 
 from pyannote.audio import Pipeline
 
-from .helpers import to_ms, timed
+from ..helpers import to_ms, timed
 
 # NOTE: In order to use Pyannote-Audio's pretrained diarization model,
 # we would have to go on the HuggingFace AI model marketplace and
