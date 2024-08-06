@@ -24,6 +24,14 @@ def to_sec(ms: int) -> int:
     return int(round(ms / 1000.0))
 
 
+def to_sec_f(ms: int) -> float:
+    """
+    Helper function that converts an integer millisecond value to
+    its corresponding second value WITHOUT rounding.
+    """
+    return ms / 1000.0
+
+
 def to_hour(sec: int) -> float:
     """
     Helper function that converts an integer second value to

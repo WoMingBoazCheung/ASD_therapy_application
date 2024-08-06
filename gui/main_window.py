@@ -3,8 +3,11 @@ The class for the main dashboard of the application.
 As of right now, this is the window that displays upon starting the app.
 """
 
-from PyQt6.QtWidgets import QMainWindow, QPushButton, QDialog
+from PyQt6.QtWidgets import QMainWindow, QHBoxLayout, QWidget
 from PyQt6.QtCore import QSize
+
+from .patient_list import PatientList
+from .patient_overview import PatientOverview
 
 
 class MainWindow(QMainWindow):
@@ -14,18 +17,18 @@ class MainWindow(QMainWindow):
         super().__init__()
 
         self.setWindowTitle("ASD Therapy Assistant")
-        self.setFixedSize(QSize(800, 600))  # QSize(width, height)
+        self.setMinimumSize(QSize(900, 600))  # QSize(width, height)
 
-        button = QPushButton("Press Me")
-        # button.setCheckable(True)  # this sets the button to togglable
-        button.clicked.connect(self.button_clicked)  # callback function
+        main_widget = QWidget(self)
 
-        self.setCentralWidget(button)
+        main_layout = QHBoxLayout()
+        main_layout.addWidget(
+            PatientList(parent=main_widget)
+        )
+        main_layout.addWidget(
+            PatientOverview(parent=main_widget)
+        )
 
-    def button_clicked(self, s):
-        print("Button is clicked!", s)
+        main_widget.setLayout(main_layout)
 
-        dialog = QDialog(self)
-        dialog.setWindowTitle("Test Dialog Window")
-        dialog.setFixedSize(QSize(300, 150))
-        dialog.exec()
+        self.setCentralWidget(main_widget)
