@@ -18,7 +18,9 @@ class PatientListItem(QListWidgetItem):
     def __init__(self, patient):
         super().__init__()
 
-        self.setText(patient.alias)
+        self.setText(
+            f"{patient.alias} ({patient.get_age_years()})"
+        )
 
 
 class AddNewPatientButton(QPushButton):
