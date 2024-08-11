@@ -7,6 +7,7 @@ and the class that represents the button that adds a new patient.
 from PyQt6.QtWidgets import (
         QGroupBox, QListWidget, QListWidgetItem, QVBoxLayout, QPushButton
 )
+from model.patient import Patient
 
 
 class PatientListItem(QListWidgetItem):
@@ -15,8 +16,9 @@ class PatientListItem(QListWidgetItem):
     Clicking on it results in the overview displaying data of the patient.
     """
 
-    def __init__(self, patient):
+    def __init__(self, patient: Patient):
         super().__init__()
+        self.patient = patient  # link to patient's data in here
 
         self.setText(
             f"{patient.alias} ({patient.get_age_years()})"
@@ -36,25 +38,33 @@ class AddNewPatientButton(QPushButton):
 
 class PatientList(QGroupBox):
     """
-    List of patients on the right side of the main window, also contains
-    the button for adding a new patient.
+    Widget that contains the list of patients on the right side of the main
+    window, also contains the button for adding a new patient.
     """
 
-    def __init__(self, patients, parent):
+    def __init__(self, patients: list[Patient], parent):
         super().__init__("Patients", parent=parent)
 
         self.setMaximumWidth(300)
 
-        patient_list = QListWidget(self)
+        self.patient_list = QListWidget(self)
         for patient in patients:
-            patient_list.addItem(
+            self.patient_list.addItem(
                 PatientListItem(patient)
             )
+        self.patient_list.itemSelectionChanged.connect(self.patient_changed)
 
         layout = QVBoxLayout()
         layout.addWidget(
             AddNewPatientButton()
         )
-        layout.addWidget(patient_list)
+        layout.addWidget(self.patient_list)
 
         self.setLayout(layout)
+
+    def patient_changed(self):
+        """
+        The function where the selected patient is changed.
+        """
+        item = self.patient_list.currentItem()  # item is a QListWidgetItem
+        print(f"{item.patient.name} ({item.patient.alias})")

@@ -5,6 +5,8 @@ Main entry point for the application.
 from PyQt6.QtWidgets import QApplication
 from gui.main_window import MainWindow
 
+APP_VERSION = '0.1.0'
+
 
 def main():
     """
@@ -19,7 +21,7 @@ def main():
     # but we need to run the show() method to display the window, since windows
     # without parent widgets (such as this one) are invisible by default.
     # Note: The app will exit by default when the last window is closed.
-    window = MainWindow()
+    window = MainWindow(APP_VERSION)
     window.show()
 
     # Starts the event loop of the application:

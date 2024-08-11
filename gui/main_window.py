@@ -13,12 +13,12 @@ from .patient_overview import PatientOverview
 
 class MainWindow(QMainWindow):
 
-    def __init__(self):
+    def __init__(self, app_version: str):
         # Note that we must call the superclass's constructor first.
         super().__init__()
 
         # Setting up the window:
-        self.setWindowTitle('ASD Therapy Assistant')
+        self.setWindowTitle(f"ASD Therapy Assistant - v{app_version}")
         self.setMinimumSize(QSize(900, 600))  # QSize(width, height)
 
         # Initializing data:
@@ -29,7 +29,8 @@ class MainWindow(QMainWindow):
 
             patients = db['patients']
 
-        # Setting up UI:
+        # Setting up UI: Note that sub-widgets must be wrapped in a parent
+        # widget; they should be arranged in a layout, then put in the parent.
         main_widget = QWidget(self)
 
         main_layout = QHBoxLayout()
