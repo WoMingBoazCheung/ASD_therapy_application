@@ -7,8 +7,8 @@ import shelve
 from PyQt6.QtWidgets import QMainWindow, QHBoxLayout, QWidget
 from PyQt6.QtCore import QSize
 
-from .patient_list import PatientList
-from .patient_overview import PatientOverview
+from gui.sidebar import Sidebar
+from gui.overview import Overview
 
 
 class MainWindow(QMainWindow):
@@ -33,13 +33,15 @@ class MainWindow(QMainWindow):
         # widget; they should be arranged in a layout, then put in the parent.
         main_widget = QWidget(self)
 
+        self.overview = Overview(parent=main_widget)
+        self.sidebar = Sidebar(
+            patients=patients, parent=main_widget,
+            new_patient_callback=self.overview.change_displayed_widget
+        )
+
         main_layout = QHBoxLayout()
-        main_layout.addWidget(
-            PatientList(patients=patients, parent=main_widget)
-        )
-        main_layout.addWidget(
-            PatientOverview(parent=main_widget)
-        )
+        main_layout.addWidget(self.sidebar)
+        main_layout.addWidget(self.overview)
 
         main_widget.setLayout(main_layout)
 

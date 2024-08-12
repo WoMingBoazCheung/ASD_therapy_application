@@ -30,20 +30,21 @@ class AddNewPatientButton(QPushButton):
     The button that adds a new patient.
     """
 
-    def __init__(self):
+    def __init__(self, click_callback):
         super().__init__()
 
         self.setText('Add New Patient')
+        self.clicked.connect(click_callback)
 
 
-class PatientList(QGroupBox):
+class Sidebar(QGroupBox):
     """
     Widget that contains the list of patients on the right side of the main
     window, also contains the button for adding a new patient.
     """
 
-    def __init__(self, patients: list[Patient], parent):
-        super().__init__("Patients", parent=parent)
+    def __init__(self, patients: list[Patient], parent, new_patient_callback):
+        super().__init__('Patients', parent=parent)
 
         self.setMaximumWidth(300)
 
@@ -56,7 +57,7 @@ class PatientList(QGroupBox):
 
         layout = QVBoxLayout()
         layout.addWidget(
-            AddNewPatientButton()
+            AddNewPatientButton(new_patient_callback)
         )
         layout.addWidget(self.patient_list)
 
@@ -68,3 +69,5 @@ class PatientList(QGroupBox):
         """
         item = self.patient_list.currentItem()  # item is a QListWidgetItem
         print(f"{item.patient.name} ({item.patient.alias})")
+
+        # TODO: call callback function to update patient displayed
