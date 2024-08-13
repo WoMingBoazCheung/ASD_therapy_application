@@ -5,7 +5,7 @@ Dataclass for a patient.
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 
-from .session import Session
+from model.session import Session
 
 
 @dataclass

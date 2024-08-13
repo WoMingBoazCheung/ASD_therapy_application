@@ -12,6 +12,7 @@ from gui.overview import Overview
 
 
 class MainWindow(QMainWindow):
+    """Main window / dashboard of the app."""
 
     def __init__(self, app_version: str):
         # Note that we must call the superclass's constructor first.
@@ -21,22 +22,14 @@ class MainWindow(QMainWindow):
         self.setWindowTitle(f"ASD Therapy Assistant - v{app_version}")
         self.setMinimumSize(QSize(900, 600))  # QSize(width, height)
 
-        # Initializing data:
-        with shelve.open('database') as db:
-            # db['patients'] should contain the list of Patient objects
-            if 'patients' not in db:  # file not exist or opened first time
-                db['patients'] = []
-
-            patients = db['patients']
-
         # Setting up UI: Note that sub-widgets must be wrapped in a parent
         # widget; they should be arranged in a layout, then put in the parent.
         main_widget = QWidget(self)
 
         self.overview = Overview(parent=main_widget)
         self.sidebar = Sidebar(
-            patients=patients, parent=main_widget,
-            new_patient_callback=self.overview.change_displayed_widget
+            parent=main_widget,
+            select_patient_callback=self.overview.change_displayed_patient
         )
 
         main_layout = QHBoxLayout()

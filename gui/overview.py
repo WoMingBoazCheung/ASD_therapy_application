@@ -6,22 +6,13 @@ Displays placeholder message if no patient is selected.
 
 from PyQt6.QtWidgets import (
     QWidget, QGroupBox, QVBoxLayout, QLabel, QStackedLayout,
-    QGridLayout
+    # QGridLayout
 )
 from PyQt6.QtCore import Qt
 
+from model.patient import Patient
+
 from PyQt6.QtGui import QPalette, QColor
-
-
-class Color(QWidget):
-
-    def __init__(self, color):
-        super(Color, self).__init__()
-        self.setAutoFillBackground(True)
-
-        palette = self.palette()
-        palette.setColor(QPalette.ColorRole.Window, QColor(color))
-        self.setPalette(palette)
 
 
 class NoPatientLabel(QWidget):
@@ -35,16 +26,20 @@ class NoPatientLabel(QWidget):
             QLabel('Select a patient to begin.'),
             alignment=Qt.AlignmentFlag.AlignCenter
         )
-
         self.setLayout(layout)
 
 
-class PatientOverview(QGridLayout):
+class PatientOverview(QWidget):
+    """Overview of a selected patient."""
 
     def __init__(self):
         super().__init__()
 
-        pass
+        self.setAutoFillBackground(True)
+
+        palette = self.palette()
+        palette.setColor(QPalette.ColorRole.Window, QColor('blue'))
+        self.setPalette(palette)
 
 
 class Overview(QGroupBox):
@@ -61,21 +56,19 @@ class Overview(QGroupBox):
         # center. Upon selection of a patient, this widget should update to
         # display the details of that patient, plus other functionalities.
 
-        self.master_layout = QStackedLayout()
-        self.widgets = [
-            NoPatientLabel(),
-            Color('blue'),
-        ]
-        for widget in self.widgets:
-            self.master_layout.addWidget(widget)  # default index is 0
+        self.initial_label = NoPatientLabel()
+        self.patient_overview = PatientOverview()
 
-        self.setLayout(self.master_layout)
+        self.layout = QStackedLayout()
+        self.layout.addWidget(self.initial_label)  # default
+        self.layout.addWidget(self.patient_overview)
 
-    def change_displayed_widget(self):
+        self.setLayout(self.layout)
+
+    def change_displayed_patient(self, patient: Patient):
         """
-        Callback function to change the widget displayed at the front of the
-        stacked layout.
+        Callback function to change the patient displayed.
         """
-        current_index = self.master_layout.currentIndex()
-        next_index = (current_index + 1) % len(self.widgets)
-        self.master_layout.setCurrentIndex(next_index)
+        self.layout.setCurrentIndex(1)  # display patient overview
+
+        print(f"{patient.name} ({patient.alias})")

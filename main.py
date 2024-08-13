@@ -10,7 +10,7 @@ APP_VERSION = '0.1.0'
 
 def main():
     """
-    Application entry point, does not take parameters (subject to change).
+    Application entry point, does not take parameters now (subject to change).
     """
     # This creates the application (NOT the window), contains the event loop.
     # Note that [] means that the application does not take command line
