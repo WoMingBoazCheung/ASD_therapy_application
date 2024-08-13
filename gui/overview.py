@@ -4,6 +4,7 @@ from the patient list.
 Displays placeholder message if no patient is selected.
 """
 
+import shelve
 from PyQt6.QtWidgets import (
     QWidget, QGroupBox, QVBoxLayout, QHBoxLayout, QLabel, QStackedLayout,
     QListWidget, QListWidgetItem, QPushButton,
@@ -12,6 +13,7 @@ from PyQt6.QtCore import Qt
 
 from model.patient import Patient
 from model.session import Session
+from gui.session.new import NewSession
 
 
 class NoPatientLabel(QWidget):
@@ -55,6 +57,8 @@ class PatientOverview(QWidget):
 
         # Note: Initially this widget should be in an empty state, since
         # no patient would have been selected. Update with callback func.
+        self.patient = None
+
         self.name_label = QLabel('', self)
         self.alias_label = QLabel('', self)
         self.age_label = QLabel('', self)
@@ -67,7 +71,7 @@ class PatientOverview(QWidget):
         self.edit_patient_button.clicked.connect(self.edit_patient_clicked)
 
         # Button to add a new session to a patient:
-        self.new_session_button = QPushButton('Add New Session')
+        self.new_session_button = QPushButton('Submit a New Session')
         self.new_session_button.clicked.connect(self.new_session_clicked)
 
         layout = QVBoxLayout()
@@ -89,12 +93,37 @@ class PatientOverview(QWidget):
         Callback method for displaying a patient's data (from initial state).
         Also used to switch from displaying one patient's data to another.
         """
+        self.patient = patient
+
         self.name_label.setText(f"Patient Name: {patient.name}")
         self.alias_label.setText(f"Patient Alias: {patient.alias}")
         self.age_label.setText(f"Patient Age: {patient.get_age_years()}")
 
         self.session_list.clear()
         for session in patient.sessions:
+            self.session_list.addItem(SessionListItem(session))
+        self.session_list.update()
+
+    def load_sessions(self):
+        """
+        Loads the list of all sessions for current patient, used upon update.
+        Replace the stored copy of patient with a new copy IN PLACE.
+        !!! Assume self.patient still exists in DB.
+        """
+        with shelve.open('database') as db:
+            patients = db['patients']
+            for patient in patients:
+                if patient.uuid == self.patient.uuid:
+                    self.patient = patient
+                    break
+
+    def refresh_session_list(self):
+        """
+        Refresh the embedded session list in the patient overview.
+        Assumes that self.patient.sessions contains the correct data.
+        """
+        self.session_list.clear()
+        for session in self.patient.sessions:
             self.session_list.addItem(SessionListItem(session))
         self.session_list.update()
 
@@ -110,7 +139,13 @@ class PatientOverview(QWidget):
         Callback upon clicking the new session button. Creates a dialog window
         to create a new session. Background freezes until dialog is dismissed.
         """
-        pass  # TODO
+        dialog = NewSession(self.patient, self)  # assumes self.patient exists
+        if dialog.exec():
+            # new session added successfully, refresh UI
+            self.load_sessions()
+            self.refresh_session_list()
+        else:
+            pass  # canceled, no action
 
 
 class Overview(QGroupBox):

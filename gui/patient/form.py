@@ -27,10 +27,10 @@ class PatientFormLayout(QFormLayout):
         self.addRow("Birthday (Y-M-D):", self.birthday_field)
 
     def get_name(self) -> str:
-        return self.name_field.text()
+        return self.name_field.text().strip()
 
     def get_alias(self) -> str:
-        return self.alias_field.text()
+        return self.alias_field.text().strip()
 
     def get_birthday(self) -> date:
         return self.birthday_field.date().toPyDate()

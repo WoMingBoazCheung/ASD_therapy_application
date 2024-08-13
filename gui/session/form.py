@@ -1,0 +1,113 @@
+"""
+File containing the class for the form widget for creating / editing a session.
+"""
+
+from datetime import date
+from PyQt6.QtWidgets import (
+    QFormLayout, QDateEdit, QPushButton, QHBoxLayout, QLabel,
+    QFileDialog,
+)
+from PyQt6.QtCore import QDir, QFileInfo
+
+
+class SessionFormLayout(QFormLayout):
+    """Form layout for a session."""
+
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.parent_widget = parent  # for use in defining modals
+
+        self.session_date_field = QDateEdit()
+        self.session_date_field.setDisplayFormat('yyyy-MM-dd')
+
+        self.current_file_path = ''
+        self.current_therapist_input_path = ''
+
+        self.browse_button = QPushButton('Browse')
+        self.browse_button.clicked.connect(self.file_dialog)
+
+        self.therapist_input_browse_button = QPushButton('Browse')
+        self.therapist_input_browse_button.clicked.connect(
+            self.therapist_file_dialog
+        )
+
+        self.file_path_label = QLabel()  # empty initially
+        self.therapist_file_path_label = QLabel()
+
+        browse_layout = QHBoxLayout()
+        browse_layout.addWidget(self.file_path_label)
+        browse_layout.addWidget(self.browse_button)
+
+        therapist_browse_layout = QHBoxLayout()
+        therapist_browse_layout.addWidget(self.therapist_file_path_label)
+        therapist_browse_layout.addWidget(self.therapist_input_browse_button)
+
+        self.addRow("Session Date:", self.session_date_field)
+        self.addRow("Session Recording:", browse_layout)
+        self.addRow("Therapist Voice Input:", )
+
+    def get_session_date(self) -> date:
+        return self.session_date_field.date().toPyDate()
+
+    def get_file_path(self) -> str:
+        return self.current_file_path  # absolute path
+
+    def get_therapist_file_path(self) -> str:
+        return self.current_therapist_input_path  # absolute path
+
+    def file_dialog(self):
+        # Configure and open up a file browsing dialog:
+        dialog = QFileDialog(self.parent_widget)
+        dialog.setDirectory(QDir.current())
+        dialog.setFileMode(QFileDialog.FileMode.ExistingFile)
+        dialog.setNameFilter("Video files (*.mp4)")
+
+        if dialog.exec():
+            file_path = dialog.selectedFiles()[0]  # take first of a list
+            if file_path:
+                # Update current file path and UI:
+                self.current_file_path = file_path
+                self.file_path_label.setText(
+                    QFileInfo(file_path).fileName()
+                )
+        else:
+            pass  # fail, do nothing
+
+    def therapist_file_dialog(self):
+        # Configure and open up a file browsing dialog:
+        dialog = QFileDialog(self.parent_widget)
+        dialog.setDirectory(QDir.current())
+        dialog.setFileMode(QFileDialog.FileMode.ExistingFile)
+        dialog.setNameFilters(
+            {"Video files (*.mp4)", "Audio files (*.wav, *.mp3)"}
+        )
+
+        if dialog.exec():
+            file_path = dialog.selectedFiles()[0]  # take first of a list
+            if file_path:
+                # Update current file path and UI:
+                self.current_therapist_input_path = file_path
+                self.therapist_file_path_label.setText(
+                    QFileInfo(file_path).fileName()
+                )
+        else:
+            pass  # fail, do nothing
+
+    def validate_fields(self) -> (bool, [str]):
+        """
+        Validates form fields.
+        Returns a tuple containing a bool value signifying whether inputs are
+        valid, and a list of error messages.
+        """
+        valid = True
+        error_messages = []
+
+        if not len(self.current_file_path) > 0:
+            valid = False
+            error_messages.append("Please select a valid video recording.")
+
+        if not len(self.current_therapist_input_path) > 0:
+            valid = False
+            error_messages.append("Please select a therapist input file.")
+
+        return (valid, error_messages)
