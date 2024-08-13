@@ -44,7 +44,7 @@ class Sidebar(QGroupBox):
         # Initialize data:
         self.patients = self.load_patients()
 
-        # The list of patients:
+        # List of patients:
         self.patient_list = QListWidget(self)
         for patient in self.patients:
             self.patient_list.addItem(
@@ -52,8 +52,9 @@ class Sidebar(QGroupBox):
             )
         self.patient_list.itemSelectionChanged.connect(self.patient_changed)
         self.select_callback = select_patient_callback  # install callback func
+        # (select_callback is called in the instance method patient_changed)
 
-        # The button to add a new patient:
+        # Button to add a new patient:
         self.new_patient_button = QPushButton('Add New Patient')
         self.new_patient_button.clicked.connect(self.new_patient_clicked)
 

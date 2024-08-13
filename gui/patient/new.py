@@ -25,6 +25,7 @@ class NewPatient(QDialog):
         self.button_box = QDialogButtonBox(buttons)
         self.button_box.accepted.connect(self.create_entry)
         self.button_box.rejected.connect(self.reject)
+        self.button_box.setCenterButtons(True)
 
         # The form in the dialog:
         self.patient_form = PatientFormLayout()

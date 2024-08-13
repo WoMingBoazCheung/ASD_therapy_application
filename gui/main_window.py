@@ -3,7 +3,6 @@ File containing the class for the main dashboard of the application.
 As of right now, this is the window that displays upon starting the app.
 """
 
-import shelve
 from PyQt6.QtWidgets import QMainWindow, QHBoxLayout, QWidget
 from PyQt6.QtCore import QSize
 
