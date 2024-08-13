@@ -44,7 +44,7 @@ class SessionFormLayout(QFormLayout):
 
         self.addRow("Session Date:", self.session_date_field)
         self.addRow("Session Recording:", browse_layout)
-        self.addRow("Therapist Voice Input:", )
+        self.addRow("Therapist Voice Input:", therapist_browse_layout)
 
     def get_session_date(self) -> date:
         return self.session_date_field.date().toPyDate()
