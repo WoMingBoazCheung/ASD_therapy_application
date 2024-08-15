@@ -8,6 +8,7 @@ import shelve
 from PyQt6.QtWidgets import (
         QGroupBox, QListWidget, QListWidgetItem, QVBoxLayout, QPushButton
 )
+
 from model.patient import Patient
 from gui.patient.new import NewPatient
 
@@ -80,7 +81,7 @@ class Sidebar(QGroupBox):
     def refresh_patient_list(self):
         """
         Refresh the embedded patient list in the sidebar with new data.
-        !!! Assumes that self.patients contains the correct data.
+        !!! Assumes that self.patients contains the correct data already.
         """
         self.patient_list.clear()
 
