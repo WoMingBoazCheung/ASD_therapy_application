@@ -35,12 +35,12 @@ class SessionFormLayout(QFormLayout):
         self.therapist_file_path_label = QLabel()
 
         browse_layout = QHBoxLayout()
-        browse_layout.addWidget(self.file_path_label)
         browse_layout.addWidget(self.browse_button)
+        browse_layout.addWidget(self.file_path_label)
 
         therapist_browse_layout = QHBoxLayout()
-        therapist_browse_layout.addWidget(self.therapist_file_path_label)
         therapist_browse_layout.addWidget(self.therapist_input_browse_button)
+        therapist_browse_layout.addWidget(self.therapist_file_path_label)
 
         self.addRow("Session Date:", self.session_date_field)
         self.addRow("Session Recording:", browse_layout)

@@ -59,12 +59,13 @@ class PatientOverview(QWidget):
         # no patient would have been selected. Update with callback func.
         self.patient = None
 
-        self.name_label = QLabel('', self)
         self.alias_label = QLabel('', self)
+        self.name_label = QLabel('', self)
+        self.birthday_label = QLabel('', self)
         self.age_label = QLabel('', self)
 
         self.session_list = QListWidget(self)
-        # TODO: Link session selection callback
+        # TODO: Link session selection callback (after doing CRUD for sessions)
 
         # Button to edit the patient's details:
         self.edit_patient_button = QPushButton('Edit Patient Details')
@@ -74,9 +75,12 @@ class PatientOverview(QWidget):
         self.new_session_button = QPushButton('Submit a New Session')
         self.new_session_button.clicked.connect(self.new_session_clicked)
 
+        # Building layout:
         layout = QVBoxLayout()
-        layout.addWidget(self.name_label)
         layout.addWidget(self.alias_label)
+        layout.addSpacing(20)
+        layout.addWidget(self.name_label)
+        layout.addWidget(self.birthday_label)
         layout.addWidget(self.age_label)
 
         button_layout = QHBoxLayout()
@@ -95,9 +99,10 @@ class PatientOverview(QWidget):
         """
         self.patient = patient
 
-        self.name_label.setText(f"Patient Name: {patient.name}")
-        self.alias_label.setText(f"Patient Alias: {patient.alias}")
-        self.age_label.setText(f"Patient Age: {patient.get_age_years()}")
+        self.alias_label.setText(f'" {patient.alias} "')
+        self.name_label.setText(f"Name: {patient.name}")
+        self.birthday_label.setText(f"Birthday: {patient.birthday}")
+        self.age_label.setText(f"Age: {patient.get_age_years()}")
 
         self.session_list.clear()
         for session in patient.sessions:
