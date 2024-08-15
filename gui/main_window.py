@@ -40,6 +40,9 @@ class MainWindow(QMainWindow):
             select_patient_callback=self.overview.change_displayed_patient,
             parent=main_widget,
         )
+        self.overview.inject_sidebar_update_callback(
+            self.sidebar.refresh_patient_list_completely  # callback injection
+        )
 
         main_layout = QHBoxLayout()
         main_layout.addWidget(self.sidebar)

@@ -38,7 +38,6 @@ class NewSession(QDialog):
         self.button_box = QDialogButtonBox(buttons)
         self.button_box.accepted.connect(self.create_session)
         self.button_box.rejected.connect(self.reject)
-        self.button_box.setCenterButtons(True)
 
         # The form in the dialog:
         self.session_form = SessionFormLayout()

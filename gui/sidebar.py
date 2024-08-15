@@ -41,11 +41,11 @@ class Sidebar(QGroupBox):
         self.setMaximumWidth(300)
 
         # Initialize data:
-        self.patients = self.load_patients()
+        self.patients = self._load_patients()
 
         # List of patients:
         self.patient_list = QListWidget(self)
-        self.refresh_patient_list()
+        self._refresh_patient_list()
         self.patient_list.itemSelectionChanged.connect(self.patient_changed)
 
         # Installing callback function inside PatientOverview for updating the
@@ -64,7 +64,7 @@ class Sidebar(QGroupBox):
 
         self.setLayout(layout)
 
-    def load_patients(self):
+    def _load_patients(self):
         """
         Loads the list of all patients, used upon init and upon update.
         Returns a COPY of the list of patients in the database.
@@ -78,7 +78,7 @@ class Sidebar(QGroupBox):
 
         return patients
 
-    def refresh_patient_list(self):
+    def _refresh_patient_list(self):
         """
         Refresh the embedded patient list in the sidebar with new data.
         !!! Assumes that self.patients contains the correct data already.
@@ -90,8 +90,29 @@ class Sidebar(QGroupBox):
 
         self.patient_list.update()
 
+    def refresh_patient_list_completely(self, patient: Patient):
+        """
+        Callback that loads new patient data AND refreshes the UI at the
+        same time. This callback is used primarily EXTERNALLY upon
+        patient edit or patient deletion within the Overview widget.
+
+        @param patient : the patient that was being edited or had been deleted
+        """
+        self.patients = self._load_patients()
+        self._refresh_patient_list()
+
+        uuid = patient.uuid
+        for patient in self.patients:
+            if patient.uuid == uuid:
+                self.select_callback(patient)
+                return
+
+        self.select_callback(None)  # patient deleted, revert to init screen
+
     def patient_changed(self):
-        """Callback when selecting a new patient from the list."""
+        """
+        Callback when selecting a new patient from the list.
+        """
         item = self.patient_list.currentItem()  # item is a QListWidgetItem
         self.select_callback(item.patient)  # calling the Overview's callback
 
@@ -104,7 +125,7 @@ class Sidebar(QGroupBox):
 
         if dialog.exec():
             # New patient added successfully, refresh UI:
-            self.patients = self.load_patients()
-            self.refresh_patient_list()
+            self.patients = self._load_patients()
+            self._refresh_patient_list()
         else:
             pass  # dialog canceled, no action

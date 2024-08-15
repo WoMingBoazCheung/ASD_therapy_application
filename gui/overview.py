@@ -13,6 +13,7 @@ from PyQt6.QtCore import Qt
 
 from model.patient import Patient
 from model.session import Session
+from gui.patient.edit import EditPatient
 from gui.session.new import NewSession
 
 
@@ -70,6 +71,8 @@ class PatientOverview(QWidget):
         # Button to edit the patient's details:
         self.edit_patient_button = QPushButton('Edit Patient Details')
         self.edit_patient_button.clicked.connect(self.edit_patient_clicked)
+        # (external callback FUNCTION passed in later, to update sidebar)
+        self.edit_patient_sidebar_callback = None  # injected later
 
         # Button to add a new session to a patient:
         self.new_session_button = QPushButton('Submit a New Session')
@@ -104,32 +107,33 @@ class PatientOverview(QWidget):
         self.birthday_label.setText(f"Birthday: {patient.birthday}")
         self.age_label.setText(f"Age: {patient.get_age_years()}")
 
-        self.session_list.clear()
-        for session in patient.sessions:
-            self.session_list.addItem(SessionListItem(session))
-        self.session_list.update()
+        self._refresh_session_list()
 
-    def load_sessions(self):
+    def _load_patient_data(self):
         """
-        Loads the list of all sessions for current patient, used upon update.
-        Replace the stored copy of patient with a new copy IN PLACE.
-        !!! Assume self.patient still exists in DB.
+        Loads the data for self.patient again, including the list of all
+        sessions for current patient, used upon update. Replaces the stored
+        copy of patient with a new copy IN PLACE.
+        !!! Assumes self.patient still exists in DB.
         """
         with shelve.open('database') as db:
             patients = db['patients']
+
             for patient in patients:
                 if patient.uuid == self.patient.uuid:
                     self.patient = patient
                     break
 
-    def refresh_session_list(self):
+    def _refresh_session_list(self):
         """
         Refresh the embedded session list in the patient overview.
-        Assumes that self.patient.sessions contains the correct data.
+        !!! Assumes that self.patient.sessions contains the correct data.
         """
         self.session_list.clear()
+
         for session in self.patient.sessions:
             self.session_list.addItem(SessionListItem(session))
+
         self.session_list.update()
 
     def edit_patient_clicked(self):
@@ -137,7 +141,14 @@ class PatientOverview(QWidget):
         Callback upon clicking the edit patient button. Creates a dialog window
         to edit the current patient's data. Updates UI upon successful edit.
         """
-        pass  # TODO
+        dialog = EditPatient(self.patient, self)  # assumes self.patient exists
+
+        if dialog.exec():
+            # use the injected callback to update sidebar (and will also
+            # re-display the selected patient if not deleted)
+            self.edit_patient_sidebar_callback(self.patient)
+        else:
+            pass  # canceled, no action
 
     def new_session_clicked(self):
         """
@@ -145,10 +156,11 @@ class PatientOverview(QWidget):
         to create a new session. Background freezes until dialog is dismissed.
         """
         dialog = NewSession(self.patient, self)  # assumes self.patient exists
+
         if dialog.exec():
             # new session added successfully, refresh UI
-            self.load_sessions()
-            self.refresh_session_list()
+            self._load_patient_data()
+            self._refresh_session_list()
         else:
             pass  # canceled, no action
 
@@ -176,12 +188,26 @@ class Overview(QGroupBox):
 
         self.setLayout(self.layout)
 
-    def change_displayed_patient(self, patient: Patient):
+    def inject_sidebar_update_callback(self, callback):
         """
-        Callback function to change the patient displayed.
+        Function used to inject the sidebar's callback function to update
+        the list of patients into self.patient_overview.
+        !!! Must be called right after creating the sidebar and the overview.
         """
-        # First update the data of patient overview in the background:
-        self.patient_overview.display_patient(patient)
+        self.patient_overview.edit_patient_sidebar_callback = callback
 
-        # Then actually display the overview from the stacked layout:
-        self.layout.setCurrentIndex(1)
+    def change_displayed_patient(self, patient: Patient = None):
+        """
+        Callback function to change the patient displayed, or un-display a
+        patient if no patient is passed in.
+        Used EXTERNALLY from the sidebar to display a patient in the overview.
+        """
+        if patient:
+            # First update the data of patient overview in the background:
+            self.patient_overview.display_patient(patient)
+
+            # Then actually display the overview from the stacked layout:
+            self.layout.setCurrentIndex(1)
+        else:
+            # Un-display a patient by returning back to empty screen:
+            self.layout.setCurrentIndex(0)
