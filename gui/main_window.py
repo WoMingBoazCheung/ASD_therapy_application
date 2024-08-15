@@ -5,9 +5,12 @@ As of right now, this is the window that displays upon starting the app.
 
 from PyQt6.QtWidgets import QMainWindow, QHBoxLayout, QWidget
 from PyQt6.QtCore import QSize
+from PyQt6.QtGui import QFont
 
 from gui.sidebar import Sidebar
 from gui.overview import Overview
+
+FONT_SIZE_MULTIPLIER = 1.25  # for defining custom font size for the app
 
 
 class MainWindow(QMainWindow):
@@ -21,14 +24,21 @@ class MainWindow(QMainWindow):
         self.setWindowTitle(f"ASD Therapy Assistant - v{app_version}")
         self.setMinimumSize(QSize(900, 600))  # QSize(width, height)
 
+        # Setting up the font for the entire application:
+        self.app_font = QFont()  # starting with default system font
+        self.app_font.setPointSize(
+            int(FONT_SIZE_MULTIPLIER * self.app_font.pointSize())
+        )
+        self.setFont(self.app_font)
+
         # Setting up UI: Note that sub-widgets must be wrapped in a parent
         # widget; they should be arranged in a layout, then put in the parent.
         main_widget = QWidget(self)
 
         self.overview = Overview(parent=main_widget)
         self.sidebar = Sidebar(
+            select_patient_callback=self.overview.change_displayed_patient,
             parent=main_widget,
-            select_patient_callback=self.overview.change_displayed_patient
         )
 
         main_layout = QHBoxLayout()

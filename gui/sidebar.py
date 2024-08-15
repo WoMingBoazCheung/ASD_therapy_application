@@ -25,9 +25,7 @@ class PatientListItem(QListWidgetItem):
         # instead of an index upon clicking a list item.
         self.patient = patient
 
-        self.setText(
-            f"{patient.alias} ({patient.get_age_years()})"
-        )
+        self.setText(f"{patient.alias}")  # can be customized in the future
 
 
 class Sidebar(QGroupBox):
@@ -36,7 +34,7 @@ class Sidebar(QGroupBox):
     window, also contains the button for adding a new patient.
     """
 
-    def __init__(self, parent, select_patient_callback):
+    def __init__(self, select_patient_callback, parent=None):
         super().__init__('Patients', parent=parent)
 
         self.setMaximumWidth(300)
@@ -46,13 +44,14 @@ class Sidebar(QGroupBox):
 
         # List of patients:
         self.patient_list = QListWidget(self)
-        for patient in self.patients:
-            self.patient_list.addItem(
-                PatientListItem(patient)
-            )
+        self.refresh_patient_list()
         self.patient_list.itemSelectionChanged.connect(self.patient_changed)
-        self.select_callback = select_patient_callback  # install callback func
-        # (select_callback is called in the instance method patient_changed)
+
+        # Installing callback function inside PatientOverview for updating the
+        # current displayed patient (upon clicking on a different patient):
+        # (select_patient_callback is passed in on initializtion)
+        # (self.select_callback is called in self.patient_changed upon signal)
+        self.select_callback = select_patient_callback
 
         # Button to add a new patient:
         self.new_patient_button = QPushButton('Add New Patient')
@@ -80,14 +79,14 @@ class Sidebar(QGroupBox):
 
     def refresh_patient_list(self):
         """
-        Refresh the embedded patient list in the sidebar.
-        Assumes that self.patients contains the correct data.
+        Refresh the embedded patient list in the sidebar with new data.
+        !!! Assumes that self.patients contains the correct data.
         """
         self.patient_list.clear()
+
         for patient in self.patients:
-            self.patient_list.addItem(
-                PatientListItem(patient)
-            )
+            self.patient_list.addItem(PatientListItem(patient))
+
         self.patient_list.update()
 
     def patient_changed(self):
@@ -100,10 +99,11 @@ class Sidebar(QGroupBox):
         Callback upon clicking the new patient button. Creates a dialog window
         to create a new patient. Background freezes until dialog is dismissed.
         """
-        dialog = NewPatient()
+        dialog = NewPatient(parent=self)
+
         if dialog.exec():
-            # new patient added successfully, refresh UI
+            # New patient added successfully, refresh UI:
             self.patients = self.load_patients()
             self.refresh_patient_list()
         else:
-            pass  # canceled, no action
+            pass  # dialog canceled, no action
