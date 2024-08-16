@@ -11,7 +11,10 @@ from PyQt6.QtCore import QDir, QFileInfo
 
 
 class SessionFormLayout(QFormLayout):
-    """Form layout for a session."""
+    """
+    Form layout for a session.
+    Currently only supports input of 1 therapist input file
+    """
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -20,6 +23,8 @@ class SessionFormLayout(QFormLayout):
         self.session_date_field = QDateEdit()
         self.session_date_field.setDisplayFormat('yyyy-MM-dd')
 
+        # Variables for the absolute file paths of the input files:
+        # (currently only supports ONE input file of each type)
         self.current_file_path = ''
         self.current_therapist_input_path = ''
 
@@ -31,16 +36,17 @@ class SessionFormLayout(QFormLayout):
             self.therapist_file_dialog
         )
 
-        self.file_path_label = QLabel()  # empty initially
-        self.therapist_file_path_label = QLabel()
+        # The labels for previewing the NAMES of the files selected:
+        self.file_label = QLabel()  # empty initially
+        self.therapist_file_label = QLabel()
 
         browse_layout = QHBoxLayout()
         browse_layout.addWidget(self.browse_button)
-        browse_layout.addWidget(self.file_path_label)
+        browse_layout.addWidget(self.file_label)
 
         therapist_browse_layout = QHBoxLayout()
         therapist_browse_layout.addWidget(self.therapist_input_browse_button)
-        therapist_browse_layout.addWidget(self.therapist_file_path_label)
+        therapist_browse_layout.addWidget(self.therapist_file_label)
 
         self.addRow("Session Date:", self.session_date_field)
         self.addRow("Session Recording:", browse_layout)
@@ -67,7 +73,7 @@ class SessionFormLayout(QFormLayout):
             if file_path:
                 # Update current file path and UI:
                 self.current_file_path = file_path
-                self.file_path_label.setText(
+                self.file_label.setText(
                     QFileInfo(file_path).fileName()
                 )
         else:
@@ -87,7 +93,7 @@ class SessionFormLayout(QFormLayout):
             if file_path:
                 # Update current file path and UI:
                 self.current_therapist_input_path = file_path
-                self.therapist_file_path_label.setText(
+                self.therapist_file_label.setText(
                     QFileInfo(file_path).fileName()
                 )
         else:
@@ -104,10 +110,15 @@ class SessionFormLayout(QFormLayout):
 
         if not len(self.current_file_path) > 0:
             valid = False
-            error_messages.append("Please select a valid video recording.")
+            error_messages.append("Please provide a valid video recording.")
 
         if not len(self.current_therapist_input_path) > 0:
             valid = False
-            error_messages.append("Please select a therapist input file.")
+            error_messages.append(
+                (
+                    "Please provide a therapist input file, "
+                    "as this is required for the algorithm."
+                )
+            )
 
         return (valid, error_messages)

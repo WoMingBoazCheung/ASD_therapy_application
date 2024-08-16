@@ -52,6 +52,7 @@ class NewSession(QDialog):
         # Custom function for saving the new patient into DB before exiting.
         valid, err_messages = self.session_form.validate_fields()
 
+        # Handler when the form is not valid:
         if not valid:
             QMessageBox.warning(
                 self,
@@ -60,79 +61,80 @@ class NewSession(QDialog):
                 buttons=QMessageBox.StandardButton.Ok,
                 defaultButton=QMessageBox.StandardButton.Ok
             )
-        else:
-            # Process Audio:
-            with tempfile.TemporaryDirectory() as tempdir_name:
-                audio_file = Path(tempdir_name) / 'temp_vtoa.wav'
-                therapist_input = Path(tempdir_name) / 'temp_therapist.wav'
+            return
 
-                ffmpeg = (
-                    FFmpeg()
-                    .option('y')
-                    .input(self.session_form.get_file_path())
-                    .output(audio_file)
-                )
-                ffmpeg.execute()
+        # Process Audio:
+        with tempfile.TemporaryDirectory() as tempdir_name:
+            audio_file = Path(tempdir_name) / 'temp_vtoa.wav'
+            therapist_input = Path(tempdir_name) / 'temp_therapist.wav'
 
-                ffmpeg2 = (
-                    FFmpeg()
-                    .option('y')
-                    .input(self.session_form.get_therapist_file_path())
-                    .output(therapist_input)
-                )
-                ffmpeg2.execute()
+            ffmpeg = (
+                FFmpeg()
+                .option('y')
+                .input(self.session_form.get_file_path())
+                .output(audio_file)
+            )
+            ffmpeg.execute()
 
-                audio_p_res = lpp.preprocess_recording(
-                    str(audio_file),
-                    [str(therapist_input)],
-                    2  # WARNING: VALUE MUST BE IN FORM AS INPUT
-                )
+            ffmpeg2 = (
+                FFmpeg()
+                .option('y')
+                .input(self.session_form.get_therapist_file_path())
+                .output(therapist_input)
+            )
+            ffmpeg2.execute()
 
-            # Process Video:
-            v_meta, video_p_res = bpp.preprocess_video(
-                self.session_form.get_file_path(),
-                True  # WARNING: VALUE NEEDS TO BE ABLE TO BE CONFIGURED
+            audio_p_res = lpp.preprocess_recording(
+                str(audio_file),
+                [str(therapist_input)],
+                2  # WARNING: VALUE MUST BE IN FORM AS INPUT
             )
 
-            # Store:
-            with shelve.open('database') as db:
-                patients = db['patients']
-                for i, patient in enumerate(patients):
-                    if patient.uuid == self.patient.uuid:
-                        patients[i].sessions.append(
-                            # WARNING: BELOW NEEDS TO BE MORE ROBUST
-                            Session(
-                                self.session_form.get_session_date(),
-                                timedelta(seconds=audio_p_res['session_time']),
+        # Process Video:
+        v_meta, video_p_res = bpp.preprocess_video(
+            self.session_form.get_file_path(),
+            True  # WARNING: VALUE NEEDS TO BE ABLE TO BE CONFIGURED
+        )
 
-                                m_language_complexity(audio_p_res).items()[0],
-                                m_response_latencies(audio_p_res).items()[0],
-                                m_response_frequency(auido_p_res).items()[0],
-                                m_response_rate(audio_p_res).items()[0],
-                                m_response_duration(audio_p_res).items()[0],
-                                m_response_duration_per_hour(
-                                    audio_p_res
-                                ).items()[0],
+        # Store:
+        with shelve.open('database') as db:
+            patients = db['patients']
+            for i, patient in enumerate(patients):
+                if patient.uuid == self.patient.uuid:
+                    patients[i].sessions.append(
+                        # WARNING: BELOW NEEDS TO BE MORE ROBUST
+                        Session(
+                            self.session_form.get_session_date(),
+                            timedelta(seconds=audio_p_res['session_time']),
 
-                                m_mutual_attention_span(
-                                    v_meta, v_meta,
-                                    video_p_res, video_p_res,
-                                ),
-                                m_mutual_attention_rate(
-                                    v_meta, v_meta,
-                                    video_p_res, video_p_res,
-                                ),
-                                m_joint_attention_span(
-                                    v_meta, v_meta,
-                                    video_p_res, video_p_res
-                                ),
-                                m_joint_attention_rate(
-                                    v_meta, v_meta,
-                                    video_p_res, video_p_res
-                                )
+                            m_language_complexity(audio_p_res).items()[0],
+                            m_response_latencies(audio_p_res).items()[0],
+                            m_response_frequency(auido_p_res).items()[0],
+                            m_response_rate(audio_p_res).items()[0],
+                            m_response_duration(audio_p_res).items()[0],
+                            m_response_duration_per_hour(
+                                audio_p_res
+                            ).items()[0],
+
+                            m_mutual_attention_span(
+                                v_meta, v_meta,
+                                video_p_res, video_p_res,
+                            ),
+                            m_mutual_attention_rate(
+                                v_meta, v_meta,
+                                video_p_res, video_p_res,
+                            ),
+                            m_joint_attention_span(
+                                v_meta, v_meta,
+                                video_p_res, video_p_res
+                            ),
+                            m_joint_attention_rate(
+                                v_meta, v_meta,
+                                video_p_res, video_p_res
                             )
                         )
+                    )
 
-                db['patients'] = patients
+            db['patients'] = patients
 
-            self.accept()
+        self.accept()

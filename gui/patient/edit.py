@@ -62,20 +62,21 @@ class EditPatient(QDialog):
                 buttons=QMessageBox.StandardButton.Ok,
                 defaultButton=QMessageBox.StandardButton.Ok
             )
-        else:
-            with shelve.open('database') as db:
-                patients = db['patients']
+            return
 
-                for i, patient in enumerate(patients):
-                    if patient.uuid == self.patient.uuid:
-                        patients[i].name = self.patient_form.get_name()
-                        patients[i].alias = self.patient_form.get_alias()
-                        patients[i].birthday = self.patient_form.get_birthday()
-                        break
+        with shelve.open('database') as db:
+            patients = db['patients']
 
-                db['patients'] = patients
+            for i, patient in enumerate(patients):
+                if patient.uuid == self.patient.uuid:
+                    patients[i].name = self.patient_form.get_name()
+                    patients[i].alias = self.patient_form.get_alias()
+                    patients[i].birthday = self.patient_form.get_birthday()
+                    break
 
-            self.accept()
+            db['patients'] = patients
+
+        self.accept()
 
     def delete_entry(self):
         # Custom function for deleting a patient, and all its data.

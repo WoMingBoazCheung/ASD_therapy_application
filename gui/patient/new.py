@@ -47,16 +47,17 @@ class NewPatient(QDialog):
                 buttons=QMessageBox.StandardButton.Ok,
                 defaultButton=QMessageBox.StandardButton.Ok
             )
-        else:
-            with shelve.open('database') as db:
-                patients = db['patients']
-                patients.append(
-                    Patient(
-                        self.patient_form.get_name(),
-                        self.patient_form.get_alias(),
-                        self.patient_form.get_birthday(),
-                    )
-                )
-                db['patients'] = patients
+            return
 
-            self.accept()
+        with shelve.open('database') as db:
+            patients = db['patients']
+            patients.append(
+                Patient(
+                    self.patient_form.get_name(),
+                    self.patient_form.get_alias(),
+                    self.patient_form.get_birthday(),
+                )
+            )
+            db['patients'] = patients
+
+        self.accept()
