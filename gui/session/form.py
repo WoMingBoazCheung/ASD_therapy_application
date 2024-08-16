@@ -5,7 +5,7 @@ File containing the class for the form widget for creating / editing a session.
 from datetime import date
 from PyQt6.QtWidgets import (
     QFormLayout, QDateEdit, QPushButton, QHBoxLayout, QLabel,
-    QFileDialog,
+    QFileDialog, QCheckbox,
 )
 from PyQt6.QtCore import QDir, QFileInfo
 
@@ -40,6 +40,9 @@ class SessionFormLayout(QFormLayout):
         self.file_label = QLabel()  # empty initially
         self.therapist_file_label = QLabel()
 
+        # Button for selecting the video processing algorithm:
+        self.algo_choice_tickbox = QCheckbox()
+
         browse_layout = QHBoxLayout()
         browse_layout.addWidget(self.browse_button)
         browse_layout.addWidget(self.file_label)
@@ -51,6 +54,10 @@ class SessionFormLayout(QFormLayout):
         self.addRow("Session Date:", self.session_date_field)
         self.addRow("Session Recording:", browse_layout)
         self.addRow("Therapist Voice Input:", therapist_browse_layout)
+        self.addRow(
+            "Use Alternate Video Processing Algorithm:",
+            self.algo_choice_tickbox
+        )
 
     def get_session_date(self) -> date:
         return self.session_date_field.date().toPyDate()
@@ -60,6 +67,9 @@ class SessionFormLayout(QFormLayout):
 
     def get_therapist_file_path(self) -> str:
         return self.current_therapist_input_path  # absolute path
+
+    def use_alternate_algo(self) -> bool:
+        return self.algo_choice_tickbox.isChecked()
 
     def file_dialog(self):
         # Configure and open up a file browsing dialog:

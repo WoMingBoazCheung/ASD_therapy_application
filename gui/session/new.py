@@ -64,6 +64,8 @@ class NewSession(QDialog):
             return
 
         # Process Audio:
+        # Note: The reason that we're doing file conversion here is because for
+        # now the frontend only supports the case with 1 therapist & 1 patient.
         with tempfile.TemporaryDirectory() as tempdir_name:
             audio_file = Path(tempdir_name) / 'temp_vtoa.wav'
             therapist_input = Path(tempdir_name) / 'temp_therapist.wav'
@@ -87,13 +89,13 @@ class NewSession(QDialog):
             audio_p_res = lpp.preprocess_recording(
                 str(audio_file),
                 [str(therapist_input)],
-                2  # WARNING: VALUE MUST BE IN FORM AS INPUT
+                2  # "hyperparameter" for the frontend at this stage
             )
 
         # Process Video:
         v_meta, video_p_res = bpp.preprocess_video(
             self.session_form.get_file_path(),
-            True  # WARNING: VALUE NEEDS TO BE ABLE TO BE CONFIGURED
+            self.session_form.use_alternate_algo(),
         )
 
         # Store:

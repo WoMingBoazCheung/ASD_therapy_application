@@ -53,7 +53,7 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
             - 'patients': a set of all the patients inferred
             - 'session_time': total time of session in seconds (not ms)
     """
-    # TODO: error handling!!! (for all steps below + file validity check)
+    # For later: Better error handling
     # Potential ideas:
     #     - one big try-catch block to catch any errors & handle it right away
     #     - this function throws errors and let other functions handle them
@@ -80,7 +80,6 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     # (Note: "with" does not create new scope, and the temp directory is
     # cleared after the "with" block.)
     with tempfile.TemporaryDirectory() as tempdir_name:
-        # TODO: Test if the line below works on various operating systems:
         temp_path = Path(tempdir_name) / 'temp.wav'  # should work on Windows?
 
         stiched_audio.export(temp_path, format='wav')
