@@ -5,7 +5,7 @@ File containing the class for the form widget for creating / editing a session.
 from datetime import date
 from PyQt6.QtWidgets import (
     QFormLayout, QDateEdit, QPushButton, QHBoxLayout, QLabel,
-    QFileDialog, QCheckbox,
+    QFileDialog, QCheckBox,
 )
 from PyQt6.QtCore import QDir, QFileInfo
 
@@ -41,7 +41,7 @@ class SessionFormLayout(QFormLayout):
         self.therapist_file_label = QLabel()
 
         # Button for selecting the video processing algorithm:
-        self.algo_choice_tickbox = QCheckbox()
+        self.algo_choice_tickbox = QCheckBox()
 
         browse_layout = QHBoxLayout()
         browse_layout.addWidget(self.browse_button)
@@ -55,7 +55,7 @@ class SessionFormLayout(QFormLayout):
         self.addRow("Session Recording:", browse_layout)
         self.addRow("Therapist Voice Input:", therapist_browse_layout)
         self.addRow(
-            "Use Alternate Video Processing Algorithm:",
+            "Use Alternative Video Processing Algorithm:",
             self.algo_choice_tickbox
         )
 
