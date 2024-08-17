@@ -155,12 +155,26 @@ class PatientOverview(QWidget):
         Callback upon clicking the new session button. Creates a dialog window
         to create a new session. Background freezes until dialog is dismissed.
         """
+        # TODO: Define internal functions as signal handlers for when the
+        # processing is being done. (OR external maybe????)
+        def worker_started():
+            pass
+
+        def work_finished():
+            pass
+
+        def work_threw_error():
+            pass
+
         dialog = NewSession(self.patient, self)  # assumes self.patient exists
 
         if dialog.exec():
-            # new session added successfully, refresh UI
-            self._load_patient_data()
-            self._refresh_session_list()
+            # This is where a new session recording STARTS to be processed on
+            # another thread, don't refresh UI just yet.
+
+            # self._load_patient_data()
+            # self._refresh_session_list()
+            pass
         else:
             pass  # canceled, no action
 
