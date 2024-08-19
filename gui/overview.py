@@ -101,6 +101,9 @@ class PatientOverview(QWidget):
         """
         Callback method for displaying a patient's data (from initial state).
         Also used to switch from displaying one patient's data to another.
+
+        Function is called externally in a method of the Overview class, which
+        is in turn also called externally by the sidebar.
         """
         self.patient = patient
 
@@ -111,25 +114,11 @@ class PatientOverview(QWidget):
 
         self._refresh_session_list()
 
-    # def _load_patient_data(self):
-    #     """
-    #     Loads the data for self.patient again, including the list of all
-    #     sessions for current patient, used upon update. Replaces the stored
-    #     copy of patient with a new copy IN PLACE.
-    #     !!! Assumes self.patient still exists in DB.
-    #     """
-    #     with shelve.open('database') as db:
-    #         patients = db['patients']
-    #
-    #         for patient in patients:
-    #             if patient.uuid == self.patient.uuid:
-    #                 self.patient = patient
-    #                 break
-
     def _refresh_session_list(self):
         """
         Refresh the embedded session list in the patient overview.
         !!! Assumes that self.patient.sessions contains the correct data.
+        !!! Correct data is loaded by a method in the Sidebar class btw.
         """
         self.session_list.clear()
 
@@ -176,6 +165,8 @@ class PatientOverview(QWidget):
 
         def work_finished():
             self.progess_dialog.accept()
+            # Refreshing self.patient from inside the PatientOverview widget
+            # DOES NOT WORK (tested). Thus we need our external callback here:
             self.refresh_patient_sidebar_callback(self.patient)
 
         def work_threw_error(err):
