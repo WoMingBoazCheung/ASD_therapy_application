@@ -104,7 +104,7 @@ class Sidebar(QGroupBox):
         uuid = patient.uuid
         for patient in self.patients:
             if patient.uuid == uuid:
-                self.select_callback(patient)
+                self.select_callback(patient)  # reselect patient
                 return
 
         self.select_callback(None)  # patient deleted, revert to init screen

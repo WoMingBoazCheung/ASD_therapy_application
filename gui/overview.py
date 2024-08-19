@@ -7,9 +7,9 @@ Displays placeholder message if no patient is selected.
 import shelve
 from PyQt6.QtWidgets import (
     QWidget, QGroupBox, QVBoxLayout, QHBoxLayout, QLabel, QStackedLayout,
-    QListWidget, QListWidgetItem, QPushButton,
+    QListWidget, QListWidgetItem, QPushButton, QProgressDialog, QMessageBox,
 )
-from PyQt6.QtCore import Qt
+from PyQt6.QtCore import Qt, QThreadPool
 
 from model.patient import Patient
 from model.session import Session
@@ -46,7 +46,7 @@ class SessionListItem(QListWidgetItem):
         duration = self.session.duration
         self.setText(
             f"Session on {s_date.strftime('%B %d, %Y')} " +
-            f"for around {duration.total_seconds() // 60} minutes"
+            f"for around {round(duration.total_seconds() / 60, 2)} minutes"
         )
 
 
@@ -71,8 +71,10 @@ class PatientOverview(QWidget):
         # Button to edit the patient's details:
         self.edit_patient_button = QPushButton('Edit Patient Details')
         self.edit_patient_button.clicked.connect(self.edit_patient_clicked)
-        # (external callback FUNCTION passed in later, to update sidebar)
-        self.edit_patient_sidebar_callback = None  # injected later
+
+        # External callback FUNCTION passed in later, to update sidebar and
+        # to redisplay patient data (or return to no patient selected status):
+        self.refresh_patient_sidebar_callback = None  # injected later
 
         # Button to add a new session to a patient:
         self.new_session_button = QPushButton('Submit a New Session')
@@ -109,20 +111,20 @@ class PatientOverview(QWidget):
 
         self._refresh_session_list()
 
-    def _load_patient_data(self):
-        """
-        Loads the data for self.patient again, including the list of all
-        sessions for current patient, used upon update. Replaces the stored
-        copy of patient with a new copy IN PLACE.
-        !!! Assumes self.patient still exists in DB.
-        """
-        with shelve.open('database') as db:
-            patients = db['patients']
-
-            for patient in patients:
-                if patient.uuid == self.patient.uuid:
-                    self.patient = patient
-                    break
+    # def _load_patient_data(self):
+    #     """
+    #     Loads the data for self.patient again, including the list of all
+    #     sessions for current patient, used upon update. Replaces the stored
+    #     copy of patient with a new copy IN PLACE.
+    #     !!! Assumes self.patient still exists in DB.
+    #     """
+    #     with shelve.open('database') as db:
+    #         patients = db['patients']
+    #
+    #         for patient in patients:
+    #             if patient.uuid == self.patient.uuid:
+    #                 self.patient = patient
+    #                 break
 
     def _refresh_session_list(self):
         """
@@ -146,7 +148,7 @@ class PatientOverview(QWidget):
         if dialog.exec():
             # use the injected callback to update sidebar (and will also
             # re-display the selected patient if not deleted)
-            self.edit_patient_sidebar_callback(self.patient)
+            self.refresh_patient_sidebar_callback(self.patient)
         else:
             pass  # canceled, no action
 
@@ -155,28 +157,42 @@ class PatientOverview(QWidget):
         Callback upon clicking the new session button. Creates a dialog window
         to create a new session. Background freezes until dialog is dismissed.
         """
-        # TODO: Define internal functions as signal handlers for when the
-        # processing is being done. (OR external maybe????)
-        def worker_started():
-            pass
+        self.threadpool = QThreadPool()
+        self.progess_dialog = QProgressDialog(parent=self)
+        self.progess_dialog.setCancelButton(None)  # no cancel button, for now
+
+        # First we define the signal handlers for session processing worker:
+        # The reason that they are nested functions is because they would still
+        # have access to the class instance through 'self' without taking it in
+        # as a parameter.
+
+        def work_started():
+            self.progess_dialog.setLabelText('Starting up.')
+            self.progess_dialog.exec()
+
+        def progress_update(value: int, msg: str):
+            self.progess_dialog.setLabelText(msg)
+            self.progess_dialog.setValue(value)
 
         def work_finished():
-            pass
+            self.progess_dialog.accept()
+            self.refresh_patient_sidebar_callback(self.patient)
 
-        def work_threw_error():
-            pass
+        def work_threw_error(err):
+            self.progess_dialog.reject()
+            QMessageBox.critical(
+                self,
+                'Error Occurred Processing Therapy Recording',
+                repr(err),
+            )
 
-        dialog = NewSession(self.patient, self)  # assumes self.patient exists
-
-        if dialog.exec():
-            # This is where a new session recording STARTS to be processed on
-            # another thread, don't refresh UI just yet.
-
-            # self._load_patient_data()
-            # self._refresh_session_list()
-            pass
-        else:
-            pass  # canceled, no action
+        dialog = NewSession(
+            self.patient, self.threadpool,
+            work_started, work_finished,
+            progress_update, work_threw_error,
+            parent=self
+        )
+        dialog.exec()
 
 
 class Overview(QGroupBox):
@@ -206,9 +222,10 @@ class Overview(QGroupBox):
         """
         Function used to inject the sidebar's callback function to update
         the list of patients into self.patient_overview.
+        (And to also redisplay the patient with new updated data.)
         !!! Must be called right after creating the sidebar and the overview.
         """
-        self.patient_overview.edit_patient_sidebar_callback = callback
+        self.patient_overview.refresh_patient_sidebar_callback = callback
 
     def change_displayed_patient(self, patient: Patient = None):
         """

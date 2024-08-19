@@ -16,7 +16,7 @@ from model.session import Session
 import metric_collection.language.preprocessing as lpp
 import metric_collection.behavior.preprocessing as bpp
 
-import metric_collection.language.metrics as lmetrics
+import metric_collection.language.metrics_one as lmetrics  # assuming 1-to-1
 import metric_collection.behavior.metrics_2 as bmetrics
 
 # List of language metric functions, which take the same parameter, thus easier
@@ -47,8 +47,10 @@ class WorkerSignals(QObject):
     work_started = pyqtSignal()   # triggers UI to open process dialog box
     work_finished = pyqtSignal()  # triggers UI to close dialog box & refresh
 
-    # For updating the progress bar: (receiver function takes an integer)
-    progress_update = pyqtSignal(int)
+    # For updating the progress bar:
+    # receiver function takes an integer, and a string as a message for the
+    # progress bar
+    progress_update = pyqtSignal(int, str)
 
     # For when there's an error during processing, returns error object:
     # triggers UI close the progress dialog AND open another dialog box
@@ -84,6 +86,7 @@ class Worker(QRunnable):
         """
         try:
             self.signals.work_started.emit()
+            self.signals.progress_update.emit(0, 'Converting Input Files.')
 
             # Process Audio:
             # Note: The reason that we're doing file conversion here is because
@@ -109,21 +112,23 @@ class Worker(QRunnable):
                 )
                 ffmpeg2.execute()
 
-                self.signals.progress_update.emit(10)
+                self.signals.progress_update.emit(20, 'Processing Audio.')
 
                 audio_res = lpp.preprocess_recording(
                     str(audio_file),
                     [str(therapist_input)],
-                    2  # "hyperparameter" for the frontend at this stage
+                    2  # "hyperparameter" because of the frontend at this stage
                 )
-                self.signals.progress_update.emit(30)
+
+            self.signals.progress_update.emit(50, 'Processing Video.')
 
             # Process Video:
             v_meta, video_res = bpp.preprocess_video(
                 self.file_path,
                 self.use_alt_algo,
             )
-            self.signals.progress_update.emit(60)
+
+            self.signals.progress_update.emit(80, 'Processing Second Video.')
 
             # Process Video from different angle: (if applicable, i.e. if
             # different files are given to process):
@@ -136,7 +141,7 @@ class Worker(QRunnable):
                 v_meta_2 = v_meta
                 video_res_2 = video_res
 
-            self.signals.progress_update.emit(90)
+            self.signals.progress_update.emit(90, 'Storing Data.')
 
             # Store Results in DB:
             with shelve.open('database') as db:
@@ -153,7 +158,7 @@ class Worker(QRunnable):
                             timedelta(seconds=v_meta['running_time_sec']),
 
                             # Run all language metrics & unwrap iterable:
-                            *[fn(audio_res).items()[0] for fn in L_METRICS],
+                            *[fn(audio_res) for fn in L_METRICS],
 
                             # Run all behavioral metrics & unwrap iterable:
                             *[
@@ -166,7 +171,7 @@ class Worker(QRunnable):
 
                 db['patients'] = patients
 
-            self.singals.progress_update.emit(100)
+            self.signals.progress_update.emit(100, 'Done!')
 
         except Exception as e:
             self.signals.error_occurred.emit(e)
