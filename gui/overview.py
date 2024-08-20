@@ -4,7 +4,6 @@ from the patient list.
 Displays placeholder message if no patient is selected.
 """
 
-import shelve
 from PyQt6.QtWidgets import (
     QWidget, QGroupBox, QVBoxLayout, QHBoxLayout, QLabel, QStackedLayout,
     QListWidget, QListWidgetItem, QPushButton, QProgressDialog, QMessageBox,
@@ -15,6 +14,7 @@ from model.patient import Patient
 from model.session import Session
 from gui.patient.edit import EditPatient
 from gui.session.new import NewSession
+from gui.session.view import SessionViewWindow
 
 
 class NoPatientLabel(QWidget):
@@ -45,7 +45,7 @@ class SessionListItem(QListWidgetItem):
         s_date = self.session.session_date
         duration = self.session.duration
         self.setText(
-            f"Session on {s_date.strftime('%B %d, %Y')} " +
+            f"Session on {s_date.strftime('%B %d, %Y')} ---- " +
             f"for around {round(duration.total_seconds() / 60, 2)} minutes"
         )
 
@@ -66,7 +66,7 @@ class PatientOverview(QWidget):
         self.age_label = QLabel('', self)
 
         self.session_list = QListWidget(self)
-        # TODO: Link session selection callback (after doing CRUD for sessions)
+        self.session_list.itemDoubleClicked.connect(self.view_session)
 
         # Button to edit the patient's details:
         self.edit_patient_button = QPushButton('Edit Patient Details')
@@ -184,6 +184,17 @@ class PatientOverview(QWidget):
             parent=self
         )
         dialog.exec()
+
+    def view_session(self, item):
+        """
+        Internal callback to view data of a single session.
+        Note: Currently only 1 such window can be active at a given time, and
+        opening a new window will replace the current one, because of how PyQt6
+        windows work.
+        """
+        # Note: item passed in is a QListWidgetItem (SessionListItem)
+        self.session_window = SessionViewWindow(self.patient, item.session)
+        self.session_window.show()
 
 
 class Overview(QGroupBox):

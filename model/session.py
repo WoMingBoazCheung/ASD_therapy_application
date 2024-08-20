@@ -36,7 +36,13 @@ class Session:
     joint_attention_rate: float  # joint attention span per hour
 
     def get_mean_response_latency(self):
+        if len(self.response_latencies) == 0:
+            return None
+
         return statistics.mean(self.response_latencies)  # (ms)
 
     def get_median_response_latency(self):
+        if len(self.response_latencies) == 0:
+            return None
+
         return statistics.median(self.response_latencies)  # (ms)
