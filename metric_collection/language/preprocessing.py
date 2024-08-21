@@ -53,16 +53,12 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
             - 'patients': a set of all the patients inferred
             - 'session_time': total time of session in seconds (not ms)
     """
-    # For later: Better error handling
-    # Potential ideas:
-    #     - one big try-catch block to catch any errors & handle it right away
-    #     - this function throws errors and let other functions handle them
-    #     - since we are doing things step by step, we can use MONADS :D
-
     # Step 1: Process therapist inputs and obtain metadata for recovery later
     therapist_clips = [AudioSegment.from_wav(f) for f in therapist_inputs]
     t_clip_lengths = [len(clip) for clip in therapist_clips]  # lengths in ms
     total_t_length = sum(t_clip_lengths)
+
+    one_second_gap = AudioSegment.silent(duration=1000)
 
     # Step 2: Process session recording, attaching therapist inputs at the
     # front to make a new file for the diarization algorithm to use
@@ -72,6 +68,8 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     stiched_audio = AudioSegment.empty()
     for clip in therapist_clips:
         stiched_audio = stiched_audio.append(clip, crossfade=0)
+
+    stiched_audio = stiched_audio.append(one_second_gap, crossfade=0)
 
     stiched_audio = stiched_audio.append(session_recording, crossfade=0)
 

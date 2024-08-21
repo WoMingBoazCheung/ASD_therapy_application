@@ -12,6 +12,7 @@ class PatientProgressViewWindow(QWidget):
     """
     Free floating window for viewing the progress of a patient across
     multiple sessions.
+    Currently one window is created to display one graph that is specified.
     """
 
     def __init__(self, patient: Patient):

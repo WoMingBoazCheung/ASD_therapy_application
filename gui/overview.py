@@ -80,8 +80,13 @@ class PatientOverview(QWidget):
         self.new_session_button = QPushButton('Submit a New Session')
         self.new_session_button.clicked.connect(self.new_session_clicked)
 
+        # The thread pool object for use in processing session recordings
+        # asynchronously later:
+        self.threadpool = QThreadPool()
+
         # Building layout:
         layout = QVBoxLayout()
+
         layout.addWidget(self.alias_label)
         layout.addSpacing(20)
         layout.addWidget(self.name_label)
@@ -91,6 +96,7 @@ class PatientOverview(QWidget):
         button_layout = QHBoxLayout()
         button_layout.addWidget(self.edit_patient_button)
         button_layout.addWidget(self.new_session_button)
+
         layout.addLayout(button_layout)
 
         layout.addWidget(self.session_list)
@@ -146,9 +152,9 @@ class PatientOverview(QWidget):
         Callback upon clicking the new session button. Creates a dialog window
         to create a new session. Background freezes until dialog is dismissed.
         """
-        self.threadpool = QThreadPool()
         self.progess_dialog = QProgressDialog(parent=self)
         self.progess_dialog.setCancelButton(None)  # no cancel button, for now
+        # BUG: When new session form opens, an empty progress dialog opens too.
 
         # First we define the signal handlers for session processing worker:
         # The reason that they are nested functions is because they would still
