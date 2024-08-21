@@ -1,6 +1,5 @@
 # AI Assisted ASD Therapy Enhancement App
 
-
 ## Project Setup
 
 ### Note on Git LFS
@@ -40,15 +39,28 @@ export MACOSX_DEPLOYMENT_TARGET=[your current MacOS version, e.g. 14.3.1]
 The app (and each package & subpackage in it) currently has its dependencies stored in requirements.txt.
 To install all the dependencies in a virtual environment, simply run `pip3 install -r requirements.txt` while in the projects root directory.
 
+## Running the Project
+
+To run the project in development mode, simply run `python3 main.py` or `python main.py` after activating the virtual environment.
+
+## Helpful Materials
+
 ### Notable Dependencies
 
 - virtualenv
+
 - pyannote.audio (https://github.com/pyannote/pyannote-audio?tab=readme-ov-file)
 - whisper_timestamped (https://github.com/linto-ai/whisper-timestamped?tab=readme-ov-file#example-output)
 - pydub (https://github.com/jiaaro/pydub)
+
 - DensePose (sub-project within https://github.com/facebookresearch/detectron2)
     - Detectron2 (https://github.com/facebookresearch/detectron2)
-    - PyTorch, Wheel, SetupTools, Cython
+    - PyTorch, Wheel, SetupTools, Cython (dependencies of the above)
+- Gaze360 (https://github.com/erkil1452/gaze360)
+- GazeNet by Kyoto University (https://github.com/kyotovision-public/dynamic-3d-gaze-from-afar)
+
+- PyQt6 (https://pypi.org/project/PyQt6/)
+    - For detailed documentation, go to: https://www.riverbankcomputing.com/static/Docs/PyQt6/index.html
 
 - python-ffmpeg (https://python-ffmpeg.readthedocs.io/en/latest/)
 
