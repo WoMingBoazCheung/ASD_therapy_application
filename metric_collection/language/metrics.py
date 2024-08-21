@@ -6,14 +6,14 @@ the audio data of a therapy session.
 from functools import reduce
 
 from .preprocessing import PResults
-from ..helpers import to_hour, to_sec
+from ..helpers import to_hour, to_sec_f
 
 
 type LanguageComplexity = dict[str, int]
-type ResponseLatency = dict[str, list[int]]
-type ResponseFrequency = dict[str, list[int]]
+type ResponseLatencies = dict[str, list[int]]
+type ResponseFrequency = dict[str, int]
 type ResponseRate = dict[str, float]
-type ResponseDuration = dict[str, int]
+type ResponseDuration = dict[str, float]
 type ResponseDurationPerHour = dict[str, float]
 
 
@@ -27,6 +27,9 @@ def m_language_complexity(p_transcription: PResults) -> LanguageComplexity:
     @return language complexity for each patient, with language complexity
             defined as the number of unique words spoken by a given patient,
             which is a dictionary mapping the patient to language complexity
+
+    Note for future: can also just return set of unique works for each patient
+    to keep track of each patient's total vocabulary.
     """
     word_sets = {}  # patient name -> set of unique words spoken by the patient
 
@@ -46,7 +49,7 @@ def m_language_complexity(p_transcription: PResults) -> LanguageComplexity:
     return {speaker: len(words) for speaker, words in word_sets.items()}
 
 
-def m_response_latency(p_transcription: PResults) -> ResponseLatency:
+def m_response_latencies(p_transcription: PResults) -> ResponseLatencies:
     """
     Obtains data on the response latency (or "inter-response time") during
     reciprocal interactions between patient(s) and therapist(s), for each
@@ -129,10 +132,10 @@ def m_response_duration(p_transcription: PResults) -> ResponseDuration:
     patients = p_transcription['patients']
 
     return {
-        patient: to_sec(reduce(lambda acc, elem: acc + (elem[1] - elem[0]),
-                               list(filter(lambda e: e[3] == patient,
-                                           dt_segments)),
-                               0))
+        patient: to_sec_f(reduce(lambda acc, elem: acc + (elem[1] - elem[0]),
+                                 list(filter(lambda e: e[3] == patient,
+                                             dt_segments)),
+                                 0.0))
         for patient in patients
     }
 

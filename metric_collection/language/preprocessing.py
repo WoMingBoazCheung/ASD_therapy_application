@@ -53,12 +53,6 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
             - 'patients': a set of all the patients inferred
             - 'session_time': total time of session in seconds (not ms)
     """
-    # TODO: error handling!!! (for all steps below + file validity check)
-    # Potential ideas:
-    #     - one big try-catch block to catch any errors & handle it right away
-    #     - this function throws errors and let other functions handle them
-    #     - since we are doing things step by step, we can use MONADS :D
-
     # Step 1: Process therapist inputs and obtain metadata for recovery later
     therapist_clips = [AudioSegment.from_wav(f) for f in therapist_inputs]
     t_clip_lengths = [len(clip) for clip in therapist_clips]  # lengths in ms
@@ -73,6 +67,9 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     for clip in therapist_clips:
         stiched_audio = stiched_audio.append(clip, crossfade=0)
 
+    gap = AudioSegment.silent(duration=2000)
+    stiched_audio = stiched_audio.append(gap, crossfade=0)
+
     stiched_audio = stiched_audio.append(session_recording, crossfade=0)
 
     # Step 3: Export the new audio clip as a new file in a temporary directory
@@ -80,7 +77,6 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     # (Note: "with" does not create new scope, and the temp directory is
     # cleared after the "with" block.)
     with tempfile.TemporaryDirectory() as tempdir_name:
-        # TODO: Test if the line below works on various operating systems:
         temp_path = Path(tempdir_name) / 'temp.wav'  # should work on Windows?
 
         stiched_audio.export(temp_path, format='wav')
