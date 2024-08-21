@@ -23,6 +23,9 @@ def m_language_complexity(p_transcription: PResults) -> int:
                              preprocess_recording()
     @return language complexity for the patient, with language complexity
             defined as the number of unique words spoken by a given patient.
+
+    Note for future: can also just return set of unique works for the patient
+    to keep track of the patient's total vocabulary.
     """
     word_set = set()  # set of unique words spoken by the one patient
 

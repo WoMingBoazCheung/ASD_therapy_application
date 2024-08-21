@@ -8,6 +8,7 @@ from PyQt6.QtCore import Qt
 
 from model.patient import Patient
 from model.session import Session
+from gui.session.graph import AudioTimelineFigure
 
 L_ALIGNMENT_FLAG = Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter
 
@@ -124,6 +125,11 @@ class SessionViewWindow(QWidget):
             f"{round(self.session.joint_attention_rate, 2)}"
         )
 
+        # Verbal Timeline Visualization Graph:
+        verbal_timeline_graph = AudioTimelineFigure(
+            self.session.audio_preprocessing_data
+        )
+
         # Constructing the layout:
         layout = QGridLayout()
 
@@ -175,5 +181,9 @@ class SessionViewWindow(QWidget):
 
         layout.addWidget(joint_attention_rate_label, 17, 0)
         layout.addWidget(joint_attention_rate, 17, 1)
+
+        layout.setRowMinimumHeight(18, 20)
+
+        layout.addWidget(verbal_timeline_graph, 19, 0, 1, 2)
 
         self.setLayout(layout)

@@ -156,6 +156,7 @@ class Worker(QRunnable):
                         Session(
                             self.session_date,
                             timedelta(seconds=v_meta['running_time_sec']),
+                            audio_res,  # preprocessing data for audio
 
                             # Run all language metrics & unwrap iterable:
                             *[fn(audio_res) for fn in L_METRICS],

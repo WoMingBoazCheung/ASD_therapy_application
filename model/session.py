@@ -6,6 +6,8 @@ from dataclasses import dataclass
 from datetime import date, timedelta
 import statistics
 
+from metric_collection.language.preprocessing import PResults
+
 
 @dataclass
 class Session:
@@ -16,6 +18,9 @@ class Session:
     # Metadata:
     session_date: date
     duration: timedelta
+
+    # Audio Preprocessing Raw Data: (needed for visualization)
+    audio_preprocessing_data: PResults
 
     # Audio (Language) Results:
     language_complexity: int  # aka number of unique words spoken
