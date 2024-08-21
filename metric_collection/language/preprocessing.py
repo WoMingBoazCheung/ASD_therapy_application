@@ -58,8 +58,6 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     t_clip_lengths = [len(clip) for clip in therapist_clips]  # lengths in ms
     total_t_length = sum(t_clip_lengths)
 
-    one_second_gap = AudioSegment.silent(duration=1000)
-
     # Step 2: Process session recording, attaching therapist inputs at the
     # front to make a new file for the diarization algorithm to use
     session_recording = AudioSegment.from_wav(file_path)
@@ -69,7 +67,8 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     for clip in therapist_clips:
         stiched_audio = stiched_audio.append(clip, crossfade=0)
 
-    stiched_audio = stiched_audio.append(one_second_gap, crossfade=0)
+    gap = AudioSegment.silent(duration=3000)
+    stiched_audio = stiched_audio.append(gap, crossfade=0)
 
     stiched_audio = stiched_audio.append(session_recording, crossfade=0)
 

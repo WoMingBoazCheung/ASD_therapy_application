@@ -7,14 +7,17 @@ Displays placeholder message if no patient is selected.
 from PyQt6.QtWidgets import (
     QWidget, QGroupBox, QVBoxLayout, QHBoxLayout, QLabel, QStackedLayout,
     QListWidget, QListWidgetItem, QPushButton, QProgressDialog, QMessageBox,
+    QMenu,
 )
 from PyQt6.QtCore import Qt, QThreadPool
+from PyQt6.QtGui import QAction
 
 from model.patient import Patient
 from model.session import Session
 from gui.patient.edit import EditPatient
 from gui.session.new import NewSession
 from gui.session.view import SessionViewWindow
+from gui.progress_view import ProgressViewWindow
 
 
 class NoPatientLabel(QWidget):
@@ -84,10 +87,33 @@ class PatientOverview(QWidget):
         # asynchronously later:
         self.threadpool = QThreadPool()
 
+        # Button, drop-down menu, and actions for patient progess tracking:
+        self.tracking_menu_button = QPushButton('Progess')
+        self.tracking_menu_button.setMaximumWidth(100)
+        self.tracking_menu = QMenu()
+
+        self.t_mutual_attention_rate = QAction("Mutual Attention Rate")
+        self.t_mutual_attention_rate.triggered.connect(
+            self._t_mutual_attention_rate
+        )
+        self.t_joint_attention_rate = QAction("Joint Attention Rate")
+        self.t_joint_attention_rate.triggered.connect(
+            self._t_joint_attention_rate
+        )
+
+        self.tracking_menu.addAction(self.t_mutual_attention_rate)
+        self.tracking_menu.addAction(self.t_joint_attention_rate)
+        self.tracking_menu_button.setMenu(self.tracking_menu)
+
         # Building layout:
         layout = QVBoxLayout()
 
-        layout.addWidget(self.alias_label)
+        top_layout = QHBoxLayout()
+        top_layout.addWidget(self.alias_label)
+        top_layout.addWidget(self.tracking_menu_button)
+        layout.addLayout(top_layout)
+
+        # layout.addWidget(self.alias_label)
         layout.addSpacing(20)
         layout.addWidget(self.name_label)
         layout.addWidget(self.birthday_label)
@@ -96,7 +122,6 @@ class PatientOverview(QWidget):
         button_layout = QHBoxLayout()
         button_layout.addWidget(self.edit_patient_button)
         button_layout.addWidget(self.new_session_button)
-
         layout.addLayout(button_layout)
 
         layout.addWidget(self.session_list)
@@ -201,6 +226,46 @@ class PatientOverview(QWidget):
         # Note: item passed in is a QListWidgetItem (SessionListItem)
         self.session_window = SessionViewWindow(self.patient, item.session)
         self.session_window.show()
+
+    # Progress Tracking Callbacks:
+    # NOTE: Keep writing new methods for tracking new metrics is a code smell;
+    # it's better to use some sort of function factory to achieve this.
+
+    def _t_mutual_attention_rate(self):
+        """
+        Internal callback function for gathering and displaying data across
+        multiple sessions.
+        """
+        if len(self.patient.sessions) < 2:
+            QMessageBox.information(
+                self, 'Not Enough Data',
+                'Please have data for at least 2 sessions.'
+            )
+            return
+
+        self.progress_window = ProgressViewWindow(
+            [s.mutual_attention_rate for s in self.patient.sessions],
+            'Mutual Attention Rate'
+        )
+        self.progress_window.show()
+
+    def _t_joint_attention_rate(self):
+        """
+        Internal callback function for gathering and displaying data across
+        multiple sessions.
+        """
+        if len(self.patient.sessions) < 2:
+            QMessageBox.information(
+                self, 'Not Enough Data',
+                'Please have data for at least 2 sessions.'
+            )
+            return
+
+        self.progress_window = ProgressViewWindow(
+            [s.joint_attention_rate for s in self.patient.sessions],
+            'Joint Attention Rate'
+        )
+        self.progress_window.show()
 
 
 class Overview(QGroupBox):
