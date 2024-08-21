@@ -36,6 +36,7 @@ class AudioTimelineFigure(FigureCanvas):
 
         self.fig = Figure(figsize=(width, height), dpi=100)
         self.axes = self.fig.subplots()
+        self.axes.grid(True)
 
         self.axes.set_title('Verbal Timeline Graph of Therapy Session')
 
@@ -46,12 +47,10 @@ class AudioTimelineFigure(FigureCanvas):
             therapist_segments, (21, 9), facecolors='tab:green'
         )
 
-        self.axes.set_xlim(0, data['session_time'])  # session time is in secs
+        self.axes.set_xlim(0, data['session_time'] + 10)  # (sec)
         self.axes.set_ylim(5, 35)
 
         self.axes.set_xlabel('Time of Therapy Session (sec)')
         self.axes.set_yticks([15, 25], labels=['Patient', 'Therapist'])
-
-        self.axes.grid(True)
 
         super().__init__(self.fig)

@@ -67,7 +67,7 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     for clip in therapist_clips:
         stiched_audio = stiched_audio.append(clip, crossfade=0)
 
-    gap = AudioSegment.silent(duration=3000)
+    gap = AudioSegment.silent(duration=2000)
     stiched_audio = stiched_audio.append(gap, crossfade=0)
 
     stiched_audio = stiched_audio.append(session_recording, crossfade=0)
