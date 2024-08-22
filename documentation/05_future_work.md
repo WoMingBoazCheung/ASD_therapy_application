@@ -20,8 +20,9 @@
 
 ## Combination of Audio and Video
 
-- (cases where after a pure auditory prompt from the therapist, the patient responds with a behavior, but not with a verbal response or utturance, a more robust software should able to identify this.)
-- (maybe a clustering algorithm to group 'cycles of communication' together, similar how an audio transcription algorithm would group sentences / segments together; but maybe hard to achieve)
+- Our software needs to consider the cases where after a pure auditory prompt from the therapist, the patient responds with a behavior, but not with a verbal response or utturance. A more robust software would be able to identify non-verbal responses to prompts as well, instead of just waiting for verbal responses after verbal prompts.
+
+- An algorithm for indentifying 'cycles of communication' and group interactions in a cycle together would be nice, similar to how the audio transcription algorithm would group sentences / segments together; this may be a bit hard to achieve without analyzing the semantics of verbal transcriptions since cycles of communication can have different structures (e.g. initiated by therapist, initiated by patient; concluded by therapist, concluded by patient), and they are often chained together with little to no time gaps in between.
 
 ## Performance & Optimization
 
