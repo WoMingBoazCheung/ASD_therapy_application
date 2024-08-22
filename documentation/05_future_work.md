@@ -16,13 +16,13 @@
 
 - For the second step of the algorithm (i.e. gaze estimation), the two algorithms that are currently in use are both not as accurate as wanted. A custom model trained specifically for this use case would be nice.
 
-- There is currently no way to distinguish between therapist and patient in a video, our current metrics do not need this, but if we do need this in the future, an algorithm needs to be designed for this step.
+- There is currently no way to distinguish between therapist and patient in a video, our current metrics do not need this, but if we do need this in the future (e.g. patient-to-therapist attention span), an algorithm needs to be designed and implemented for this step.
 
 - A much more advanced algorithm would not only be able to identify where a patient is looking at, but also the arm and leg poses of the patient in order to identify repetitive behavioral patterns.
 
 ## Combination of Audio and Video
 
-- Our software needs to consider the cases where after a pure auditory prompt from the therapist, the patient responds with a behavior, but not with a verbal response or utturance. A more robust software would be able to identify non-verbal responses to prompts as well, instead of just waiting for verbal responses after verbal prompts.
+- Our software needs to consider the cases where after a pure auditory prompt from the therapist, the patient responds with a behavior, but not with a verbal response or utturance. A more robust software would be able to identify non-verbal responses to prompts as well, instead of just waiting for verbal responses after verbal prompts. This will provide much better insight into patient responsiveness.
 
 - An algorithm for indentifying 'cycles of communication' and group interactions in a cycle together would be nice, similar to how the audio transcription algorithm would group sentences / segments together; this may be a bit hard to achieve without analyzing the semantics of verbal transcriptions since cycles of communication can have different structures (e.g. initiated by therapist, initiated by patient; concluded by therapist, concluded by patient), and they are often chained together with little to no time gaps in between.
 
