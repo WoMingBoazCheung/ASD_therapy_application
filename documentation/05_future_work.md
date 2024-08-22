@@ -18,6 +18,8 @@
 
 - There is currently no way to distinguish between therapist and patient in a video, our current metrics do not need this, but if we do need this in the future, an algorithm needs to be designed for this step.
 
+- A much more advanced algorithm would not only be able to identify where a patient is looking at, but also the arm and leg poses of the patient in order to identify repetitive behavioral patterns.
+
 ## Combination of Audio and Video
 
 - Our software needs to consider the cases where after a pure auditory prompt from the therapist, the patient responds with a behavior, but not with a verbal response or utturance. A more robust software would be able to identify non-verbal responses to prompts as well, instead of just waiting for verbal responses after verbal prompts.
@@ -28,7 +30,7 @@
 
 - Currently processing video takes up a lot of memory; and the bottleneck mainly comes from VRAM if a GPU is used. The longer the video that we have to process, the more VRAM it takes, and whenever no more VRAM can be allocated for the software, the processing halts and crashes. Thus it is imperative that a solution be developed to enable the software to process a video no matter the length, since therapy sessions can oftentimes be longer than an hour.
 
-- Our current software processes therapy sessions locally, whether by CPU or by GPU. Processing by CPU is incredibly slow, while processing by GPU is much faster comparatively (by at least one order of magnitude). However, this makes the software less accessible for users with not high enough hardware performance on their computers. One possible alternative to consider is to have the software's backend run on GPU cloud computing nodes, but this will require addressing privacy concerns from therapists, such as using encrypted transmission of data between frontend and backend, and timed deleting of sensitive data on the cloud, etc.
+- Our current software processes therapy sessions locally, whether by CPU or by GPU. Processing by CPU is incredibly slow, while processing by GPU is much faster comparatively (by at least one order of magnitude, but still far from sufficient for any manner of real-time feedback). However, this makes the software less accessible for users with not high enough hardware performance on their computers. One possible alternative to consider is to have the software's backend run on GPU cloud computing nodes, but this will require addressing privacy concerns from therapists, such as using encrypted transmission of data between frontend and backend, and timed deleting of sensitive data on the cloud, etc.
 
 ## UI & Frontend
 
