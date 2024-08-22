@@ -39,6 +39,8 @@ More specifically:
 
 ## Extra Metrics Identified (Not Implemented Yet)
 
-- Complexity of Play: complexity of the patient's bodily movements during play therapy.
+- Complexity of Play: complexity of the patient's bodily movements during play therapy, requires identifying and mapping the locations of patients' limbs.
+
+- Number of Repetitive Behavioral Patterns
 
 - (See future work section for details on more metrics.)

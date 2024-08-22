@@ -42,7 +42,7 @@ This is a library that was not used in the software, but is worth taking a look 
 
 Because of the metrics that we are implementing for this phase of the project, we only needed ML algorithms that can predict where the people in a video are looking at, which is called gaze estimation.
 
-Most existing libraries that perform gaze estimation have specific requirements, such as the person's face being always directly facing the camera, or that the person be wearing an eye tracker. However, this is not the type of gaze estimation that we were looking for. What we are looking for is a library that can estimate where a person in a video is looking at 
+Most existing libraries that perform gaze estimation have specific requirements, such as the person's face being always directly facing the camera, or that the person be wearing an eye tracker. However, this is not the type of gaze estimation that we were looking for. What we are looking for is a library that can estimate where a person in a video is looking at ... [TODO]
 
 Below are 2 libraries found that can perform such a kind of gaze estimation. Both libraries are used in the software, and the user can pick which library is used when processing a recording.
 
