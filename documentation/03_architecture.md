@@ -57,11 +57,9 @@ PyQt6 provides a relatively intuitive way in creating a graphical application, w
 Our fronend is in a tree-like structure, like so (simplified, and not including modal dialogs for CRUD of patients and sessions):
 
 - **Main Window**
-
     - **Sidebar**
         - **Add New Patient Button**
         - **Patient List** : list of patients that the app is keeping track of
-
     - **Overview** : either displays nothing or an interface that contains details about a patient when 
         - **Patient Overview**
             - **Labels (to display data of a patient)**
