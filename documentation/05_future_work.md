@@ -28,7 +28,7 @@
 
 ## Performance & Optimization
 
-- Currently processing video takes up a lot of memory; and the bottleneck mainly comes from VRAM if a GPU is used. The longer the video that we have to process, the more VRAM it takes, and whenever no more VRAM can be allocated for the software, the processing halts and crashes. Thus it is imperative that a solution be developed to enable the software to process a video no matter the length, since therapy sessions can oftentimes be longer than an hour.
+- Currently processing video takes up a lot of memory; and the bottleneck mainly comes from VRAM if a GPU is used. The longer the video that we have to process, the more VRAM it takes, and whenever no more VRAM can be allocated for the software, the processing halts and crashes (as of right now, a GPU with 6GB of VRAM can process a video of around 25 seconds). Thus it is imperative that a solution be developed to enable the software to process a video no matter the length, since therapy sessions can oftentimes be longer than an hour.
 
 - Our current software processes therapy sessions locally, whether by CPU or by GPU. Processing by CPU is incredibly slow, while processing by GPU is much faster comparatively (by at least one order of magnitude, but still far from sufficient for any manner of real-time feedback). However, this makes the software less accessible for users with not high enough hardware performance on their computers. One possible alternative to consider is to have the software's backend run on GPU cloud computing nodes, but this will require addressing privacy concerns from therapists, such as using encrypted transmission of data between frontend and backend, and timed deleting of sensitive data on the cloud, etc.
 

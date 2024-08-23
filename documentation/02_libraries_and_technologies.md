@@ -18,38 +18,46 @@ Some resources on speaker diarization:
 - https://github.com/lablab-ai/Whisper-transcription_and_diarization-speaker-identification-/tree/main
 - https://www.youtube.com/watch?v=37R_R82lfwA
 
-### Diarization : [Diart](https://github.com/juanmc2005/diart)
+### [Diart](https://github.com/juanmc2005/diart) (diarization)
 
 Library for real-time speaker diarization, it can indeed be pretty useful if we decide to use its features later on. But for now, since we also need to transcribe the audio as well, this library is not needed as of yet.
 
-### Diarization: [Pyannote-Audio](https://github.com/pyannote/pyannote-audio) **(chosen)**
+### [Pyannote-Audio](https://github.com/pyannote/pyannote-audio) (diarization, **chosen**)
 
 Library for speaker diarization with timestamps that we could parse, and is more accurate than its competitors according to its GitHub page.
 
-### Transcription: [speech_recognition](https://github.com/Uberi/speech_recognition)
+### [speech_recognition](https://github.com/Uberi/speech_recognition) (transcription)
 
 Generic transcription library that includes many sub-libraries to transcribe audio recordings, but none of them provide a word-by-word transcription. Thus it is not chosen despite its popularity. But if we do find any augmentations of the sub-libraries included that allows for word-by-word transcription, then it would be worth checking out.
 
-### Transcription: [Whisper-Timestamped](https://github.com/linto-ai/whisper-timestamped)  **(chosen)**
+### [Whisper-Timestamped](https://github.com/linto-ai/whisper-timestamped)  (transcription, **chosen**)
 
 This library is an augmentation of the Whisper library from OpenAI, and provides a word-by-word AND segment-by-segment transcription of an audio recording, which is why this library was chosen.
 
 ### Also: [WhisperX](https://github.com/m-bain/whisperX)
 
-This is a library that was not used in the software, but is worth taking a look at, since it not only provides speaker diarization, but also a word-by-word transcription of an audio recording. This library is discovered later, thus it is worth considering whether or not to switch to this one.
+This is a library that was not used in the software, but is worth taking a look at in the future, since it not only provides speaker diarization, but also a word-by-word transcription of an audio recording. This library is discovered later, thus it is worth considering whether or not to switch to this one.
 
 ## Visual Processing
 
 Because of the metrics that we are implementing for this phase of the project, we only needed ML algorithms that can predict where the people in a video are looking at, which is called gaze estimation.
 
-Most existing libraries that perform gaze estimation have specific requirements, such as the person's face being always directly facing the camera, or that the person be wearing an eye tracker. However, this is not the type of gaze estimation that we were looking for. What we are looking for is a library that can estimate where a person in a video is looking at ... [TODO]
+Most existing libraries that perform gaze estimation have specific requirements, such as the person's face being always directly facing the camera, or that the person be wearing an eye tracker. However, this is not the type of gaze estimation that we were looking for. What we are looking for is a library that can estimate where a person in a video is looking at 'from a distance', based on only a video of the person.
 
 Below are 2 libraries found that can perform such a kind of gaze estimation. Both libraries are used in the software, and the user can pick which library is used when processing a recording.
 
 ### [Gaze360](https://github.com/erkil1452/gaze360) (by MIT)
 
-...
+A gaze estimation algorithm that, for each frame of a video, when given the head bounding boxes and eye positions of all persons in said frame, returns a 3D vector of the direction in which they are looking at.
 
 ### [GazeNet](https://github.com/kyotovision-public/dynamic-3d-gaze-from-afar) (by Kyoto University)
 
-... 
+Another gaze estimation algorithm that claims to be more accurate than Gaze360 in certain situations, because it also takes body position and body velocity into account. For each frame of a video, when given the body bounding boxes, the head bounding boxes, and optionally the body movement velocities of all persons in said frame, returns a 3D vector of the direction in which they are looking at.
+
+### Notes on Both Libraries, and their Dependencies
+
+Note that even though both libraries predict gaze directions as 3D vectors, since they are not mapping out the entire room in 3D space, we have no idea where the people's heads are located in 3D space (unless we employ another algorithm specifically for that), and we only know the people's head positions and eye positions on the video frames themselves. Thus in order to obtain accurate metrics from gaze estimations, we would need multiple cameras with certain placement restrictions. More details are explained in the following sections.
+
+In order to obtain the body boxes, the head boxes, and the eye positions that the gaze estimation algorithms require, the software also utilizes the [DensePose]() library from [Detectron2](). DensePose takes frames of a video as input, and returns, for each frame, the dense mesh of each person identified in the frame. From this, we can derive the body boxes, the head boxes, and the eye positions with a custom algorithm (within `metric_collection/behavior/detection/densepose_postprocessing.py`). The custom algorithm also assigns an ID to each bounding box in the video, and tracks the IDs of the people that it has detected throughout the video, even when bounding boxes of people overlap; but it cannot handle the case where the video contains cuts (e.g. when a person suddenly moves to a different place in the video), where in this case the algorithm will just assign the same person at the new position a new ID. In short, the ID algorithm keeps track of IDs based on body bounding box position, and not based on recognition of a person's appearance.
+
+Also note that currently there's no way to distinguish a person's identity (therapist or patient or other) visually, unless either the software provides a way for the therapist to specify who's who manually, or the software could assume that the first person that appears in the video is a therapist or a patient (or let the therapist specify it). See future work for details.
