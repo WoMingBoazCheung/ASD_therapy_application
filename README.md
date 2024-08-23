@@ -43,6 +43,8 @@ To install all the dependencies in a virtual environment, simply run `pip3 insta
 
 To run the project in development mode, simply run `python3 main.py` or `python main.py` after activating the virtual environment.
 
+**IMPORTANT NOTE**: If on MacOS, and the Whisper-Timestamped library fails to run because of SSL-related issues, then a fix can be performed by running the `ssl_fix.command` shell script in the project's root directory, **after activating the virtual environment**. This only needs to be done once.
+
 ## Helpful Materials
 
 ### Notable Dependencies

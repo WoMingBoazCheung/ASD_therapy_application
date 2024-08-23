@@ -46,9 +46,11 @@ Most existing libraries that perform gaze estimation have specific requirements,
 
 Below are 2 libraries found that can perform such a kind of gaze estimation. Both libraries are used in the software, and the user can pick which library is used when processing a recording.
 
-### [Gaze360](https://github.com/erkil1452/gaze360) (by MIT)
+### [Gaze360](https://github.com/erkil1452/gaze360) (by MIT, [project link](http://gaze360.csail.mit.edu))
 
 A gaze estimation algorithm that, for each frame of a video, when given the head bounding boxes and eye positions of all persons in said frame, returns a 3D vector of the direction in which they are looking at.
+
+[Gaze360 Google Collab Demo](https://colab.research.google.com/drive/1SJbzd-gFTbiYjfZynIfrG044fWi6svbV?usp=sharing#scrollTo=JeCizhrAY4XO)
 
 ### [GazeNet](https://github.com/kyotovision-public/dynamic-3d-gaze-from-afar) (by Kyoto University)
 
@@ -58,6 +60,6 @@ Another gaze estimation algorithm that claims to be more accurate than Gaze360 i
 
 Note that even though both libraries predict gaze directions as 3D vectors, since they are not mapping out the entire room in 3D space, we have no idea where the people's heads are located in 3D space (unless we employ another algorithm specifically for that), and we only know the people's head positions and eye positions on the video frames themselves. Thus in order to obtain accurate metrics from gaze estimations, we would need multiple cameras with certain placement restrictions. More details are explained in the following sections.
 
-In order to obtain the body boxes, the head boxes, and the eye positions that the gaze estimation algorithms require, the software also utilizes the [DensePose]() library from [Detectron2](). DensePose takes frames of a video as input, and returns, for each frame, the dense mesh of each person identified in the frame. From this, we can derive the body boxes, the head boxes, and the eye positions with a custom algorithm (within `metric_collection/behavior/detection/densepose_postprocessing.py`). The custom algorithm also assigns an ID to each bounding box in the video, and tracks the IDs of the people that it has detected throughout the video, even when bounding boxes of people overlap; but it cannot handle the case where the video contains cuts (e.g. when a person suddenly moves to a different place in the video), where in this case the algorithm will just assign the same person at the new position a new ID. In short, the ID algorithm keeps track of IDs based on body bounding box position, and not based on recognition of a person's appearance.
+In order to obtain the body boxes, the head boxes, and the eye positions that the gaze estimation algorithms require, the software also utilizes the [DensePose](https://github.com/facebookresearch/detectron2/tree/main/projects/DensePose) library from [Detectron2](https://github.com/facebookresearch/detectron2). DensePose takes frames of a video as input, and returns, for each frame, the dense mesh of each person identified in the frame. From this, we can derive the body boxes, the head boxes, and the eye positions with a custom algorithm (within `metric_collection/behavior/detection/densepose_postprocessing.py`). The custom algorithm also assigns an ID to each bounding box in the video, and tracks the IDs of the people that it has detected throughout the video, even when bounding boxes of people overlap; but it cannot handle the case where the video contains cuts (e.g. when a person suddenly moves to a different place in the video), where in this case the algorithm will just assign the same person at the new position a new ID. In short, the ID algorithm keeps track of IDs based on body bounding box position, and not based on recognition of a person's appearance.
 
 Also note that currently there's no way to distinguish a person's identity (therapist or patient or other) visually, unless either the software provides a way for the therapist to specify who's who manually, or the software could assume that the first person that appears in the video is a therapist or a patient (or let the therapist specify it). See future work for details.
