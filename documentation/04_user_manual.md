@@ -66,9 +66,15 @@ Say we have a patient like so:
 
 ![Sessions of Patient](assets/guide_sessions_of_patient.png)
 
-We can double click on a session, and this will open up a window like so:
+We can double click on a session, and this will open up a window, in which contains not only the metrics gathered, but also a visualized timeline of verbal communications between the therapist and the patient, like so:
 
 ![View Session](assets/guide_view_session.png)
 
-In which contains not only the metrics gathered, but also a visualized timeline of verbal communications between the therapist and the patient.
+## Viewing Progress of a Patient
+
+To view the progess of a patient in a certain metric over time (over a series of therapy sessions), simply click on the "**Progress**" button in a patient's overview, this will open a drop down menu of all the metrics that are currently available to be graphed. By clicking on one, a free-floating window will open, containing the graph mapping the metric over the series of all therapy sessions done by the patient, like so:
+
+![View Progress](assets/guide_view_progress.png)
+
+Also note that a graph can only be generated when a patient has at least 2 sessions submitted and processed.
 
