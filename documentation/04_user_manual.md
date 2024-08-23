@@ -68,7 +68,7 @@ Say we have a patient like so:
 
 We can double click on a session, and this will open up a window like so:
 
-![View Session](assets/view_session.png)
+![View Session](assets/guide_view_session.png)
 
 In which contains not only the metrics gathered, but also a visualized timeline of verbal communications between the therapist and the patient.
 
