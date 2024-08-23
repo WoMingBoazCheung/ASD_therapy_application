@@ -63,3 +63,17 @@ Note that even though both libraries predict gaze directions as 3D vectors, sinc
 In order to obtain the body boxes, the head boxes, and the eye positions that the gaze estimation algorithms require, the software also utilizes the [DensePose](https://github.com/facebookresearch/detectron2/tree/main/projects/DensePose) library from [Detectron2](https://github.com/facebookresearch/detectron2). DensePose takes frames of a video as input, and returns, for each frame, the dense mesh of each person identified in the frame. From this, we can derive the body boxes, the head boxes, and the eye positions with a custom algorithm (within `metric_collection/behavior/detection/densepose_postprocessing.py`). The custom algorithm also assigns an ID to each bounding box in the video, and tracks the IDs of the people that it has detected throughout the video, even when bounding boxes of people overlap; but it cannot handle the case where the video contains cuts (e.g. when a person suddenly moves to a different place in the video), where in this case the algorithm will just assign the same person at the new position a new ID. In short, the ID algorithm keeps track of IDs based on body bounding box position, and not based on recognition of a person's appearance.
 
 Also note that currently there's no way to distinguish a person's identity (therapist or patient or other) visually, unless either the software provides a way for the therapist to specify who's who manually, or the software could assume that the first person that appears in the video is a therapist or a patient (or let the therapist specify it). See future work for details.
+
+## GUI
+
+For the GUI library, we will be using [PyQt6](https://pypi.org/project/PyQt6/), which provides lots of built-in GUI widgets for use in our software, and also enables us to embed matplotlib graphs as visualizations of results.
+
+Imporant resources:
+- Tutorials (https://www.pythonguis.com/pyqt6/)
+- Documentation (https://www.riverbankcomputing.com/static/Docs/PyQt6/index.html)
+
+Resources on embedding matplotlib plots in a PyQt6 widget:
+- https://matplotlib.org/stable/gallery/user_interfaces/embedding_in_qt_sgskip.html
+- https://www.pythonguis.com/tutorials/plotting-matplotlib/
+
+Visualization used: https://matplotlib.org/stable/gallery/lines_bars_and_markers/broken_barh.html#sphx-glr-gallery-lines-bars-and-markers-broken-barh-py
