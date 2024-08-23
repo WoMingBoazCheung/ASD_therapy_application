@@ -64,6 +64,9 @@ In order to obtain the body boxes, the head boxes, and the eye positions that th
 
 Also note that currently there's no way to distinguish a person's identity (therapist or patient or other) visually, unless either the software provides a way for the therapist to specify who's who manually, or the software could assume that the first person that appears in the video is a therapist or a patient (or let the therapist specify it). See future work for details.
 
+Extra Materials:
+- A paper that surveys several approaches used for gaze estimation (https://arxiv.org/pdf/2108.05479)
+
 ## GUI
 
 For the GUI library, we will be using [PyQt6](https://pypi.org/project/PyQt6/), which provides lots of built-in GUI widgets for use in our software, and also enables us to embed matplotlib graphs as visualizations of results.
