@@ -72,6 +72,8 @@ def extract_heads_bbox(frame):
     Extracts the head bounding boxes (bboxes) and body bounding boxes
     (body_bboxes) of the heads in a video frame.
     """
+    if 'pred_densepose' not in frame:
+        return []
     N = len(frame['pred_densepose'])
     if N == 0:
         return []
@@ -115,8 +117,7 @@ def get_head_bbox(body_bbox, dense_pose_record):
     """
     # Code from Detectron modifyied to make the box 30% bigger
 
-    # Head mask
-    labels = dense_pose_record.labels.cpu().numpy()
+    labels = dense_pose_record
 
     mask = (labels == 23) | (labels == 24)
 

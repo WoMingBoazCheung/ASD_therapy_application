@@ -18,6 +18,7 @@ Note that the virtual environment itself is NOT included in the repository, and 
 
 To set up the virtual environment, run `virtualenv venv` in the root directory of the project (i.e. where `main.py` is; or run `virtualenv [environment_name]`, since "venv" here is just the name of the virtual environment here) with the virtualenv package installed via pip3 (make sure to check that the Python version is >= 3.12.3).
 - If any issues occur with building Detectron 2 from the repo, then install its dependencies first manually by doing `pip3 install torch torchvision torchaudio wheel setuptools cython`
+- You might want to download torch manually. That is, go to https://pytorch.org/, scroll to the bottom and generate the correct command to install torch for your specific computer configuration, and run said command
 - There might be other build-from-repo-related issues occuring with using `requirements.txt`, if so, remove the long hash string appended to the repo links that starts with an @ symbol. 
     - For example, `git+https://github.com/facebookresearch/detectron2.git@70f454304e1a38378200459dd2dbca0f0f4a5ab4` should be changed to `git+https://github.com/facebookresearch/detectron2.git`.
 

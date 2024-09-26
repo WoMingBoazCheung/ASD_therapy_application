@@ -16,6 +16,7 @@ import math
 import imageio.v3 as iio
 from PIL import Image
 import torchvision.transforms as transforms
+from macholib.macho_dump import print_file
 
 from ..helpers import sperical_to_cantesian_vec
 
@@ -141,85 +142,88 @@ def gaze360_algorithm(densepose_data, video_path):
     # obtained via ffmpeg, but beed to make sure that the temp directory is
     # available during this process.
     frames = iio.imread(video_path, plugin='pyav')
+    try:
+        for frame_index, frame in enumerate(frames):
+            # Skip the frame if it has no people in it.
+            if frame_index not in densepose_data.keys():
+                continue
 
-    for frame_index, frame in enumerate(frames):
-        # Skip the frame if it has no people in it.
-        if frame_index not in densepose_data.keys():
-            continue
+            gaze360_result[frame_index] = {}
 
-        gaze360_result[frame_index] = {}
+            for person_id in densepose_data[frame_index].keys():
 
-        for person_id in densepose_data[frame_index].keys():
+                # Max 7 images, each with 3 channels, of size 224 x 224:
+                input_images = torch.zeros(7, 3, 224, 224)
+                image_count = 0
 
-            # Max 7 images, each with 3 channels, of size 224 x 224:
-            input_images = torch.zeros(7, 3, 224, 224)
-            image_count = 0
+                # Gather adjacent images:
+                for j in range(frame_index - 3 * gap, frame_index + 4 * gap, gap):
 
-            # Gather adjacent images:
-            for j in range(frame_index - 3 * gap, frame_index + 4 * gap, gap):
+                    if j in densepose_data and person_id in densepose_data[j]:
+                        new_image = Image.fromarray(frames[j], 'RGB')
+                        bbox, eyes, _ = densepose_data[j][person_id]
+                    else:
+                        new_image = Image.fromarray(frames[frame_index], 'RGB')
+                        bbox, eyes, _ = densepose_data[frame_index][person_id]
 
-                if j in densepose_data and person_id in densepose_data[j]:
-                    new_image = Image.fromarray(frames[j], 'RGB')
-                    bbox, eyes, _ = densepose_data[j][person_id]
-                else:
-                    new_image = Image.fromarray(frames[frame_index], 'RGB')
-                    bbox, eyes, _ = densepose_data[frame_index][person_id]
-
-                # Cropping out the headbox:
-                new_image = new_image.crop(
-                    # (X-left, Y-upper, X-right, Y-lower)
-                    (bbox[0], bbox[1], bbox[2], bbox[3])
-                )
-
-                # Normalize and resize the image before adding it to images:
-                input_images[image_count, :, :, :] = image_normalize(
-                    transforms.ToTensor()(
-                        transforms.Resize((224, 224))(new_image)
+                    # Cropping out the headbox:
+                    new_image = new_image.crop(
+                        # (X-left, Y-upper, X-right, Y-lower)
+                        (bbox[0], bbox[1], bbox[2], bbox[3])
                     )
-                )
-                image_count += 1
 
-            # bbox, eyes, _ = densepose_data[frame_index][person_id]
-            # bbox = np.asarray(bbox).astype(int)
+                    # Normalize and resize the image before adding it to images:
+                    input_images[image_count, :, :, :] = image_normalize(
+                        transforms.ToTensor()(
+                            transforms.Resize((224, 224))(new_image)
+                        )
+                    )
+                    image_count += 1
 
-            # Apply model on input:
-            print(f"[INFO] About to run Gaze360 on frame {frame_index}")
+                # bbox, eyes, _ = densepose_data[frame_index][person_id]
+                # bbox = np.asarray(bbox).astype(int)
 
-            if torch.cuda.is_available():
-                # Outputs an angular vector, and angular variance.
-                vec, var = model(input_images.view(1, 7, 3, 224, 224).cuda())
-            else:
-                vec, var = model(input_images.view(1, 7, 3, 224, 224).cpu())
+                # Apply model on input:
+                print(f"[INFO] About to run Gaze360 on frame {frame_index}")
 
-            gaze = sperical_to_cantesian_vec(vec).detach().numpy()
-            gaze = gaze.reshape((-1))  # ensure it's an array just in case
-            gaze[0] = -gaze[0]
+                if torch.cuda.is_available():
+                    # Outputs an angular vector, and angular variance.
+                    vec, var = model(input_images.view(1, 7, 3, 224, 224).cuda())
+                else:
+                    vec, var = model(input_images.view(1, 7, 3, 224, 224).cpu())
 
-            # Fix eye position to be relative to original image size:
-            eyes = np.asarray(eyes).astype(float)
-            eyes[0] = eyes[0] / float(frames[frame_index].shape[1])
-            eyes[1] = eyes[1] / float(frames[frame_index].shape[0])
+                gaze = sperical_to_cantesian_vec(vec).detach().numpy()
+                gaze = gaze.reshape((-1))  # ensure it's an array just in case
+                gaze[0] = -gaze[0]
 
-            gaze360_result[frame_index][person_id] = {
-                # Relative eye position, values in range [0, 1],
-                # format is [X, Y], where X axis runs horizonally left to right
-                # and Y axis runs vertically from top to bottom.
-                'eye_position': eyes,
+                # Fix eye position to be relative to original image size:
+                eyes = np.asarray(eyes).astype(float)
+                eyes[0] = eyes[0] / float(frames[frame_index].shape[1])
+                eyes[1] = eyes[1] / float(frames[frame_index].shape[0])
 
-                # 3D gaze unit vector with length 1, format is [X, Y, Z],
-                # where X axis runs left to right, origin point at eye position
-                #     (at least it should be the case)
-                # where Y axis runs BOTTOM TO UP, origin point at eye position
-                # where Z axis runs outward to inward
-                # (Z = -1 means directly looking at camera, 1 means facing
-                # directly away from the camera)
-                'gaze_direction': gaze,
+                gaze360_result[frame_index][person_id] = {
+                    # Relative eye position, values in range [0, 1],
+                    # format is [X, Y], where X axis runs horizonally left to right
+                    # and Y axis runs vertically from top to bottom.
+                    'eye_position': eyes,
 
-                'gaze_direction_spherical': vec.cpu().detach().numpy(),
+                    # 3D gaze unit vector with length 1, format is [X, Y, Z],
+                    # where X axis runs left to right, origin point at eye position
+                    #     (at least it should be the case)
+                    # where Y axis runs BOTTOM TO UP, origin point at eye position
+                    # where Z axis runs outward to inward
+                    # (Z = -1 means directly looking at camera, 1 means facing
+                    # directly away from the camera)
+                    'gaze_direction': gaze,
 
-                'gaze_angular_variance': var.cpu().detach().numpy()[0][0],
-            }
+                    'gaze_direction_spherical': vec.cpu().detach().numpy(),
 
+                    'gaze_angular_variance': var.cpu().detach().numpy()[0][0],
+                }
+    except:
+        # Hacky way of dealing with an out-of-bounds error. Will fix later
+        print(f'Error with: {frame_index}')
+        return gaze360_result
     return gaze360_result
 
 

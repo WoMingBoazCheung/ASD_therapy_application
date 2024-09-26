@@ -37,7 +37,6 @@ CONFIG_FILE_PATH = 'densepose_rcnn_R_101_FPN_s1x.yaml'
 ML_MODEL_PATH = 'densepose_model.pkl'
 
 
-@torch.no_grad()  # CRITICAL!!! Otherwise RAM will overflow.
 def densepose_apply_net(input_path: str) -> list[dict]:
     """
     Runs DensePose on the input provided (may be an image or a directory of
@@ -76,12 +75,15 @@ def densepose_apply_net(input_path: str) -> list[dict]:
 
     # Running the DensePose algorithm on the input data:
     results = []
+
     for file_name in file_list:
         # Predictor expects BGR image.
         img = read_image(file_name, format='BGR')
 
         # Running DensePose on one image:
-        outputs = predictor(img)['instances']
+        with torch.no_grad():
+            outputs = predictor(img)['instances']
+        logger.info("torch.cuda.memory_allocated: %fGB"%(torch.cuda.memory_allocated(0)/1024/1024/1024))
         logger.info(f"Processing image: {file_name}")
 
         result = {"file_name": file_name}
@@ -103,7 +105,10 @@ def densepose_apply_net(input_path: str) -> list[dict]:
                 elif isinstance(outputs.pred_densepose,
                                 DensePoseEmbeddingPredictorOutput):
                     extractor = DensePoseOutputsExtractor()
-                result['pred_densepose'] = extractor(outputs)[0]
+                temp_lst = extractor(outputs)[0]
+
+                # Early extraction to prevent GPU memory failures
+                result['pred_densepose'] = [i.labels.cpu().numpy() for i in temp_lst]
 
         results.append(result)
 

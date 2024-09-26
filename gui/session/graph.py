@@ -6,6 +6,7 @@ for one session.
 from matplotlib.backends.backend_qt5agg import FigureCanvas
 from matplotlib.figure import Figure
 
+from metric_collection.behavior.preprocessing import preprocess_video
 from metric_collection.language.preprocessing import PResults
 
 
@@ -47,7 +48,7 @@ class AudioTimelineFigure(FigureCanvas):
             therapist_segments, (21, 9), facecolors='tab:green'
         )
 
-        self.axes.set_xlim(0, data['session_time'] + 10)  # (sec)
+        # self.axes.set_xlim(0, data['session_time'] + 10)  # (sec)
         self.axes.set_ylim(5, 35)
 
         self.axes.set_xlabel('Time of Therapy Session (sec)')

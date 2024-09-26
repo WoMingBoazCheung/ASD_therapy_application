@@ -8,7 +8,13 @@ import tempfile
 from pathlib import Path
 from pydub import AudioSegment
 
-from .diarize import diarize_recording, Diarization, Speakers
+from .constants import USE_IMPROVED_DIARIZATION
+
+if USE_IMPROVED_DIARIZATION:
+    from .diarize_improved import diarize_recording, Diarization, Speakers
+else:
+    from .diarize import diarize_recording, Diarization, Speakers
+
 from .transcribe import transcribe_recording, \
                         get_timestamped_words, get_timestamped_segments, \
                         TWords, TSegments
@@ -53,6 +59,8 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
             - 'patients': a set of all the patients inferred
             - 'session_time': total time of session in seconds (not ms)
     """
+    # TODO: strange bug where audio is doubled, fix later
+
     # Step 1: Process therapist inputs and obtain metadata for recovery later
     therapist_clips = [AudioSegment.from_wav(f) for f in therapist_inputs]
     t_clip_lengths = [len(clip) for clip in therapist_clips]  # lengths in ms
@@ -100,13 +108,15 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     # Step 4: Identify the therapists and the patients by looking at when
     # the words are spoken, and by whom
     therapists = set()
-    for word in dt_words:
-        word_start_time = word[0]
-        if word_start_time < total_t_length:
-            therapists.add(word[3])
-        if word_start_time > total_t_length:
-            break
-
+    if not USE_IMPROVED_DIARIZATION:
+        for word in dt_words:
+            word_start_time = word[0]
+            if word_start_time < total_t_length:
+                therapists.add(word[3])
+            if word_start_time > total_t_length:
+                break
+    else:
+        therapists.add('adult')
     patients = set()
     for speaker in speakers:
         if speaker not in therapists:
@@ -116,9 +126,19 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     # We need to filter out all the transcribed words and segments from
     # the therapists' inputs before returning.
     # Note that the timestamps are still off by total_t_length.
+    if not USE_IMPROVED_DIARIZATION:
+        return {
+            'words': list(filter(lambda e: e[0] > total_t_length, dt_words)),
+            'segments': list(filter(lambda e: e[0] > total_t_length, dt_segments)),
+            'num_speakers': n_speakers,
+            'speakers': speakers,
+            'therapists': therapists,
+            'patients': patients,
+            'session_time': to_sec(session_length),
+        }
     return {
-        'words': list(filter(lambda e: e[0] > total_t_length, dt_words)),
-        'segments': list(filter(lambda e: e[0] > total_t_length, dt_segments)),
+        'words': dt_words,
+        'segments':  dt_segments,
         'num_speakers': n_speakers,
         'speakers': speakers,
         'therapists': therapists,
