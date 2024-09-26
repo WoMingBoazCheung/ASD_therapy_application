@@ -108,5 +108,3 @@ def diarize_recording(file_path: str,
             speakers.add(speaker)
 
     return dz_list, len(speakers), speakers
-if __name__ == "__main__":
-    print(diarize_recording("child_adult_diarization/whisper_modeling/scripts/bacon.mp3",2))
