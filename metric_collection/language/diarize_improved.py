@@ -55,6 +55,7 @@ def load_audio(file: str, sr: int = SAMPLE_RATE):
         "-ac", "1",
         "-acodec", "pcm_s16le",
         "-ar", str(sr),
+        "-filter:a" , "dynaudnorm=p=0.9:s=30:g=3",
         "-"
     ]
     # fmt: on
@@ -64,6 +65,20 @@ def load_audio(file: str, sr: int = SAMPLE_RATE):
         raise RuntimeError(f"Failed to load audio: {e.stderr.decode()}") from e
 
     return np.frombuffer(out, np.int16).flatten().astype(np.float32) / 32768.0
+def get_simpler_csv(file):
+    sorted_lst = file
+    new_list = []
+    prev = ""
+    start_time = 0
+
+    for i in sorted_lst:
+        if prev != "" and i[2] != prev:
+            new_list.append((start_time, i[0], prev))
+            start_time = i[0]
+            prev = i[2]
+        else:
+            prev = i[2]
+    return new_list
 
 @timed
 def diarize_recording(file_path: str,
@@ -106,5 +121,7 @@ def diarize_recording(file_path: str,
             speaker = number_map[q]
             dz_list.append((start_time, end_time, speaker))
             speakers.add(speaker)
-
-    return dz_list, len(speakers), speakers
+    sorted_dz_list = sorted(dz_list, key=lambda x:int(x[0]))
+    simplified_dz_list = get_simpler_csv(sorted_dz_list)
+    return simplified_dz_list, len(speakers), speakers
+    # return simplified_dz_list, len(speakers), speakers

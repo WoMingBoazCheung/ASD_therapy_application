@@ -44,7 +44,7 @@ def transcribe_recording(file_path: str, model_name: str = 'medium',
     # (To use default whisper parameters, add the following parameters:
     #     beam_size=5, best_of=5, temperature=(0.0, 0.2, 0.4, 0.6, 0.8, 1.0))
     transcription = wsp.transcribe(model, audio)
-
+    print(get_transcribed_text(transcription))
     return transcription
 
 
@@ -60,13 +60,14 @@ def get_transcribed_text(transcription: Transcription) -> str:
     return transcription['text'][1:]
 
 
-def get_timestamped_words(transcription: Transcription) -> TWords:
+def get_timestamped_words(transcription: Transcription, remove_punctuation=True) -> TWords:
     """
     Parses the result of a whisper_timestamped transcription and returns
     a list of all the individual words transcribed, in order, with timestamps
     attached to each word.
 
     @param transcription : a transcription returned by transcribe_recording
+    @param remove_punctuation : option to remove punctuation
     @return a list of tuples, each describing one transcribed word, like so:
             (start time in ms, end time in ms, word)
     """
@@ -78,12 +79,17 @@ def get_timestamped_words(transcription: Transcription) -> TWords:
         words = segment['words']
         for word in words:
             # We must remove any punctuation attached, and make it lower-cased:
-            translation_table = str.maketrans('', '', string.punctuation)
-            word_pure = word['text'].translate(translation_table).lower()
+            if remove_punctuation:
+                translation_table = str.maketrans('', '', string.punctuation)
+                word_pure = word['text'].translate(translation_table).lower()
 
-            timestamped_words.append(
-                (to_ms(word['start']), to_ms(word['end']), word_pure)
-            )
+                timestamped_words.append(
+                    (to_ms(word['start']), to_ms(word['end']), word_pure)
+                )
+            else:
+                timestamped_words.append(
+                    (to_ms(word['start']), to_ms(word['end']), word)
+                )
 
     return timestamped_words
 

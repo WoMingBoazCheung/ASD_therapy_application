@@ -62,21 +62,23 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     # TODO: strange bug where audio is doubled, fix later
 
     # Step 1: Process therapist inputs and obtain metadata for recovery later
-    therapist_clips = [AudioSegment.from_wav(f) for f in therapist_inputs]
-    t_clip_lengths = [len(clip) for clip in therapist_clips]  # lengths in ms
-    total_t_length = sum(t_clip_lengths)
+    if not USE_IMPROVED_DIARIZATION:
+        therapist_clips = [AudioSegment.from_wav(f) for f in therapist_inputs]
+        t_clip_lengths = [len(clip) for clip in therapist_clips]  # lengths in ms
+        total_t_length = sum(t_clip_lengths)
 
     # Step 2: Process session recording, attaching therapist inputs at the
-    # front to make a new file for the diarization algorithm to use
+    # front to make a new file for the diarization algorithm to use CURRENTLY DISABLED BECAUSE NEW ALGORITHM DOESNT NEED THIS
     session_recording = AudioSegment.from_wav(file_path)
     session_length = len(session_recording)  # session total time (ms)
 
     stiched_audio = AudioSegment.empty()
-    for clip in therapist_clips:
-        stiched_audio = stiched_audio.append(clip, crossfade=0)
+    if not USE_IMPROVED_DIARIZATION:
+        for clip in therapist_clips:
+            stiched_audio = stiched_audio.append(clip, crossfade=0)
 
-    gap = AudioSegment.silent(duration=2000)
-    stiched_audio = stiched_audio.append(gap, crossfade=0)
+        gap = AudioSegment.silent(duration=2000)
+        stiched_audio = stiched_audio.append(gap, crossfade=0)
 
     stiched_audio = stiched_audio.append(session_recording, crossfade=0)
 
@@ -86,25 +88,30 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     # cleared after the "with" block.)
     with tempfile.TemporaryDirectory() as tempdir_name:
         temp_path = Path(tempdir_name) / 'temp.wav'  # should work on Windows?
-
+        temp_path_2 = Path(tempdir_name) / 'temp2.wav'
         stiched_audio.export(temp_path, format='wav')
+        stiched_audio.export(temp_path_2, format='mp3')
+
 
         diarization, n_speakers, speakers = diarize_recording(temp_path,
                                                               num_participants)
 
         # NOTE: Later on, the user should be able to choose the model used
         # (and thus the precision of the transcription) in the future.
-        transcription = transcribe_recording(temp_path)
+        transcription = transcribe_recording(temp_path_2)
 
     # (Since our helper functions have no side effects, it's okay to proceed
     # outside of the "with" block.)
     timestamped_words = get_timestamped_words(transcription)
+    timestamped_punctuated_words = get_timestamped_words(transcription,remove_punctuation=False)
     timestamped_segments = get_timestamped_segments(transcription)
 
     # diarized timestamped words and segments:
     dt_words = w_transcription_helper(diarization, timestamped_words)
-    dt_segments = s_transcription_helper(diarization, timestamped_segments)
 
+    dt_words_punctuated = w_transcription_helper(diarization, timestamped_punctuated_words)
+    dt_segments_before = s_transcription_helper(diarization, timestamped_segments)
+    dt_segments = make_segments_from_dt_words(dt_words_punctuated)
     # Step 4: Identify the therapists and the patients by looking at when
     # the words are spoken, and by whom
     therapists = set()
@@ -161,20 +168,80 @@ def w_transcription_helper(diarization: Diarization,
         word_end = word[1]
         word_text = word[2]
 
+        child_counter = 0
+        adult_counter = 0
         for d_segment in diarization:
             d_start = d_segment[0]
             d_end = d_segment[1]
             d_speaker = d_segment[2]
 
-            # Criterion: the d_segment and the word are not completely disjoint
-            if not (d_end < word_start or d_start > word_end):
-                word_transcription.append(
-                    (word_start, word_end, word_text, d_speaker)
-                )
-                break  # greedy approach, may need fine-tuning
+            intersection_amount = max(min([d_end, word_end]) - max([d_start, word_start]),0)
+            if d_speaker == 'child':
+                child_counter += intersection_amount
+            elif d_speaker == 'adult':
+                adult_counter += intersection_amount
+        if child_counter > adult_counter:
+            word_transcription.append(
+                (word_start, word_end, word_text, 'child')
+            )
+        else:
+            word_transcription.append(
+                (word_start, word_end, word_text, 'adult')
+            )
+            # # Criterion: the d_segment and the word are not completely disjoint
+            # if not (d_end < word_start or d_start > word_end):
+            #     word_transcription.append(
+            #         (word_start, word_end, word_text, d_speaker)
+            #     )
+            #     break  # greedy approach, may need fine-tuning
 
     return word_transcription
 
+def make_segments_from_dt_words(words: DWords) -> DSegments:
+    segment_transcription = []
+    start_time = 0
+    end_time = 0
+    speaker = ""
+    segment = ""
+    ending = {".", "!", "?"}
+    child_speak_time = 0
+    adult_speak_time = 0
+    for word in words:
+        if word[2]['text'] == 'music' or word[2]['text'] == 'MUSIC':
+            if speaker != "":
+                if child_speak_time > adult_speak_time:
+                    segment_transcription.append((start_time, end_time, segment, 'child'))
+                else:
+                    segment_transcription.append((start_time, end_time, segment, 'adult'))
+                speaker = ""
+        else:
+            if speaker == "":
+                start_time = word[0]
+            speaker = word[3]
+            end_time = word[1]
+            segment += f' {word[2]['text']}'
+            if speaker == 'child':
+                child_speak_time += 1 + (len(word[2]['text']) * 0.1)
+            elif speaker == 'adult':
+                adult_speak_time += 1 + (len(word[2]['text']) * 0.1)
+            segment_complete = False
+
+            for end in ending:
+                if end in word[2]['text']:
+                    segment_complete = True
+            if segment_complete:
+                if child_speak_time > adult_speak_time:
+                    segment_transcription.append((start_time, end_time, segment, 'child'))
+                else:
+                    segment_transcription.append((start_time, end_time, segment, 'adult'))
+                segment = ""
+                start_time = word[0]
+                child_speak_time = 0
+                adult_speak_time = 0
+
+
+    segment_transcription.append((start_time, end_time, segment, speaker))
+    return segment_transcription
 
 def s_transcription_helper(diarization: Diarization,
                            timestamped_segments: TSegments) -> DSegments:
