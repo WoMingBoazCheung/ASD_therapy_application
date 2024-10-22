@@ -1,6 +1,7 @@
 from metric_collection.language.diarize import diarize_recording as dir_rec
 from metric_collection.language.diarize_improved import diarize_recording as dir_rec2
-
+from Tools.cha_importer import create_data as create_transcription_data
+from Tools.cha_importer import convert_dirization_for_test
 import csv
 def load_csv(file):
     with open(file, mode='r') as file:
@@ -77,15 +78,26 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description='Perform diarization and test it with results')
 
     parser.add_argument('-i', '--audio', type=str, required=True, help='The input audio')
-    parser.add_argument('-t', '--test_csv', type=str, help='The input audio')
+    parser.add_argument('-tcsv', '--test_csv', type=str, help='The test csv')
+    parser.add_argument('-tcha', '--test_cha', type=str, help='The test cha')
     args = parser.parse_args()
 
     audio = args.audio
     csv_file = args.test_csv
+    cha_file = args.test_cha
+
+    if csv_file is not None and cha_file is not None:
+        print("tcsv and tcha cannot be enabled at the same time!")
+        exit(1)
 
     if csv_file is not None:
         normal_csv = load_csv(csv_file)
         sectional_csv = load_simplified_csv(csv_file)
+    if cha_file is not None:
+        transcription_data = create_transcription_data(cha_file)
+        converted_list = convert_dirization_for_test(transcription_data.diarization_list, ["COD","AAC"])
+        normal_csv = converted_list
+        sectional_csv = converted_list
 
     lst_rec, speaker_num, speakers = dir_rec(audio, 2)
     speaker1 = speakers.pop()
@@ -121,19 +133,24 @@ if __name__ == "__main__":
         sorted_lst_rec2 = sorted(lst_rec2, key=lambda x:int(x[0]))
         for i in sorted_lst_rec2:
             print(f'{i[0]},{i[1]},{i[2]}')
-    if csv_file is not None:
-        print(normal_csv)
-        print(sectional_csv)
+
+    if csv_file is not None or cha_file is not None:
+        #print(normal_csv)
+        #print(sectional_csv)
         print(f'Percent overlap for lst_rec1v1 with normal csv: {get_percent_overlap(normal_csv,lst_rec1v1)}')
-        print(f'Percent overlap for lst_rec1v1 with sectional csv: {get_percent_overlap(sectional_csv,lst_rec1v1)}')
+        print(f'EC Percent overlap for lst_rec1v1 with normal csv: {get_percent_overlap(normal_csv,lst_rec1v1, True)}')
+        if csv_file:
+            print(f'Percent overlap for lst_rec1v1 with sectional csv: {get_percent_overlap(sectional_csv,lst_rec1v1)}')
         print(f'Percent overlap for lst_rec1v1 with simpler csv: {get_percent_overlap(get_simpler_csv(normal_csv),get_simpler_csv(lst_rec1v1), True)}')
 
         print(f'Percent overlap for lst_rec1v2 with normal csv: {get_percent_overlap(normal_csv,lst_rec1v2)}')
-        print(f'Percent overlap for lst_rec1v2 with sectional csv: {get_percent_overlap(sectional_csv,lst_rec1v2)}')
+        print(f'EC Percent overlap for lst_rec1v2 with normal csv: {get_percent_overlap(normal_csv,lst_rec1v2, True)}')
+        if csv_file:
+            print(f'Percent overlap for lst_rec1v2 with sectional csv: {get_percent_overlap(sectional_csv,lst_rec1v2)}')
         print(f'Percent overlap for lst_rec1v2 with simpler csv: {get_percent_overlap(get_simpler_csv(normal_csv),get_simpler_csv(lst_rec1v2), True)}')
 
-
         print(f'Percent overlap for lst_rec2 with normal csv: {get_percent_overlap(normal_csv,lst_rec2)}')
-        print(f'Percent overlap for lst_rec2 with sectional csv: {get_percent_overlap(sectional_csv,lst_rec2)}')
-
+        print(f'EC Percent overlap for lst_rec2 with normal csv: {get_percent_overlap(normal_csv,lst_rec2, True)}')
+        if csv_file:
+            print(f'Percent overlap for lst_rec2 with sectional csv: {get_percent_overlap(sectional_csv,lst_rec2)}')
         print(f'Percent overlap for lst_rec2v2 with simpler csv: {get_percent_overlap(get_simpler_csv(normal_csv),get_simpler_csv(lst_rec2), True)}')
