@@ -57,9 +57,9 @@ def convert_dirization_for_test(dir_list, excluded_speakers):
     converted_list = []
     for line in dir_list:
         if "CHI" in line[0]:
-            converted_list.append((line[1][0],line[1][1],"child"))
+            converted_list.append((int(line[1][0]),int(line[1][1]),"child"))
         elif not any (excluded_speaker in line[0] for excluded_speaker in excluded_speakers):
-            converted_list.append((line[1][0],line[1][1],"adult"))
+            converted_list.append((int(line[1][0]),int(line[1][1]),"adult"))
     return converted_list
 
 if __name__ == "__main__":
