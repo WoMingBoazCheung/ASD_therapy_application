@@ -106,6 +106,7 @@ def diarize_recording(file_path: str,
     model_path = model_resource_dir / DEFAULT_WHISPER_DIARIZE_MODEL_PATH
     model.load_state_dict(torch.load(model_path))
     model.cuda()
+
     output = model.forward_eval(audio)
     filtered_output = majority_filter(output)
     timestamps = get_timestamps(filtered_output)
@@ -122,6 +123,6 @@ def diarize_recording(file_path: str,
             dz_list.append((start_time, end_time, speaker))
             speakers.add(speaker)
     sorted_dz_list = sorted(dz_list, key=lambda x:int(x[0]))
-    simplified_dz_list = get_simpler_csv(sorted_dz_list)
-    return simplified_dz_list, len(speakers), speakers
+    # simplified_dz_list = get_simpler_csv(sorted_dz_list)
     # return simplified_dz_list, len(speakers), speakers
+    return sorted_dz_list, len(speakers), speakers

@@ -1,4 +1,6 @@
 import argparse
+from pathlib import Path
+
 import pandas as pd
 import csv
 import seaborn
@@ -10,7 +12,7 @@ except:
 import matplotlib.pyplot as plt
 plt.rcParams.update({
     "figure.constrained_layout.use": True,
-    "figure.figsize": (6, 4),
+    "figure.figsize": (12, 8),
     "font.size": 12,
     "hatch.linewidth": 0.5,
     "legend.fontsize": 12,
@@ -21,12 +23,12 @@ plt.rcParams.update({
 })
 
 if __name__ == "__main__":
+    # Taking in command line args
     parser = argparse.ArgumentParser(
         prog='cdf_grapher',
         description="A Script that graphs a cdf function from data"
     )
-
-    parser.add_argument('-d', '--data', required=True)
+    parser.add_argument('-d', '--data', required=False)
     parser.add_argument('-f', '--figure_export_name', required=False)
     parser.add_argument('-his', '--histogram', action='store_true')
     parser.add_argument('-m', '--measure', type=str, required=True, help='What stat we are using for comparing files')
@@ -37,7 +39,7 @@ if __name__ == "__main__":
     histogram = args['histogram']
     measure = args['measure']
 
-    data_frames = []
+    # Categories of data
     measures = measure.split(",")
     possible_measures = {'normal':0,'normal_without_silence':1,'simplified':2, 'simplified_without_silence':3}
     for measure in measures:
@@ -45,27 +47,44 @@ if __name__ == "__main__":
             print("Measure not valid")
             exit(1)
 
-    new_measures = dict()
-
-    counter = 0
-    for measure in measures:
-        new_measures[f'base_{measure}'] = counter
-        new_measures[f'improved_{measure}'] = counter + 1
-        counter += 2
-    possible_measures = new_measures
-
+    # Variable initialization
+    data_frames = []
+    possible_measures = dict()
     data_wrapper = []
+    counter = 0
+
+    # Assigning each measure an index in the data wrapper
+    for measure in measures:
+        possible_measures[f'base_{measure}'] = counter
+        possible_measures[f'improved_{measure}'] = counter + 1
+        possible_measures[f'improved_custom_{measure}'] = counter + 2
+        counter += 3
+
+    # Filling the data wrapper with empty lists
     for i in possible_measures:
         data_wrapper.append([])
 
-    file_name = data.split('/')[-1]
-    file_name = file_name.replace(".csv","")
+    if data is None:
+        # Loading in the data from all the csv files
+        paths = list(Path('.').glob('../other_files/diarization_results/*.csv'))
+        for path in paths:
+            with open(path, "r") as file:
+                reader = csv.reader(file)
+                next(reader, None)
+                for row in reader:
+                    if row[1] in possible_measures:
+                        data_wrapper[possible_measures[row[1]]].append(float(row[0]))
+    else:
+        # Loading in the data for one csv file
+        file_name = data.split('/')[-1]
+        file_name = file_name.replace(".csv","")
+        with open(data, "r") as file:
+            reader = csv.reader(file)
+            next(reader, None)
+            for row in reader:
+                data_wrapper[possible_measures[row[1]]].append(float(row[0]))
 
-    with open(data, "r") as file:
-        reader = csv.reader(file)
-        next(reader, None)
-        for row in reader:
-            data_wrapper[possible_measures[row[1]]].append(float(row[0]))
+    # Turning data into data frames for plotting
     for i in possible_measures:
         print(i)
         df = pd.DataFrame({f'{i}:': data_wrapper[possible_measures[i]]})
@@ -76,10 +95,7 @@ if __name__ == "__main__":
     print(both)
     print(both.count())
     if histogram:
-        # for frame in data_frames:
-        #     plot = seaborn.displot(data=frame)
-        #     plt.title("Histogram of percentages for diarization")
-        #     plt.xlabel("Successful diarization rate (%)")
+        # Histogram plotting
         plot = seaborn.displot(data=both)
         plt.title("Histogram of percentages for diarization")
         plt.xlabel("Successful diarization rate (%)")
@@ -87,9 +103,10 @@ if __name__ == "__main__":
         if figure_export_name is not None:
             fig.savefig(f'{figure_export_name}.png')
     else:
+        # CDF plotting
         plot = seaborn.ecdfplot(data=both)
         fig = plot.get_figure()
-        plt.xlabel("Successful diarization rate (%")
+        plt.xlabel("Successful diarization rate (%)")
         if figure_export_name is not None:
             fig.savefig(f'{figure_export_name}.png')
     if figure_export_name is None:

@@ -2,10 +2,8 @@
 Dataclass for a cha file.
 """
 
-from dataclasses import dataclass, field
-from datetime import date, timedelta
+from dataclasses import dataclass
 import re
-
 
 @dataclass
 class TranscriptionData:
@@ -17,28 +15,36 @@ class TranscriptionData:
     participants: list  # participants in the audio
 
 def create_data(file: str):
+    """
+    This function converts a CHA file into a python data format
+    """
     with open(file) as cha_file:
         cha_list = []
         dirarization_list = []
         participants = []
-        ignore_symbols = {"%mor", "%gra", "%xnar", "%xcoh"}
 
+        # Parsing the lines in the file
         for line in cha_file:
-            if "how" in line:
-                a = 2
-                pass
+            # Removing blank characters
             line = re.sub('\n', '', line)
             line = re.sub('\t', '', line)
+
+            # Checking what type of line it is
             first_symbol_check = re.match("(\\*.*?):", line)
+
             if "@Participants" in line:
+                # Adding in the participants
                 people = line.split("@Participants:")[1]
                 people_bindings = people.split(",")
                 for people_binding in people_bindings:
                     participants.append(tuple(people_binding.strip().split(" ")))
             elif first_symbol_check is not None:
+                # Parsing in data for diarization
                 structure_list = []
                 first_symbol = first_symbol_check.group(1)
                 split_on_colon = re.split("\\*.*?:", line,1)
+
+                # Getting the diarization timestamp
                 if "\x15" in line:
                     split_on_unknown_chr = split_on_colon[1].split("\x15")
                     structure_list.append(first_symbol)
@@ -46,7 +52,7 @@ def create_data(file: str):
                     dirization_tuple = tuple(dirization_window.split("_"))
                     structure_list.append(dirization_tuple)
                 else:
-                    structure_list.append(split_on_colon[1])
+                    continue
                 cha_list.append(structure_list)
                 dirarization_list.append(structure_list)
             else:
@@ -54,7 +60,11 @@ def create_data(file: str):
     return TranscriptionData(cha_list,dirarization_list,participants)
 
 def convert_dirization_for_test(dir_list, excluded_speakers):
+    """
+    Changes the list to only contain "child" or "adult" speakers
+    """
     converted_list = []
+    # Converting the diarization lines into "child" or "adult"
     for line in dir_list:
         if "CHI" in line[0]:
             converted_list.append((int(line[1][0]),int(line[1][1]),"child"))

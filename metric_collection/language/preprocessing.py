@@ -11,7 +11,7 @@ from pydub import AudioSegment
 from .constants import USE_IMPROVED_DIARIZATION
 
 if USE_IMPROVED_DIARIZATION:
-    from .diarize_improved import diarize_recording, Diarization, Speakers
+    from .diarize_threshold_custom import diarize_recording, Diarization, Speakers
 else:
     from .diarize import diarize_recording, Diarization, Speakers
 
@@ -59,8 +59,6 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
             - 'patients': a set of all the patients inferred
             - 'session_time': total time of session in seconds (not ms)
     """
-    # TODO: strange bug where audio is doubled, fix later
-
     # Step 1: Process therapist inputs and obtain metadata for recovery later
     if not USE_IMPROVED_DIARIZATION:
         therapist_clips = [AudioSegment.from_wav(f) for f in therapist_inputs]
@@ -104,13 +102,18 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
     # outside of the "with" block.)
     timestamped_words = get_timestamped_words(transcription)
     timestamped_punctuated_words = get_timestamped_words(transcription,remove_punctuation=False)
-    timestamped_segments = get_timestamped_segments(transcription)
+
+    # Past implementation of getting transcribed segments
+    # timestamped_segments = get_timestamped_segments(transcription)
 
     # diarized timestamped words and segments:
     dt_words = w_transcription_helper(diarization, timestamped_words)
 
     dt_words_punctuated = w_transcription_helper(diarization, timestamped_punctuated_words)
-    dt_segments_before = s_transcription_helper(diarization, timestamped_segments)
+
+    # Past implementation of getting transcribed segements with diarization
+    # dt_segments = s_transcription_helper(diarization, timestamped_segments)
+
     dt_segments = make_segments_from_dt_words(dt_words_punctuated)
     # Step 4: Identify the therapists and the patients by looking at when
     # the words are spoken, and by whom
@@ -143,6 +146,7 @@ def preprocess_recording(file_path: str, therapist_inputs: list[str],
             'patients': patients,
             'session_time': to_sec(session_length),
         }
+    # We don't need to do filtering with the new diarization implementation
     return {
         'words': dt_words,
         'segments':  dt_segments,
@@ -188,6 +192,7 @@ def w_transcription_helper(diarization: Diarization,
             word_transcription.append(
                 (word_start, word_end, word_text, 'adult')
             )
+            # PAST IMPLEMENTATION OF DETERMINING WHICH SPEAKER SAID WHAT
             # # Criterion: the d_segment and the word are not completely disjoint
             # if not (d_end < word_start or d_start > word_end):
             #     word_transcription.append(
