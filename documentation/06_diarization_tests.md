@@ -29,7 +29,7 @@
 ## Future Work
 - Further validate findings and fine tune models
 - Look into other voice activity detection methods in order to improve silence detection of the model; this might lead to greater accuracy of the model in general
-- Look into data synthesization techniques, such as the one mentioned in [(Paper)](xu2024dataefficientchildadultspeaker), in order to generate data which can be used for further fine tuning child-adult diarization models.
+- Look into data synthesization techniques, such as the one mentioned in [(Paper)](https://arxiv.org/abs/2409.08881), in order to generate data which can be used for further fine tuning child-adult diarization models.
 ## Other changes to the software
 - Implemented a wrapper for a diarization model found in a paper for child-adult diariziaton
 - Created modified versions of the diarization model in the paper 
