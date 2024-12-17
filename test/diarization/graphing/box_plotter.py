@@ -68,7 +68,7 @@ if __name__ == "__main__":
 
     if data is None:
         # Loading in the data from all the csv files
-        paths = list(Path('.').glob('../other_files/diarization_results/*.csv'))
+        paths = list(Path('.').glob('../../other_files/diarization_results/*.csv'))
         for path in paths:
             with open(path, "r") as file:
                 reader = csv.reader(file)
