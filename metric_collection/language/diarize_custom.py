@@ -1,7 +1,11 @@
 """
+This is a custom diarization algorithm which modifies the one described in the paper in order
+to improve diarization accuracy during non-silent speech segments. However, this diarization
+model has no significant accuracy changes compared to the paper's model, therefore, this model
+is basically unused. Note: It uses a voice activity detection software to detect silences in
+the audio file.
 Functions for diarizing the audio recording of a therapy session.
 """
-from torch.ao.nn.quantized.functional import threshold
 
 from metric_collection.helpers import to_ms, timed
 from metric_collection.language.diarize_improved import diarize_recording as dir_rec

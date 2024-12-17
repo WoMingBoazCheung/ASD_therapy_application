@@ -9,7 +9,7 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
 
-    possible_measures = {0:'normal',1:'normal_without_silence',2:'simplified', 3:'simplified_without_silence'}
+    possible_measures = {0:'normal',1:'normal_without_silence',2:'simplified', 3:'simplified_without_silence', 4:'diarization_error', 5:'normal_without_silence_2', 6:'silence_percent'}
 
     paths = list(Path('.').glob('../../other_files/audio/*.mp3'))
 

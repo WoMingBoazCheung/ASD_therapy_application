@@ -10,12 +10,15 @@ try:
 except:
     matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+
+COLUMN_WIDTH = 241.14749 / 72.27
+COLUMN_HEIGHT = 2
 plt.rcParams.update({
     "figure.constrained_layout.use": True,
-    "figure.figsize": (12, 8),
-    "font.size": 12,
+    "figure.figsize": (COLUMN_WIDTH, COLUMN_HEIGHT),
+    "font.size": 8,
     "hatch.linewidth": 0.5,
-    "legend.fontsize": 12,
+    "legend.fontsize": 7,
     "legend.framealpha": 0.5,
     "lines.linewidth": 1.0,
     "lines.markersize": 4.0,
@@ -32,16 +35,17 @@ if __name__ == "__main__":
     parser.add_argument('-f', '--figure_export_name', required=False)
     parser.add_argument('-his', '--histogram', action='store_true')
     parser.add_argument('-m', '--measure', type=str, required=True, help='What stat we are using for comparing files')
+    parser.add_argument('-t', '--type', type=str, required=True)
 
     args = vars(parser.parse_args())
     data = args['data']
     figure_export_name = args['figure_export_name']
     histogram = args['histogram']
     measure = args['measure']
-
+    type = args['type']
     # Categories of data
     measures = measure.split(",")
-    possible_measures = {'normal':0,'normal_without_silence':1,'simplified':2, 'simplified_without_silence':3}
+    possible_measures = {'normal':0,'normal_without_silence':1,'simplified':2, 'simplified_without_silence':3, 'diarization_error':4, 'normal_without_silence_2':5, 'silence_percent':6}
     for measure in measures:
         if measure not in possible_measures:
             print("Measure not valid")
@@ -53,12 +57,16 @@ if __name__ == "__main__":
     data_wrapper = []
     counter = 0
 
+    possible_types = {'base':'Pyannote model', 'improved':'Paper model', 'improved_custom':'Custom model'}
+    types = type.split(",")
     # Assigning each measure an index in the data wrapper
-    for measure in measures:
-        possible_measures[f'base_{measure}'] = counter
-        possible_measures[f'improved_{measure}'] = counter + 1
-        possible_measures[f'improved_custom_{measure}'] = counter + 2
-        counter += 3
+    for ty in types:
+        if ty not in possible_types:
+            print("Type not valid")
+            exit(1)
+        for measure in measures:
+            possible_measures[f'{ty}_{measure}'] = counter
+            counter += 1
 
     # Filling the data wrapper with empty lists
     for i in possible_measures:
@@ -87,13 +95,22 @@ if __name__ == "__main__":
     # Turning data into data frames for plotting
     for i in possible_measures:
         print(i)
-        df = pd.DataFrame({f'{i}:': data_wrapper[possible_measures[i]]})
+        if len(measures) == 1:
+            type_list = i.split("_")
+            if "custom" in type_list:
+                temp_type = "improved_custom"
+            else:
+                temp_type = type_list[0]
+            df = pd.DataFrame({f'{possible_types[temp_type]}': data_wrapper[possible_measures[i]]})
+        else:
+            df = pd.DataFrame({f'{i}:': data_wrapper[possible_measures[i]]})
         data_frames.append(df)
 
     both = pd.concat(data_frames, axis=1)
 
     print(both)
     print(both.count())
+
     if histogram:
         # Histogram plotting
         plot = seaborn.displot(data=both)
@@ -101,14 +118,21 @@ if __name__ == "__main__":
         plt.xlabel("Successful diarization rate (%)")
         fig = plot.fig
         if figure_export_name is not None:
-            fig.savefig(f'{figure_export_name}.png')
+            fig.savefig(f'{figure_export_name}.pdf', format="pdf", backend="pgf")
     else:
         # CDF plotting
         plot = seaborn.ecdfplot(data=both)
         fig = plot.get_figure()
-        plt.xlabel("Successful diarization rate (%)")
+        # if "without_silence" in measures[0]:
+        #     plt.xlabel("Successful diarization percentage <non-silences> (%)")
+        # else:
+        if "silence_percent" == measure:
+            plt.xlabel("Silence detection accuracy (%)")
+        else:
+            plt.xlabel("Successful diarization percentage (%)")
+        #plt.legend(legend,loc="upper left", ncol=1)
         if figure_export_name is not None:
-            fig.savefig(f'{figure_export_name}.png')
+            fig.savefig(f'{figure_export_name}.pdf', format="pdf", backend="pgf")
     if figure_export_name is None:
         plt.show()
 

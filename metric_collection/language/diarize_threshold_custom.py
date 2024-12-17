@@ -1,4 +1,10 @@
 """
+This is a custom diarization algorithm which modifies the one described in the paper in order
+to improve diarization accuracy during non-silent speech segments. This uses a deep neural network
+to filter the audio file and thresholding to get non-silent intervals, and intersects this with
+a simplified diarization to get an overall accurate diarization. This custom model is the subject
+of the report "Improving Child-Adult Speaker Diarization During Non-Silent Segments"
+
 Functions for diarizing the audio recording of a therapy session.
 """
 
@@ -11,8 +17,6 @@ from pathlib import Path, WindowsPath
 import librosa
 import soundfile as sf
 from df.enhance import enhance, init_df, load_audio, save_audio
-from df.utils import download_file
-import wave
 import numpy as np
 
 # Note that custom type definitions require Python 3.12 or above.
@@ -133,16 +137,10 @@ def diarize_recording(file_path: str,
         enhanced = enhance(model, df_state, audio)
         audio_chucks_enchanced.append(enhanced)
     enhanced = torch.cat(audio_chucks_enchanced, dim=1)
-    # Denoise the audio
-    #enhanced = enhance(model, df_state, audio)
+
     with tempfile.TemporaryDirectory() as tempdir_name:
         temp_path = Path(tempdir_name) / 'temp.wav'
         save_audio(temp_path, enhanced, df_state.sr())
-        # wf = wave.open(temp_path.__str__(), "r")
-        # nf = wf.getnframes()
-        # data = wf.readframes(nf)
-        # get_intervals_above_threshold(data, 10)
-        # wf.close()
         FRAME_LENGTH = 2048
         HOP_LENGTH = 512
 

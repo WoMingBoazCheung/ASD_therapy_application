@@ -26,6 +26,10 @@ Library for real-time speaker diarization, it can indeed be pretty useful if we 
 
 Library for speaker diarization with timestamps that we could parse, and is more accurate than its competitors according to its GitHub page.
 
+### [child-adult-diarization](https://github.com/usc-sail/child-adult-diarization) (diarization, **chosen**)
+
+Model for speaker diarization and training of the model. Much faster than pyannote-audio and is more accurate according to recent tells.
+
 ### [speech_recognition](https://github.com/Uberi/speech_recognition) (transcription)
 
 Generic transcription library that includes many sub-libraries to transcribe audio recordings, but none of them provide a word-by-word transcription. Thus it is not chosen despite its popularity. But if we do find any augmentations of the sub-libraries included that allows for word-by-word transcription, then it would be worth checking out.

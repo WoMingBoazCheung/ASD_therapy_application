@@ -5,19 +5,20 @@ import pandas as pd
 import csv
 import seaborn
 import matplotlib
-from matplotlib.pyplot import xlabel
 
 try:
     matplotlib.use('TkAgg')
 except:
     matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+COLUMN_WIDTH = 241.14749 / 72.27
+COLUMN_HEIGHT = 2
 plt.rcParams.update({
     "figure.constrained_layout.use": True,
-    "figure.figsize": (12, 8),
-    "font.size": 12,
+    "figure.figsize": (COLUMN_WIDTH, COLUMN_HEIGHT),
+    "font.size": 8,
     "hatch.linewidth": 0.5,
-    "legend.fontsize": 12,
+    "legend.fontsize": 7,
     "legend.framealpha": 0.5,
     "lines.linewidth": 1.0,
     "lines.markersize": 4.0,
@@ -91,22 +92,25 @@ if __name__ == "__main__":
         boxplot_data[1].append((data_wrapper[2][i] - data_wrapper[0][i])/data_wrapper[2][i] * 100)
         boxplot_data[2].append((data_wrapper[2][i] - data_wrapper[1][i])/data_wrapper[2][i] * 100)
 
-    # fig = plt.figure(figsize =(10, 7))
-    # #
-    # # # Creating axes instance
-    # ax = fig.add_axes([0, 0, 1, 1])
-    #
-    # # Creating plot
-    import statistics
-    df = pd.DataFrame({f"Paper vs Baseline \n (median {statistics.median(boxplot_data[0])})":boxplot_data[0],
-                       f"Custom vs Baseline \n (median {statistics.median(boxplot_data[1])})":boxplot_data[1],
-                       f"Custom vs Paper \n (median {statistics.median(boxplot_data[2])})":boxplot_data[2]})
-    fig = seaborn.boxplot(data=df, showfliers=False).set(xlabel="Comparisons", ylabel="Percent difference")
+
+    # Creating plot
+
+    # These lines will add median numbers to the plots if needed
+    # import statistics
+    # df = pd.DataFrame({f"Paper vs Pyannote \n (median {statistics.median(boxplot_data[0])})":boxplot_data[0],
+    #                    f"Custom vs Pyannote \n (median {statistics.median(boxplot_data[1])})":boxplot_data[1],
+    #                    f"Custom vs Paper \n (median {statistics.median(boxplot_data[2])})":boxplot_data[2]})
+    df = pd.DataFrame({f"Paper vs \n Pyannote":boxplot_data[0],
+                       f"Custom vs \n Pyannote":boxplot_data[1],
+                       f"Custom vs \n Paper":boxplot_data[2]})
+    plot = seaborn.boxplot(data=df, showfliers=False)
+    plot.set(ylabel="Percent difference")
     plt.grid(True, axis='y')
 
 
 
     if figure_export_name is not None:
-        fig.savefig(f'{figure_export_name}.png')
+        fig = plot.get_figure()
+        fig.savefig(f'{figure_export_name}.pdf', format="pdf", backend="pgf")
     if figure_export_name is None:
         plt.show()

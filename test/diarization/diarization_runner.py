@@ -210,6 +210,93 @@ def get_percent_overlap_2(disjoint_real_data, disjoint_predicted_data, only_real
             total_predictions_counter += interval_end - interval_start
 
     return successful_predictions_counter/total_predictions_counter
+def get_diarization_error_rate(disjoint_real_data, disjoint_predicted_data):
+    """
+    Gets the diarization error rate of two diarizations assuming that each of the diarizations only contain disjoint intervals
+    :param disjoint_real_data:
+    :param disjoint_predicted_data:
+    :return:
+    """
+    real_data_counter = 0
+    predicted_data_counter = 0
+
+    total_predictions_counter = 0
+    incorrect_predictions_counter = 0
+
+    last_real_time = disjoint_real_data[-1][1]
+    last_predicted_time = disjoint_predicted_data[-1][1]
+
+    # Padding intervals
+    if last_real_time < last_predicted_time:
+        disjoint_real_data.append((last_real_time,last_predicted_time,"s"))
+    elif last_real_time > last_predicted_time:
+        disjoint_predicted_data.append((last_predicted_time,last_real_time,"s"))
+
+    # Getting the prediction correctness and total predictions done with the intervals
+    while real_data_counter < len(disjoint_real_data) and predicted_data_counter < len(disjoint_predicted_data):
+        real_interval_start, real_interval_end, real_speaker = disjoint_real_data[real_data_counter]
+        predicted_interval_start, predicted_interval_end, predicted_speaker = disjoint_predicted_data[predicted_data_counter]
+
+        if real_interval_end < predicted_interval_end:
+            real_data_counter += 1
+        else:
+            predicted_data_counter += 1
+
+        if predicted_speaker != real_speaker and ((real_interval_start <= predicted_interval_start < real_interval_end) or
+                                                  (predicted_interval_start <= real_interval_start < predicted_interval_end)):
+            incorrect_predictions_counter += min(predicted_interval_end,real_interval_end) - max(predicted_interval_start,real_interval_start)
+
+    # Getting the total amount of predictions
+    for item in disjoint_real_data:
+        interval_start, interval_end, speaker = item
+        assert interval_end >= interval_start
+        if speaker != "s":
+            total_predictions_counter += interval_end - interval_start
+
+    return incorrect_predictions_counter/total_predictions_counter
+def get_silence_percent(disjoint_real_data, disjoint_predicted_data):
+    """
+    Gets the silence detection accuracy percentage of two diarizations assuming that each of the diarizations only contain disjoint intervals
+    :param disjoint_real_data:
+    :param disjoint_predicted_data:
+    :return:
+    """
+    real_data_counter = 0
+    predicted_data_counter = 0
+
+    total_predictions_counter = 0
+    correct_predictions_counter = 0
+
+    last_real_time = disjoint_real_data[-1][1]
+    last_predicted_time = disjoint_predicted_data[-1][1]
+
+    # Padding intervals
+    if last_real_time < last_predicted_time:
+        disjoint_real_data.append((last_real_time,last_predicted_time,"s"))
+    elif last_real_time > last_predicted_time:
+        disjoint_predicted_data.append((last_predicted_time,last_real_time,"s"))
+
+    # Getting the prediction correctness and total predictions done with the intervals
+    while real_data_counter < len(disjoint_real_data) and predicted_data_counter < len(disjoint_predicted_data):
+        real_interval_start, real_interval_end, real_speaker = disjoint_real_data[real_data_counter]
+        predicted_interval_start, predicted_interval_end, predicted_speaker = disjoint_predicted_data[predicted_data_counter]
+
+        if real_interval_end < predicted_interval_end:
+            real_data_counter += 1
+        else:
+            predicted_data_counter += 1
+
+        if predicted_speaker == "s" and predicted_speaker == real_speaker and ((real_interval_start <= predicted_interval_start < real_interval_end) or
+                                                  (predicted_interval_start <= real_interval_start < predicted_interval_end)):
+            correct_predictions_counter += min(predicted_interval_end,real_interval_end) - max(predicted_interval_start,real_interval_start)
+
+    # Getting the total amount of predictions
+    for item in disjoint_real_data:
+        interval_start, interval_end, speaker = item
+        assert interval_end >= interval_start
+        if speaker == "s":
+            total_predictions_counter += interval_end - interval_start
+    return correct_predictions_counter/total_predictions_counter
 
 def get_percent_overlap(real_data, predicted_data, count_empty=False):
     """
@@ -311,13 +398,21 @@ def get_diarization_percentages(audio, csv_file, cha_file):
 
     # Getting diarization accuracies for the different techniques of getting accuracies
     base_diarization_1 = [get_percent_overlap_2(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v1)), get_percent_overlap_2(normal_csv,lst_rec1v1,only_real_total=True),
-                          get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec1v1)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec1v1),only_real_total=True)]
+                          get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec1v1)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec1v1),only_real_total=True),
+                          get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v1)), get_percent_overlap_2(normal_csv,lst_rec1v1),
+                          get_silence_percent(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v1))]
     base_diarization_2 = [get_percent_overlap_2(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v2)), get_percent_overlap_2(normal_csv,lst_rec1v2,only_real_total=True),
-                          get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec1v2)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec1v2),only_real_total=True)]
+                          get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec1v2)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec1v2),only_real_total=True),
+                          get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v2)), get_percent_overlap_2(normal_csv,lst_rec1v2),
+                          get_silence_percent(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v2))]
     improved_diarization = [get_percent_overlap_2(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec2)), get_percent_overlap_2(normal_csv,lst_rec2,only_real_total=True),
-                            get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec2)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec2),only_real_total=True)]
+                            get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec2)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec2),only_real_total=True),
+                            get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec2)), get_percent_overlap_2(normal_csv,lst_rec2),
+                            get_silence_percent(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec2))]
     improved_diarization_2 = [get_percent_overlap_2(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec3)), get_percent_overlap_2(normal_csv,lst_rec3,only_real_total=True),
-                              get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec3)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec3),only_real_total=True)]
+                              get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec3)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec3),only_real_total=True),
+                              get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec3)), get_percent_overlap_2(normal_csv,lst_rec3),
+                              get_silence_percent(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec3))]
     # Getting the correct diarization list for dir_rec as one of them is correct
     if base_diarization_1[1] > base_diarization_2[1]:
         return base_diarization_1,improved_diarization, improved_diarization_2

@@ -1,4 +1,7 @@
 """
+This is an adaption of the diarization model from the paper. No significant changes
+have been made from the model described in the paper to this implementation.
+
 Functions for diarizing the audio recording of a therapy session.
 """
 from .child_adult_diarization.whisper_modeling.scripts.convert_output import majority_filter, get_timestamps
@@ -123,6 +126,4 @@ def diarize_recording(file_path: str,
             dz_list.append((start_time, end_time, speaker))
             speakers.add(speaker)
     sorted_dz_list = sorted(dz_list, key=lambda x:int(x[0]))
-    # simplified_dz_list = get_simpler_csv(sorted_dz_list)
-    # return simplified_dz_list, len(speakers), speakers
     return sorted_dz_list, len(speakers), speakers

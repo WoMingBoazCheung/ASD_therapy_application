@@ -27,6 +27,7 @@ Details:
 
 Thus in summary, as long as we have valid **audio files** that meet the requirements for `preprocess_recording()`, we can just run the function, then take the result that it returns as input for the metric functions.
 
+For more detailed information on the diarization models, click [here.](06_diarization_tests.md)
 ### Video Processing & Behavioral Metrics
 
 The architecture for processing the video of the therapy recording, and for extrapolating metrics can be described with the following graph:

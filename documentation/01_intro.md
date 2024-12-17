@@ -44,3 +44,15 @@ More specifically:
 - Number of Repetitive Behavioral Patterns
 
 - (See future work section for details on more metrics.)
+
+## Quick links
+
+### [Libraries and Technologies Used](02_libraries_and_technologies.md)
+
+### [Architecture of the Project](03_architecture.md)
+
+### [User Manual](04_user_manual.md)
+
+### [Future Work](05_future_work.md)
+
+### [Diarization Tests](06_diarization_tests.md)
