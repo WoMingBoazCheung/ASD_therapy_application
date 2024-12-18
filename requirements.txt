@@ -19,6 +19,7 @@ contourpy==1.2.1
 cycler==0.12.1
 Cython==3.0.10
 decorator==5.1.1
+deepfilternet==0.5.6
 detectron2 @ git+https://github.com/facebookresearch/detectron2.git
 detectron2-densepose @ git+https://github.com/facebookresearch/detectron2#subdirectory=projects/DensePose
 docopt==0.6.2
@@ -66,7 +67,7 @@ omegaconf==2.3.0
 openai-whisper==20231117
 opencv-python-headless==4.10.0.84
 optuna==3.6.1
-packaging==24.0
+packaging==23.2
 pandas==2.2.2
 pathspec==0.12.1
 pillow==10.3.0
@@ -140,6 +141,3 @@ wheel==0.43.0
 whisper-timestamped==1.15.4
 yacs==0.1.8
 yarl==1.9.4
-librosa==0.10.2
-soundfile==0.12.1
-deepfilternet==0.5.6
