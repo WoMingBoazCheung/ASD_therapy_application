@@ -5,7 +5,7 @@ have been made from the model described in the paper to this implementation.
 Functions for diarizing the audio recording of a therapy session.
 """
 from .child_adult_diarization.whisper_modeling.scripts.convert_output import majority_filter, get_timestamps
-from metric_collection.helpers import to_ms, timed
+from metric_collection.helpers import timed
 
 from .child_adult_diarization.whisper_modeling.models.whisper import WhisperWrapper
 from .child_adult_diarization.whisper_modeling import models
@@ -14,13 +14,6 @@ import torch
 import numpy as np
 from subprocess import CalledProcessError, run
 
-# NOTE: In order to use Pyannote-Audio's pretrained diarization model,
-# we would have to go on the HuggingFace AI model marketplace and
-# agree to a set of terms and conditions and provide contact info,
-# even though the model itself is free. This might be considered
-# a bit of hindrance to the independence of the software.
-DIARIZATION_MODEL_NAME = 'pyannote/speaker-diarization-3.1'
-PYANNOTE_AUDIO_AUTH_TOKEN = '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'
 DEFAULT_WHISPER_DIARIZE_MODEL_PATH = "whisper-base_rank8_pretrained_50k.pt"
 
 # Note that custom type definitions require Python 3.12 or above.
