@@ -33,14 +33,12 @@ if __name__ == "__main__":
     )
     parser.add_argument('-d', '--data', required=False)
     parser.add_argument('-f', '--figure_export_name', required=False)
-    parser.add_argument('-his', '--histogram', action='store_true')
     parser.add_argument('-m', '--measure', type=str, required=True, help='What stat we are using for comparing files')
 
 
     args = vars(parser.parse_args())
     data = args['data']
     figure_export_name = args['figure_export_name']
-    histogram = args['histogram']
     measure = args['measure']
 
     # Categories of data

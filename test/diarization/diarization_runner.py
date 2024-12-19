@@ -434,14 +434,13 @@ if __name__ == "__main__":
     assert cha_file is not None or csv_file is not None
 
     print("starting diarization")
-    base_dirization, improved_diarization = get_diarization_percentages(audio, csv_file, cha_file)
-    if csv_file is not None or cha_file is not None:
-        print(f'Percent overlap for base diarization with normal csv: {base_dirization[0]}')
-        print(f'(Not counting silences) Percent overlap for base diarization with normal csv: {base_dirization[1]}')
-        print(f'Percent overlap for base diarization with sectional csv: {base_dirization[2]}')
-        print(f'Percent overlap for base diarization with simpler csv: {base_dirization[3]} \n')
+    base_dirization, improved_diarization, improved_diarization_2 = get_diarization_percentages(audio, csv_file, cha_file)
+    possible_measures = {0:'normal',1:'normal_without_silence',2:'simplified', 3:'simplified_without_silence', 4:'diarization_error', 5:'normal_without_silence_2', 6:'silence_percent'}
+    measure_translation = {'normal':'accuracy with silences','normal_without_silence':"accuracy without silences",
+    'simplified':'accuracy with silences on extended diarization intervals', 'simplified_without_silence':'accuracy without silences on enxtended diarization intervals',
+     'diarization_error':'diarization error', 'normal_without_silence_2':'alternate calculation for accuracy without silences' , 'silence_percent':'accuracy of guessing silences'}
 
-        print(f'Percent overlap for improved diarization with normal csv: {improved_diarization[0]}')
-        print(f'EC Percent overlap for improved diarization with normal csv: {improved_diarization[1]}')
-        print(f'Percent overlap for improved diarization with sectional csv: {improved_diarization[2]}')
-        print(f'(Not counting silences) Percent overlap for improved diarization with simpler csv: {improved_diarization[3]}')
+    for i in range(len(possible_measures)):
+        print(f"Pyannote:{measure_translation[possible_measures[i]]}. Percent: {base_diarization[i],}")
+        print(f"Paper:{measure_translation[possible_measures[i]]}. Percent: {improved_diarization[i],}")
+        print(f"Custom:{measure_translation[possible_measures[i]]}. Percent: {improved_diarization_2[i],}")
