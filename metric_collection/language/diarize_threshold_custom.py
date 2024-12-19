@@ -45,10 +45,12 @@ def diarize_recording(file_path: str,
 
     # Extending the diarization intervals
     simpler_dz_list = get_simpler_diarization_list(dz_list)
-
+    
     if isinstance(file_path, WindowsPath):
         file_path = file_path.__str__()
-
+    else:
+        file_path = str(file_path)
+        
     # Checking the file type
     if ".mp3" in file_path:
         session_recording = AudioSegment.from_mp3(file_path)
