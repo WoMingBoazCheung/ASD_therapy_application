@@ -174,6 +174,8 @@ def w_transcription_helper(diarization: Diarization,
 
         child_counter = 0
         adult_counter = 0
+
+        # For each segment count up how likely it is that the child said it and adult said it
         for d_segment in diarization:
             d_start = d_segment[0]
             d_end = d_segment[1]
@@ -184,6 +186,8 @@ def w_transcription_helper(diarization: Diarization,
                 child_counter += intersection_amount
             elif d_speaker == 'adult':
                 adult_counter += intersection_amount
+
+        # If it is more likely that the child said it, label it child. Otherwise, label it adult
         if child_counter > adult_counter:
             word_transcription.append(
                 (word_start, word_end, word_text, 'child')
@@ -192,7 +196,7 @@ def w_transcription_helper(diarization: Diarization,
             word_transcription.append(
                 (word_start, word_end, word_text, 'adult')
             )
-            # PAST IMPLEMENTATION OF DETERMINING WHICH SPEAKER SAID WHAT
+            # PAST IMPLEMENTATION OF GETTING A WORD TRANSCRIPTION
             # # Criterion: the d_segment and the word are not completely disjoint
             # if not (d_end < word_start or d_start > word_end):
             #     word_transcription.append(

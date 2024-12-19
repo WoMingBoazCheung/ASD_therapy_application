@@ -61,20 +61,6 @@ def load_audio(file: str, sr: int = SAMPLE_RATE):
         raise RuntimeError(f"Failed to load audio: {e.stderr.decode()}") from e
 
     return np.frombuffer(out, np.int16).flatten().astype(np.float32) / 32768.0
-def get_simpler_csv(file):
-    sorted_lst = file
-    new_list = []
-    prev = ""
-    start_time = 0
-
-    for i in sorted_lst:
-        if prev != "" and i[2] != prev:
-            new_list.append((start_time, i[0], prev))
-            start_time = i[0]
-            prev = i[2]
-        else:
-            prev = i[2]
-    return new_list
 
 @timed
 def diarize_recording(file_path: str,
@@ -92,6 +78,7 @@ def diarize_recording(file_path: str,
             - the total number of speakers detected
             - the set of speakers detected (names)
     """
+    # Setting up the model and audio
     audio = load_audio(file_path)
     audio = torch.from_numpy(audio)
     audio = audio.unsqueeze(0)
@@ -103,6 +90,7 @@ def diarize_recording(file_path: str,
     model.load_state_dict(torch.load(model_path))
     model.cuda()
 
+    # Running the model on the audio, and formatting the output for processing
     output = model.forward_eval(audio)
     filtered_output = majority_filter(output)
     timestamps = get_timestamps(filtered_output)
@@ -111,6 +99,8 @@ def diarize_recording(file_path: str,
     speakers = set()  # used for accumulating the total number of speakers
 
     number_map = {0:"child", 1:"adult", 2:"overlap"}
+
+    # Processing the output of the model to create the tuple[Diarization, int, Speakers] return value
     for q in range(len(timestamps)):
         for i in timestamps[q]:
             start_time = i[0]

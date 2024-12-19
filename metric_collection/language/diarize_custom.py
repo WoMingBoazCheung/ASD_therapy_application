@@ -7,7 +7,7 @@ the audio file.
 Functions for diarizing the audio recording of a therapy session.
 """
 
-from metric_collection.helpers import to_ms, timed
+from metric_collection.helpers import timed
 from metric_collection.language.diarize_improved import diarize_recording as dir_rec
 import torch
 
@@ -86,8 +86,11 @@ def diarize_recording(file_path: str,
     """
     dz_list, speakers_len, speakers = dir_rec(file_path, num_speakers)
     dz_list = sorted(dz_list, key=lambda x:int(x[0]))
+
+    # Extending the diarization intervals
     simpler_dz_list = get_simpler_diarization_list(dz_list)
 
+    # Using a voice activation detector to get a set of timestamps where there are voices
     model, utils = torch.hub.load(repo_or_dir='snakers4/silero-vad', model='silero_vad')
     (get_speech_timestamps, _, read_audio, _, _) = utils
     wav = read_audio(file_path)
@@ -100,7 +103,10 @@ def diarize_recording(file_path: str,
         threshold=0.20,
         speech_pad_ms=10
     )
+    # Formatting timestamps
     detected = [(round(x['start']/SAMPLE_RATE * 100)*10, round(x['end']/SAMPLE_RATE * 100) * 10) for x  in speech_timestamps]
+
+    # Intersecting the voice activation intervals with the diarization intervals
     sorted_dz_list = get_intersection(simpler_dz_list, detected)
 
     return sorted_dz_list, len(speakers), speakers
