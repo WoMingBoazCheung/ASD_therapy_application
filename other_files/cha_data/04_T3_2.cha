@@ -1,0 +1,161 @@
+@UTF8
+@PID:	11312/a-00082277-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|6;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	04_T3_2, video
+*COD:	C . 10_12420
+*CHI:	beh . 1590_2810
+%xDN:	CHI-Speech-ND
+*MOT:	can you show me what you asked for ? 2720_4750
+*AAC:	JUMP . 5540_6530
+%xPS:	X
+*MOT:	jump wow . 6400_8410
+*MOT:	CHILDNAME wants to jump . 8500_10090
+*MOT:	come let's jump . 10150_11400
+*MOT:	forget about this let's jump . 12100_13720
+*COD:	U . 12430_27130
+*COD:	C . 27160_133700
+*MOT:	do you want more ? 30280_31210
+*AAC:	GO . 32670_33870
+%xPS:	S
+*MOT:	go . 32810_33670
+*MOT:	that is go . 33750_34830
+*MOT:	go for what ? 35150_36280
+*MOT:	go for the jumping . 36380_38140
+*CHI:	&=reaching . 37680_40150
+%xgco:	Target child extends arm out  towards AAC board
+%xIS:	CHI-Gesture-S
+*MOT:	wow . 38420_39330
+*MOT:	look . 39700_40470
+*MOT:	next time you need to pick up jump but let, let's jump . 40520_44640
+*MOT:	jump [/] jump [/] jump [/] jump [/] jump [/] jump [/] jump [/] jump  &=laughs . 44770_50900
+*MOT:	okay sit down . 50970_52940
+*MOT:	&=laughs yay bravo CHILDNAME . 53180_56440
+*MOT:	you really like the jumping, yes ? 56520_59280
+*MOT:	do you want to play with the cake ? 60650_62500
+*MOT:	or more jumping, hmm ? 62870_64570
+*CHI:	uya . 64260_65550
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah ? 65400_66080
+*MOT:	can you show me what do you want ? 66120_67420
+*MOT:	I thought initially that you want to press go for, for the cake . 69280_75080
+*MOT:	but I see that you want more the jumping . 77640_80460
+*MOT:	&=laughs you already more the tickles ? 80570_83750
+*MOT:	and the hugs and the jumping now ? 83880_87080
+*MOT:	hmm ? 88080_88610
+*MOT:	can you show me what do you want ? 88700_90110
+*MOT:	hmm ? 91390_91680
+*MOT:	or you don't want nothing ? 91820_93220
+*MOT:	no Mommy, no, I don't want anything . 93390_97270
+*MOT:	hmm ? 98960_99630
+*MOT:	do you want kisses ? 100960_102430
+*MOT:	&=laughs . 103260_105380
+*MOT:	come . 109050_109780
+*MOT:	come to Mommy . 110040_111240
+*MOT:	it's me time now ? 116890_118350
+*MOT:	&=laughs . 118590_119320
+*CHI:	&=breathes . 121930_122720
+*MOT:	what do you want ? 122980_123850
+*MOT:	it's nice to show me what do you want . 126490_128020
+*MOT:	jump, kiss, tickle . 128110_130840
+*MOT:	hmm ? 131800_132320
+*MOT:	let's see what CHILDNAME wants . 132490_134720
+*COD:	U . 133730_162050
+*MOT:	I love that . 161780_163350
+*COD:	C . 162070_240070
+*MOT:	do you want Mommy to push you ? 163737_165262
+*MOT:	yes ? 165787_166412
+*MOT:	do you remember ? 167425_168662
+*AAC:	GO . 168980_170450
+%xPS:	P
+*MOT:	thank+you CHILDNAME . 170275_171587
+*MOT:	go [/] go [/] go [/] go [/] go [/] go [/] go [/] go [/] go [/] go . 171675_176025
+*MOT:	go CHILDNAME go, say go [/] go .  176162_179662
+*CHI:	&=other . 176240_179460
+%xgco:	Child puts hand up in "stop" sign
+%xIS:	CHI-Gesture-S
+*CHI:	a &=hums .
+%xDN:	CHI-Speech-ND
+*MOT:	and now we +... 179825_182025
+*MOT:	now we stop . 183187_184662
+*MOT:	so do you want more ? 185275_187162
+*AAC:	GO . 187490_189630
+%xPS:	P
+*MOT:	<good+job CHILDNAME> [/] good+job CHILDNAME . 189575_191887
+*MOT:	go [/] go [/] go [/] go [/] go [/] go [/] go [/] go  &=laughs . 191962_194600
+*MOT:	go [/] go  &=laughs . 195800_196875
+*MOT:	yay . 197012_199412
+*MOT:	and now +... 200612_201500
+*MOT:	now we stop . 203062_204137
+*AAC:	GO . 206650_208420
+%xPS:	P
+*MOT:	yay thank+you CHILDNAME . 206850_209712
+*MOT:	go [/] go [/] go [/] go [/] go [/] go [/] go [/] go . 209887_212950
+*MOT:	and stop . 218537_220562
+*AAC:	THROW . 222400_224920
+%xPS:	P
+*MOT:	what's that ? 225450_227300
+*MOT:	what's that ? 228812_230275
+*MOT:	do you know what did you pick here ? 230375_232187
+*MOT:	www .  232987_237162
+%xPCO:	parent speaks to person behind camera .
+*MOT:	throw . 238712_239925
+*COD:	U . 240070_265640
+*CHI:	&=reaching . 245210_246280
+%xgco:	Child extends both arms out to catch a ball
+%xIS:	CHI-Gesture-S
+*MOT:	do you want Mommy to throw the ball ? 264162_266200
+*COD:	C . 265640_292320
+*MOT:	or you want to play with the ball ? 266475_268375
+*MOT:	come, show me . 268525_270437
+*MOT:	hmm ? 271737_272287
+*MOT:	the ball is with Mommy . 272375_274137
+*MOT:	if you need the ball, you need Mommy to +... 274337_277175
+*MOT:	throw the ball huh ? 277430_278240
+*MOT:	do you want to pick up this ? 280600_282500
+*MOT:	no ? 282812_283400
+*MOT:	do you want free play ? 283475_284887
+*MOT:	one two three . 285212_286925
+*MOT:	catch the ball, yay &=laughs . 287087_290562
+*MOT:	now it's your turn . 291237_292675
+*COD:	U . 292320_310960
+*COD:	C . 310970_350330
+*MOT:	do you remember ? 312525_314000
+*MOT:	do, we have up and down . 315070_316320
+*MOT:	do you want to look ? 317000_318225
+*MOT:	heh ? 320775_321387
+*MOT:	let's see . 322037_322962
+*MOT:	come, go up [/] up . 323950_325925
+*MOT:	&=groans up . 327650_330475
+*MOT:	and now we go down . 331925_334837
+*MOT:	so if you want up again, look . 336000_338675
+*AAC:	UP . 340390_342420
+%xPS:	P
+*MOT:	thank+you, let's go up [/] up [/] up [/] up . 342350_344712
+*CHI:	&=moans . 344387_345162
+*MOT:	up [/] up . 345400_346350
+*MOT:	yay . 347625_348562
+*MOT:	you're up now . 349762_350975
+*COD:	U . 350340_363270
+*MOT:	yes, you want ? 362262_363875
+*COD:	C . 363280_373310
+*AAC:	UP . 364480_366420
+%xPS:	X
+*MOT:	yes good+job . 365237_367337
+*MOT:	xxx up [/] up [/] up [/] up [/] up . 367437_371112
+*COD:	U . 373310_392340
+*MOT:	if you use the help . 390575_392300
+*COD:	C . 392340_402370
+*AAC:	HELP . 392920_394280
+%xPS:	P
+*MOT:	help me Mommy . 394100_395450
+*MOT:	yes let's help you . 396750_398650
+*MOT:	how you do it ? 399312_400450
+*COD:	U . 402370_412380
+@End

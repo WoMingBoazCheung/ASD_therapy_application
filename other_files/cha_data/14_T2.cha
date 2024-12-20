@@ -1,0 +1,67 @@
+@UTF8
+@PID:	11312/a-00082318-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|3;01.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	14_T2, video
+*COD:	C . 1_313520
+*MOT:	xxx . 11250_14080
+*MOT:	eat . 14780_15680
+*MOT:	eat . 20750_21900
+*MOT:	CHILDNAME ? 24730_25830
+*MOT:	&=hums . 29670_30650
+*MOT:	eat . 34760_35920
+*MOT:	eat . 42030_43080
+*MOT:	eat . 45600_46910
+*MOT:	eat . 48070_49320
+*MOT:	eat . 52530_53940
+*MOT:	eat . 57030_58300
+*AAC:	EAT . 59050_61080
+%xPS:	CHI-AAC-P
+*MOT:	eat, there xxx . 65750_67920
+*MOT:	q@l . 69310_70210
+*CHI:	&=other . 76180_78050
+%xgco:	Child gives thumbs up whilst shaking hand up and down .
+%xIS:	CHI-Gesture-S
+*MOT:	eat . 77500_78950
+*MOT:	eat . 82190_83670
+*MOT:	eat . 84990_85930
+*MOT:	eat . 88060_89070
+*AAC:	EAT . 90020_92950
+%xPS:	CHI-AAC-P
+*MOT:	yeah . 92760_93910
+*MOT:	eat . 97040_97810
+*MOT:	eat CHILDNAME . 130640_131990
+*MOT:	xxx look it . 134990_136810
+*MOT:	eat . 137040_138070
+*MOT:	CHILDNAME . 140410_141420
+*AAC:	EAT . 148000_150260
+%xPS:	CHI-AAC-P
+*MOT:	yeah eat .  149960_153340
+*MOT:	good boy . 156370_157710
+*MOT:	put it back right here . 157800_160110
+*MOT:	eat . 161420_162710
+*MOT:	eat . 163460_164350
+*AAC:	EAT . 167050_169350
+%xPS:	CHI-AAC-P
+*MOT:	yeah that's my baby boy &=laughs . 169490_175030
+*MOT:	eat . 225110_226510
+*MOT:	eat . 231140_232250
+*MOT:	eat . 236370_237390
+*MOT:	eat . 244060_245910
+*MOT:	eat . 253060_254870
+*CHI:	&=hums . 254260_255200
+*MOT:	eat . 258620_260490
+*MOT:	eat . 262760_264430
+*MOT:	eat . 266360_267870
+*MOT:	eat . 274000_276610
+*MOT:	eat . 279270_280680
+*AAC:	EAT . 300620_303310
+%xPS:	CHI-AAC-P
+*MOT:	eat yay, xxx that . 303690_307860
+*MOT:	where are you going ? 308500_310120
+@End

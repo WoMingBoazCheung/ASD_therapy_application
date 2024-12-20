@@ -1,0 +1,122 @@
+@UTF8
+@PID:	11312/a-00082267-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media, SIB Sibling
+@ID:	eng|AAC|CHI|9;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@ID:	eng|AAC|SIB|||||Sibling|||
+@Media:	02_T3_2, video
+*COD:	C . 1_29830
+*MOT:	CHILDNAME what do you want to do next ? 1_2220
+*MOT:	choose . 3020_3890
+*AAC:	PLAY TV . 4540_6710
+%xPS:	S
+*MOT:	want to +... 5480_6360
+*CHI:	want to . 6880_7580
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	++ play T_V okay let's play . 7650_9790
+*CHI:	&=gasps . 9770_10520
+%xVCO:	child gasps after mom agrees to let him play on TV .
+*MOT:	yay you're going to play . 11330_13090
+*MOT:	what you're going to play ? 14500_15360
+*AAC:	WALMART . 14770_17030
+%xPS:	S
+*MOT:	oh doodle_jump . 15400_16520
+*CHI:	hawua &=squeals ububuu . 16570_21370
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh what's that ? 18130_18980
+*MOT:	that's Walmart . 19160_20240
+*MOT:	okay . 21830_22450
+*SIB:	we're gonna play Walmart ? 22000_24030
+*CHI:	mmhm . 23203_24406
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=mumbles . 25200_26270
+*MOT:	so we're going to play in the T_V . 26542_28627
+*SIB:	you're gonna play . 28330_29950
+*MOT:	so what you're going to choose ? 29420_31160
+*COD:	U . 29850_43250
+*SIB:	it's called Walmart &=laughs . 42390_45750
+*COD:	C . 43290_83090
+*MOT:	so <where's the game> [/] where's the game ? 43491_46288
+*SIB:	&=laughs the, the game is here . 46790_49180
+*MOT:	okay whose turn ? 50067_51491
+*MOT:	whose turn CHILDNAME ? 51593_52779
+*MOT:	put in the board  ↫wh↫whose turn, put something here who will play ? 53200_57380
+*MOT:	CHILDNAME ? 58135_59050
+*SIB:	CHILDNAME pause the game . 59470_61020
+*MOT:	CHILDNAME . 61169_62220
+*CHI:	&=laughs . 63150_63980
+*MOT:	yeah who's going to play first ? 63762_65881
+*MOT:	come on choose . 66000_67118
+*CHI:	who's going to play ? [+ per] 66300_67740
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	look who's going to play first ? 67254_69525
+*MOT:	SIBNAME, mommy or CHILDNAME ? 70510_72250
+*MOT:	who's going to play first ? 72423_73762
+*AAC:	SIBNAME . 74390_76880
+%xPS:	P
+*CHI:	da . 75186_76152
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh SIBNAME first okay . 76305_78338
+*MOT:	SIBNAME . 78694_79542
+*CHI:	ha . 79508_80000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*SIB:	I have three stars because CHILDNAME did this . 80310_83230
+*COD:	U . 83130_97800
+*COD:	C . 97810_111990
+*MOT:	uhoh, whose turn next ? 99745_102016
+*SIB:	&=laughs don't say uhoh, like . 100890_102970
+*AAC:	CHILDNAME . 102780_106640
+%xPS:	S
+*MOT:	whose . 103152_104033
+*SIB:	the way you say uhoh makes it sound like you're saying +/. 103940_108140
+*MOT:	oh who's next, oh it's CHILDNAME . 107779_110288
+*COD:	U . 112010_130070
+*CHI:	&=laughs . 128450_130790
+%xVCO:	child laughs at game .
+*COD:	C . 130090_141090
+*MOT:	whose turn next ? 130711_133847
+*CHI:	&=laughs . 132627_134881
+%xVCO:	child laughs at game .
+*MOT:	who will be next CHILDNAME ? 134711_136677
+*SIB:	xxx . 135340_136400
+*CHI:	ha [/] ha [/] ha [/] ha [/] ha [/] ha . 137271_138881
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	SIBNAME . 137810_140020
+%xPS:	S
+*CHI:	ha a . 139847_141016
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*COD:	U . 141120_179960
+*MOT:	so whose turn next CHILDNAME ? 179820_181820
+*COD:	C . 179990_187540
+*MOT:	who's next ? 182254_183118
+*AAC:	CHILDNAME . 182800_185060
+*MOT:	oh it's CHILDNAME's turn . 183864_186932
+*COD:	U . 187560_209180
+*MOT:	who's next you can choose . 208457_211050
+*COD:	C . 209210_220470
+*AAC:	SIBNAME . 209730_213560
+%xPS:	S
+*MOT:	it can be either mommy or daddy . 211152_212847
+*SIB:	yeah it's me . 211230_212110
+*MOT:	who ? 213067_213932
+*MOT:	oh SIBNAME again ? 214067_216220
+*MOT:	okay SIBNAME . 216644_218084
+*SIB:	www . 216810_220380
+%xSCO:	sibling tells parent to pause recording because there is an ad on TV .
+*CHI:	&=reaching . 216860_219150
+%xgco:	Target child reaches out for remote
+%xIS:	CHI-Gesture-S
+*COD:	U . 220490_291480
+@End

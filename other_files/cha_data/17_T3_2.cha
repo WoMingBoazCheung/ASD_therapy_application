@@ -1,0 +1,156 @@
+@UTF8
+@PID:	11312/a-00082335-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;02.|female|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	17_T3_2, video
+*COD:	U . 1_24280
+*COD:	C . 24280_324280
+*MOT:	okay xxx . 24490_26850
+*MOT:	come . 27070_27750
+*MOT:	come show me . 28460_29420
+*MOT:	come on show me Mama@g . 29720_31200
+*MOT:	you want to sleeping ? 31330_32900
+*MOT:	oh . 33290_33990
+*MOT:	CHILDNAME . 34690_36240
+*MOT:	look here . 36710_38310
+*MOT:	sleep, sleeping . 38620_41010
+*AAC:	SLEEP . 43660_45400
+%xPS:	CHI-AAC-P
+*MOT:	sleeping CHILDNAME want to sleeping allez@s:fra . 45630_49020
+*MOT:	&=snores . 49570_53470
+*MOT:	Mommy the tickle ? 61030_62530
+*AAC:	TICKLE . 64680_66830
+%xPS:	CHI-AAC-P
+*MOT:	tickle . 67330_69240
+*MOT:	come here to tickle [/] tickle [/] tickle [/] tickle [/] tickle [/] tickle [/] tickle [/] tickle . 69670_75330
+*CHI:	&=groans . 70870_74220
+*MOT:	okay let's get up, tomorrow is Valentine's+Day okay . 75450_79340
+*CHI:	eh . 76700_77600
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	sit down okay sit down . 79410_81530
+*CHI:	&=hums . 79850_81540
+*MOT:	I love [/] love  +... 81710_85130
+*AAC:	COCOMELON . 84570_86190
+%xPS:	CHI-AAC-P
+*MOT:	you love Cocomelon, this is nice, okay . 86450_90690
+*MOT:	but you love +... 91060_92480
+*AAC:	LOVE . 92500_94470
+%xPS:	CHI-AAC-P
+*MOT:	love +... 94620_95730
+*AAC:	DADDY . 96940_98770
+%xPS:	CHI-AAC-P
+*MOT:	Daddy you love Daddy . 97870_100030
+*CHI:	&=hums . 101770_103920
+*MOT:	CHILDNAME love +...  102460_103790
+*AAC:	LOVE . 106330_107680
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*MOT:	CHILDNAME love +... 107700_109320
+*AAC:	COCOMELON . 112170_113570
+%xPS:	CHI-AAC-P
+*MOT:	ah I know you love Cocomelon yeah . 113650_116290
+*CHI:	&=groans . 116210_118890
+*MOT:	xxx +/. 118070_120300
+%xPCO:	audio cuts out .
+*MOT:	key alala xxx love . 121490_125060
+*MOT:	say love . 125200_126680
+*AAC:	LOVE . 129100_130590
+%xPS:	CHI-AAC-P
+*MOT:	love . 130590_131660
+*AAC:	BROTHER . 133380_135530
+%xPS:	CHI-AAC-P
+*MOT:	SIBNAME allez@s:fra . 136300_138620
+*MOT:	love . 138850_139780
+*AAC:	LOVE . 140350_142150
+%xPS:	CHI-AAC-P
+*MOT:	oh .  142950_144530
+*AAC:	MAMAN . 146600_148000
+%xPS:	CHI-AAC-P
+*MOT:	Mama . 148300_150060
+*MOT:	forget love . 150680_152550
+*CHI:	Ma . 151520_152170
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*AAC:	LOVE . 153880_154990
+%xPS:	CHI-AAC-P
+*MOT:	love okay . 155110_157110
+*AAC:	SISTER_ONE . 160070_161930
+%xPS:	CHI-AAC-P
+*MOT:	SIBNAME . 161990_163040
+*MOT:	okay last member of family . 164270_166610
+*AAC:	LOVE . 166080_167290
+%xPS:	CHI-AAC-P
+*MOT:	love . 167610_168640
+*AAC:	SISTER_TWO . 170880_172140
+%xPS:	CHI-AAC-P
+*MOT:	CHILDNAME oh I love you CHILDNAME . 172600_176650
+*MOT:	(o)kay okay come in to . 178150_180240
+*CHI:	xxx . 179470_181520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no look [/] look  oh okay . 180290_182320
+*MOT:	<this is> [/] this is  +... 182590_187030
+*AAC:	xxx . 187170_188530
+%xPS:	CHI-AAC-P
+*MOT:	xxx . 189530_191130
+%xPCO:	audio cuts out .
+*MOT:	xxx . 191240_193450
+*MOT:	okay . 193830_194820
+*MOT:	there's one . 195520_197000
+*AAC:	BABY SHARK . 196630_198090
+%xPS:	CHI-AAC-P
+*MOT:	okay let's do Baby_Shark . 197850_200150
+*MOT:	allez@s:fra . 200330_201080
+*MOT:	baby big kisses, Baby_Shark, okay let's sit down right down here . 201300_206560
+*CHI:	xxx . 205510_207010
+%xDN:	CHI-Speech-ND
+*MOT:	<Baby_Shark dododododo> [/] Baby_Shark dododododo  Baby_Shark . 206600_214020
+*CHI:	oh xxx . 209690_211940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	<Mommy_Shark dodododododo> [/] <Mommy_Shark dodododododo> [/] Mommy_Shark dodododododo  Mommy_Shark &=sings . 214110_223270
+*CHI:	uh . 217020_218190
+%xDN:	CHI-Speech-ND
+*CHI:	shark . 223100_223920
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	<Sister_Shark dodododododo> [/] <Sister_Shark dodododododo> [/] Sister_Shark dodododododo  Sister_Shark &=sings .  223470_233170
+*MOT:	<Brother_Shark dodododododo> [/] <Brother_Shark dodododododo> [/] Brother_Shark dodododododo  Brother_Shark &=sings . 233240_242410
+*MOT:	okay, want, are you want +... 242590_246490
+*MOT:	oh . 248660_249850
+*CHI:	&=other . 254700_255860
+%xgco:	Child pushes mom's hand away .
+%xIS:	CHI-Gesture-S
+*MOT:	what do you want okay ? 258400_260220
+*MOT:	what do you want ? 261230_262370
+*MOT:	show me, what do you want ? 264130_265750
+*MOT:	xxx . 270130_271870
+*AAC:	NO . 272700_273920
+%xPS:	CHI-AAC-P
+*MOT:	no ? 275650_276560
+*MOT:	you don't want nothing ? 276590_277350
+*MOT:	oh CHILDNAME want nothing she said . 278580_281880
+*MOT:	no . 282180_282920
+*MOT:	CHILDNAME said no . 284740_286170
+*MOT:	okay Mama@g .  287320_289230
+*MOT:	come, you wanna play music, come on give me music . 289700_292570
+*MOT:	music . 293560_294540
+*CHI:	heh . 298050_298820
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	MUSIC . 299760_301050
+%xPS:	CHI-AAC-P
+*MOT:	okay music okay . 301070_304250
+*MOT:	head shoulders <knees and toes> [/] knees and toes  &=sings .  304760_308290
+*MOT:	come here xxx, just come .  308350_310620
+*MOT:	ah . 310950_312040
+*MOT:	just come xxx . 313740_316320
+*MOT:	head and shoulders <knees and toes> [/] knees and toes  &=sings .  316810_320780
+*MOT:	head shoulders knees and toes &=sings .  321250_324270
+@End

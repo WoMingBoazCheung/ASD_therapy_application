@@ -1,0 +1,166 @@
+@UTF8
+@PID:	11312/a-00082325-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;04.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	15_T3_2, video
+*COD:	U . 1_580000
+*COD:	C . 580000_681060
+*MOT:	++ oh do you, oh you want Mommy's help . 583750_588320
+%xPCO:	interruption of video
+*AAC:	HELP . 585540_587190
+%xPS:	CHI-AAC-X
+*MOT:	you want to do it again . 588880_591540
+*MOT:	okay let's do it again . 592960_595300
+*MOT:	Mommy will help you . 596280_598580
+*CHI:	&=coughs .  603400_605790
+*MOT:	it's your turn now . 605150_606820
+*MOT:	your turn . 608000_609090
+*MOT:	to put it on . 609840_611160
+*MOT:	thank+you . 611670_612840
+*MOT:	do you need more help ? 616510_618570
+*MOT:	do you need more help ? 620290_621520
+*MOT:	do you need more help ? 624680_626190
+*MOT:	or should we stop ? 626530_627770
+*MOT:	oh there it is . 629230_630440
+*AAC:	HELP . 629410_631210
+%xPS:	CHI-AAC-P
+*MOT:	there's the help . 630910_632520
+*MOT:	there's the help button . 633530_635340
+*MOT:	okay it's your turn now . 636690_639030
+*MOT:	CHILDNAME are you all finished ? 642610_645080
+*MOT:	are you finished ? 646890_648550
+*MOT:	oh you're getting more blocks . 651520_654190
+*MOT:	because it's your turn . 655090_657230
+*MOT:	do you need some help to put on more ? 658700_661520
+*CHI:	&=hums . 662280_662800
+*MOT:	or should Mommy clean up the blocks and put them away ? 664760_668200
+*CHI:	&=moving . 670720_672210
+%xIS:	CHI-Gesture-S
+*MOT:	No, you're saying Mommy [/] Mommy  I need +... 671140_676470
+*MOT:	I need +... 678570_679890
+*AAC:	HELP . 679720_681010
+%xPS:	CHI-AAC-P
+*MOT:	++ help . 680660_681180
+*COD:	U . 681060_712170
+*COD:	C . 712170_1000600
+*MOT:	Mommy's putting another block on . 714090_716440
+*MOT:	should we stop ? 717780_719560
+*MOT:	should Mommy put the blocks away ? 719720_721600
+*MOT:	or is it your turn ? 722610_724130
+*CHI:	&=breathes . 726410_727370
+*MOT:	or do you want help ? 730010_732050
+*AAC:	HELP . 733700_735860
+%xPS:	CHI-AAC-P
+*MOT:	help . 735470_736120
+*MOT:	I will help you . 736660_738140
+*MOT:	Mommy will help you and put another block on . 739520_744060
+*MOT:	oh we're gonna close the door ? 751170_753260
+*MOT:	(o)kay . 753360_754300
+*CHI:	eeyuh . 755990_756820
+%xDN:	CHI-Speech-ND
+*MOT:	should we stop playing blocks ? 757100_759470
+*MOT:	or do you need more help ? 761940_763910
+*AAC:	HELP . 768250_770680
+%xPS:	CHI-AAC-P
+*MOT:	&=gasps . 768980_769880
+*MOT:	you need more help, I'll help you . 770200_773150
+*MOT:	Mommy's gonna put a block on, oh it's getting big . 775880_779810
+*MOT:	okay . 781930_783020
+*MOT:	should Mommy take the blocks away, put them away ? 783600_786390
+*MOT:	or are you gonna put a block on ? 787400_789810
+*MOT:	&=gasps you're gonna put a yellow block on top . 790290_793510
+*MOT:	good+job CHILDNAME . 795160_797150
+*MOT:	okay . 798820_800100
+*MOT:	oh you're gonna put another one on . 800740_802980
+*MOT:	good+job CHILDNAME . 804790_806820
+*MOT:	more ? 809330_810180
+*MOT:	more blocks ? 810770_812170
+*CHI:	block . 815100_816130
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	more blocks ? 816750_818150
+*MOT:	do you want Mommy to put them all away, clean them up now ? 821100_824260
+*MOT:	or do you need help ? 825310_826620
+*AAC:	HELP . 829630_831020
+%xPS:	CHI-AAC-P
+*MOT:	you need help . 830560_831790
+*MOT:	thank+you . 832140_832970
+*CHI:	heh . 833300_833910
+%xDN:	CHI-Speech-ND
+*MOT:	I'll help you, I'm gonna get a yellow block . 833860_836260
+*CHI:	xxx . 841890_843060
+%xDN:	CHI-Speech-ND
+*MOT:	(o)kay still some blocks, can you put some blocks on ?  843010_847060
+*MOT:	your turn . 847490_848280
+*CHI:	&=yells . 849360_851410
+*CHI:	xxx . 854030_855040
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	it's your turn, do you want some more help ? 855250_857760
+*CHI:	uh . 861380_862330
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	HELP . 861460_863870
+%xPS:	CHI-AAC-P
+*MOT:	thank+you, I'll help you . 863880_866740
+*MOT:	oh I'm gonna get a big red block . 868000_870450
+*CHI:	eh . 868050_868630
+%xDN:	CHI-Speech-ND
+*MOT:	(o)kay . 871140_871870
+*CHI:	xxx . 874190_875130
+%xDN:	CHI-Speech-ND
+*MOT:	Mommy is helping . 874540_876630
+*MOT:	(o)kay . 878750_879770
+*MOT:	should we clean it all up ? 880690_882910
+*MOT:	or are you, do you need help ? 883290_885580
+*MOT:	oh you need help . 885740_887190
+*CHI:	adading . 888310_889190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	HELP . 888530_890070
+%xPS:	CHI-AAC-P
+*MOT:	thank+you . 889640_890830
+*MOT:	Mommy is going to help you . 891240_893660
+*MOT:	okay . 894890_895990
+*MOT:	blue block on top . 896670_899220
+*MOT:	it's your turn now . 899550_901330
+*MOT:	can you put a block on ? 901690_903530
+*CHI:	&=hums . 904570_905120
+*MOT:	pick up a block . 905660_906630
+*MOT:	you put it on top . 908570_910170
+*MOT:	thank+you &=laughs . 912670_914680
+*CHI:	&=coughs . 914930_916160
+*MOT:	okay . 916810_918210
+*MOT:	are we all done or do you need more help ?  918970_922130
+*MOT:	oh you want help . 923010_924510
+*MOT:	you have to tell Mommy I want help . 924620_927330
+*AAC:	HELP . 928750_930770
+%xPS:	CHI-AAC-P
+*MOT:	thank+you, I'm gonna help you . 930350_933260
+*CHI:	ah . 934710_935710
+%xDN:	CHI-Speech-ND
+*MOT:	(o)kay . 936900_938050
+*MOT:	oh let's put these blocks on, oh look how big it's getting okay, &=gasps we're almost done .  938860_944750
+*MOT:	do you need help ? 945370_946720
+*CHI:	&=groans . 946430_947800
+*MOT:	or is it your turn, are you gonna put a blue block ? 947770_950750
+*MOT:	oh CHILDNAME's turn . 953010_956240
+*MOT:	here we go . 956360_957410
+*MOT:	should Mommy clean up the blocks, put them all away ? 959970_963140
+*MOT:	no, it's your turn ? 963640_965380
+*MOT:	okay thank+you . 967090_969130
+*MOT:	&=gasps oh it's the last block . 969960_972210
+*MOT:	thank+you . 972750_974110
+*MOT:	okay, are you ready ? 975030_978230
+*MOT:	<ready set> [/] ready set , where's the go ? 978490_983830
+*MOT:	&=gasps good+job you got it . 983860_986350
+*AAC:	GO . 984530_986520
+%xPS:	CHI-AAC-P
+*MOT:	ready set go . 987630_989500
+*MOT:	oh they fell down that was so funny . 996660_1000600
+@End

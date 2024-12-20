@@ -6,7 +6,9 @@
 
 This project uses Git Large File Storage (Git FLS) to store large AI models.
 
-Please ensure that you have Git LFS installed before cloning the project.
+Please ensure that you have Git LFS installed before cloning the project. 
+
+Make sure to run `git lfs pull` after the project is cloned to pull the LFS objects.
 
 Details can be found at: `https://git-lfs.com`.
 

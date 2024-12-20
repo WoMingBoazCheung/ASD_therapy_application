@@ -1,0 +1,51 @@
+@UTF8
+@PID:	11312/a-00082316-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|3;01.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	14_T1_1, video
+*COD:	C . 1_321320
+*AAC:	No AAC use , no AAC device present . 30_1300
+*CHI:	0. 30_1300
+*MOT:	0. 30_1300
+*MOT:	xxx here xxx . 12270_15890
+*CHI:	&=cries . 12270_15890
+*MOT:	this one . 26450_28030
+*MOT:	let me see . 29390_30380
+*MOT:	yes . 44820_45470
+*CHI:	yes . 45510_46210
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	alright . 52120_53000
+*MOT:	oh so like this . 57920_59960
+*MOT:	you stay sa yep . 79440_82000
+*MOT:	www . 110570_112830
+%xPCO:	parent talking to researcher .
+*MOT:	this one . 114360_115270
+*CHI:	&=grunts reigi . 118360_119940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	or you prefer that one ? 120800_122270
+*MOT:	wow . 125370_126410
+*CHI:	wow . 126500_127520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=cries &=mumbles . 127970_130180
+*MOT:	look at this . 183200_184840
+*CHI:	teef . 199300_200160
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	toothbrush . 200330_201310
+*CHI:	&=laughs . 234640_235880
+*MOT:	&=laughs yeah . 235950_236890
+*MOT:	wow . 256750_258460
+*MOT:	put the card . 267690_268590
+*MOT:	here . 269080_269780
+*MOT:	this one . 273510_274540
+*CHI:	eh hee . 296370_298960
+%xDN:	CHI-Speech-ND
+@End

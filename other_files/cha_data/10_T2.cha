@@ -1,0 +1,91 @@
+@UTF8
+@PID:	11312/a-00082300-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|4;11.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	10_T2, video
+*COD:	U . 1_31000
+*COD:	C . 31000_49000
+*AAC:	UP . 38910_40280
+%xPS:	CHI-AAC-P
+*CHI:	up ? 39510_40380
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums . 40650_41300
+*MOT:	up ? 43510_44430
+*AAC:	DOWN . 46530_48410
+%xPS:	CHI-AAC-S
+*MOT:	down . 48410_49040
+*COD:	U . 49000_138000
+*COD:	C . 138000_262079
+*MOT:	this guy in this line . 147170_149170
+*CHI:	I did a pink dinosaur . 153990_156230
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=hums look . 156150_158180
+*MOT:	woah . 159610_160950
+*CHI:	&=breathes . 168850_170880
+*MOT:	yeah ? 171020_171950
+*CHI:	&=breathes . 172150_173440
+*MOT:	blue dinosaur . 177910_179530
+*CHI:	blue dinosaur . 181070_183350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=reaching . 199790_200730
+%xIS:	CHI-Gesture-S
+*CHI:	&=hums blue .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you want the blue bin ? 201790_202950
+*CHI:	blue bin . 203110_204240
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	blue bin . 205230_206460
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching . 206220_208510
+%xIS:	CHI-Gesture-S
+*CHI:	&=reaching . 210160_212010
+%xIS:	CHI-Gesture-S
+*MOT:	which one ? 210220_211000
+*CHI:	get one .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=reaching . 214030_215010
+%xIS:	CHI-Gesture-S
+*MOT:	this one ? 214310_215310
+*CHI:	oh cat . 218250_219920
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=hums a cat ? 221330_222630
+*MOT:	do we have cat ? 222760_224160
+*CHI:	monkey . 224150_225190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	cat . 226510_227450
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	there's a zebra . 231690_232930
+*CHI:	cat [/] cat . 236650_238450
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	<oh cat> [/] oh cat  what do you see ? 239350_243620
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I have a tiger . 240770_242490
+*CHI:	meow@o [/] meow@o .  244370_247340
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	meow@o . 247460_248580
+*CHI:	meow@o [/] meow@o .  249180_251960
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	meow@o &=laughs . 250740_251590
+*MOT:	I think that's all the little animals we have xxx, oh there's a monkey . 253160_257670
+*COD:	U . 262079_311900
+*COD:	C . 311988_353000
+@End

@@ -1,0 +1,268 @@
+@UTF8
+@PID:	11312/a-00082308-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|4;09.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	12_T1_1, video
+*COD:	C . 1_350080
+*AAC:	No CHI-ACC observed . 1_350080
+*MOT:	good okay . 2480_6580
+*CHI:	&=reaching . 12000_12900
+%xgco:	Child reaches out for object
+%xIS:	CHI-Gesture-S
+*MOT:	can I have um red color ? 12870_15760
+*CHI:	&=reaching . 14270_15150
+%xgco:	Child reaches out for object
+%xIS:	CHI-Gesture-S
+*CHI:	red color, red . 16400_18210
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	red yes I want red, give me red .  17530_20000
+*CHI:	xxx . 20440_21720
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no [/] no  that's blue, I want red .  21270_23840
+*MOT:	<give me red> [/] give me red  red color .  24360_27010
+*MOT:	red, yes good, this is red &=pointing .  28110_31270
+*MOT:	uh, give me yellow . 33250_36270
+*MOT:	no  [/] no [/] no [/] no  that's not yellow that's blue, give me yellow .  37860_42060
+*CHI:	oh . 42120_42800
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	that's blue . 43880_45050
+*MOT:	okay what color is this ? 47930_49850
+*MOT:	<what color is this> [/] what color is this ?  51420_55230
+*CHI:	&=reaching . 53190_54840
+%xgco:	Child reaches out to try and grab object
+%xIS:	CHI-Gesture-S
+*CHI:	unon . 55060_56000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yellow okay good . 56540_58420
+*MOT:	okay . 58910_59750
+*MOT:	what color is this ? 60340_61830
+*CHI:	&=reaching . 61720_62980
+%xgco:	Child reaches out to try and grab object
+%xIS:	CHI-Gesture-S
+*CHI:	xxx .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	eh ? 62790_63940
+*CHI:	&=reaching . 63720_65700
+%xgco:	Child reaches out to try and grab object
+%xIS:	CHI-Gesture-S
+*MOT:	what color is this ? 64370_65400
+*MOT:	blue ? 66770_67490
+*MOT:	blue that's blue . 67870_69520
+*MOT:	what color is this ? 70660_72120
+*CHI:	&=reaching . 72090_72890
+%xgco:	Target child reaches out for object
+%xIS:	CHI-Gesture-S
+*MOT:	green, good boy good+job . 73190_75340
+*MOT:	okay . 76400_77080
+*MOT:	CHILDNAME what color is this ? 79060_80540
+*MOT:	blue [/] blue  this is not purple this is blue . 82020_84120
+*MOT:	what color is this ? 86300_87650
+*CHI:	red . 87040_87660
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching . 87270_87860
+%xgco:	Child reaches out for object
+%xIS:	CHI-Gesture-S
+*MOT:	red good+job clap yourself . 87930_90760
+*MOT:	xxx . 92170_93620
+*MOT:	what color is this ? 94060_95220
+*CHI:	bing &=pointing . 95560_96370
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	pink good good+job .  96320_99630
+*MOT:	what color is this ? 100320_101830
+*CHI:	&=reaching . 101780_103350
+%xgco:	Child reaches out to try and grab object
+%xIS:	CHI-Gesture-S
+*CHI:	white . 102970_103710
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh white, good good+job, white . 103960_105880
+*MOT:	this is +... 107800_108910
+*CHI:	++ green . 109010_109690
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	green good good+job <clap yourself> [/] clap yourself .  109810_116870
+*CHI:	&=hums . 112070_115300
+*MOT:	okay this ? 117220_118980
+*CHI:	&=reaching . 119170_120170
+%xgco:	Target child reaches out to grab object
+%xIS:	CHI-Gesture-S
+*MOT:	green okay that's green . 119840_122420
+*MOT:	red [/] red  good+job . 125100_130220
+*CHI:	red . 126530_127580
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	this is tall <this is too tall> [/] this is too tall  we're gonna build another one, what color is this ?  130490_135840
+*CHI:	white . 136090_136830
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	white, is this white ? 136720_138890
+*CHI:	wa [/] wa . 137760_139300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	this is cream, cream color . 139100_141040
+*CHI:	wai . 140480_141700
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay we're gonna build another one, this is too tall okay, let's build another one . 141430_145750
+*MOT:	this is too tall it's gonna fall . 146050_148510
+*MOT:	okay so let's build another one . 149160_151290
+*MOT:	okay CHILDNAME, what is thi(s), what color is this ? 151800_155190
+*CHI:	blue . 155140_155920
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	blue [/] blue  blue color . 156080_159090
+*MOT:	you're doing a great job, what color is this ? 159830_164020
+*CHI:	yellow . 165240_166110
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yellow [/] yellow . 166200_168400
+*MOT:	yellow no [/] no [/] no  don't build it that way . 169180_171540
+*MOT:	put it this way, if not it's gonna fall .  172390_175200
+*MOT:	this ? 176000_176690
+*CHI:	&=reaching . 176130_177120
+%xgco:	Target child reaches out for object
+%xIS:	CHI-Gesture-S
+*CHI:	yellow . 176770_177380
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yellow . 177540_178590
+*MOT:	this is +... 181160_182060
+*MOT:	what color is this ? 183250_184520
+*MOT:	pink, great job, good, oh no, oh CHILDNAME, oh no .   186770_194720
+*MOT:	pink [/] pink , this ? 195580_197650
+*CHI:	ping . 198270_199060
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates pink .
+*MOT:	yes ? 199350_200010
+*CHI:	&=hums . 200230_201180
+*CHI:	&=reaching .
+%xgco:	Target child reaches out to grab object
+%xIS:	CHI-Gesture-S
+*MOT:	white, this is wh, white and blue, this is blue, this is white &=pointing . 201360_206070
+*CHI:	wa . 202310_202820
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates white .
+*MOT:	white . 207120_208160
+*MOT:	this is +... 209220_210810
+*MOT:	yellow, yellow and uh, green . 211340_215120
+*CHI:	green . 214850_215670
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	okay another green . 216180_217950
+*MOT:	so +... 218250_219210
+*CHI:	xxx . 218980_219940
+%xDN:	CHI-Speech-ND
+*CHI:	&=reaching . 222310_223500
+%xgco:	Child reaches out to try and grab object
+%xIS:	CHI-Gesture-S
+*MOT:	yellow and a +... 223730_226620
+*CHI:	++ pink . 226180_226900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	pink oh good [/] good  yellow and pink . 226990_232740
+*MOT:	okay oh pink .  234190_238710
+*MOT:	that's not right <put it back> [/] put it back .  240100_244250
+*MOT:	this ? 249890_250600
+*MOT:	CHILDNAME what color is this ? 250730_252520
+*CHI:	pink [/] pink .  254830_257430
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	pink yeah pink . 255270_257460
+*CHI:	&=reaching .
+%xgco:	Child reaches out to grab ojbect
+%xIS:	CHI-Gesture-S
+*MOT:	pink . 258550_259580
+*MOT:	okay, oh CHILDNAME wow let's give you that . 260460_270180
+*CHI:	xxx . 270740_271460
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what ? 271560_272740
+*CHI:	xxx . 272420_273400
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME did you fall it down ? 273080_275710
+*CHI:	&=grunts . 274140_275080
+*MOT:	this ? 277100_278020
+*CHI:	jits, orange . 278120_280250
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching . 279950_281210
+%xgco:	Child reaches out to try and grab object
+%xIS:	CHI-Gesture-S
+*MOT:	orange is this orange ? 280160_281930
+*CHI:	orange . 282380_283580
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	this is not orange <this is yellow> [/] this is yellow .  282970_288090
+*MOT:	that's not orange . 288430_289950
+*MOT:	this is +... 292260_293860
+*CHI:	++ red . 293610_294500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	red yes red . 294290_295880
+*MOT:	xxx . 297060_298290
+*CHI:	ooj . 297880_298840
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child approximates orange .
+*CHI:	&=reaching .
+%xgco:	Child reaches out for block
+%xIS:	CHI-Gesture-S
+*MOT:	orange, no . 298900_300790
+*MOT:	yeah orange oh <good+job> [/] good+job . 300950_304330
+*MOT:	clap yourself <that's orange> [/] that's orange . 304930_308640
+*MOT:	this ? 314330_315140
+*CHI:	&=reaching . 315150_317820
+%xgco:	Child reaches out for block
+%xIS:	CHI-Gesture-S
+*MOT:	pink and and what ? 315940_318450
+*CHI:	a . 318010_319090
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching .
+%xgco:	Child reaches out for block
+%xIS:	CHI-Gesture-S
+*MOT:	and what color ? 319030_320570
+*MOT:	<this is pink> [/] this is pink  ↫wha↫what color is ↫thi↫this ? 321240_326910
+*CHI:	pink . 326960_327940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching . 327440_328640
+%xgco:	Child reaches out for block
+%xIS:	CHI-Gesture-S
+*MOT:	no [/] no  this is not pink, this is pink &=pointing . 327640_330600
+*CHI:	&=hums . 330150_330890
+*MOT:	okay so what color is this ? 330770_332360
+*CHI:	pink . 332310_332890
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no [/] no [/] no  what color is this &=pointing ? 332800_334690
+*CHI:	pink . 334620_335140
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no this is not pink . 335160_336580
+*MOT:	what color is this ? 336740_338640
+*CHI:	&=reaching . 338460_339890
+%xgco:	Child reaches out for block
+%xIS:	CHI-Gesture-S
+*CHI:	pink &=pointing .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no this is, this is red . 339250_343370
+*MOT:	look this is red, this is pink &=pointing . 344120_348290
+*MOT:	and uh CHILDNAME . 348380_350080
+@End

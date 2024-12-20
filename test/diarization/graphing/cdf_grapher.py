@@ -74,7 +74,7 @@ if __name__ == "__main__":
 
     if data is None:
         # Loading in the data from all the csv files
-        paths = list(Path('.').glob('../../other_files/diarization_results/*.csv'))
+        paths = list(Path('.').glob('../../../other_files/diarization_results/*.csv'))
         for path in paths:
             with open(path, "r") as file:
                 reader = csv.reader(file)
@@ -92,6 +92,8 @@ if __name__ == "__main__":
             for row in reader:
                 data_wrapper[possible_measures[row[1]]].append(float(row[0]))
 
+    translation_dict_improved_multi_measure = {"improved_normal_without_silence":"Paper diarization \n un-extended",
+                 "improved_simplified_without_silence":"Paper diarization \n extended"}
     # Turning data into data frames for plotting
     for i in possible_measures:
         print(i)
@@ -103,7 +105,10 @@ if __name__ == "__main__":
                 temp_type = type_list[0]
             df = pd.DataFrame({f'{possible_types[temp_type]}': data_wrapper[possible_measures[i]]})
         else:
-            df = pd.DataFrame({f'{i}:': data_wrapper[possible_measures[i]]})
+            if types[0] == "improved":
+                df = pd.DataFrame({f'{translation_dict_improved_multi_measure[i]}:': data_wrapper[possible_measures[i]]})
+            else:
+                df = pd.DataFrame({f'{i}:': data_wrapper[possible_measures[i]]})
         data_frames.append(df)
 
     both = pd.concat(data_frames, axis=1)
@@ -130,7 +135,6 @@ if __name__ == "__main__":
             plt.xlabel("Silence detection accuracy (%)")
         else:
             plt.xlabel("Successful diarization percentage (%)")
-        #plt.legend(legend,loc="upper left", ncol=1)
         if figure_export_name is not None:
             fig.savefig(f'{figure_export_name}.pdf', format="pdf", backend="pgf")
     if figure_export_name is None:

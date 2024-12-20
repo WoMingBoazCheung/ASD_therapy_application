@@ -1,0 +1,86 @@
+@UTF8
+@PID:	11312/a-00082287-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, FAT Father, AAC Media, COD Media
+@ID:	eng|AAC|CHI|6;09.|male|||Target_Child|||
+@ID:	eng|AAC|FAT|||||Father|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	07_T1_2, video
+*COD:	C . 10_318480
+*FAT:	okay CHILDNAME . 1760_2970
+*CHI:	&=groans . 2860_3540
+*FAT:	www . 4460_10870
+%xPCO:	parent speaking to researcher .
+*FAT:	www . 17350_22100
+*CHI:	&=palm . 18190_20370
+%xgco:	Target child upturns palms to get candy
+%xIS:	CHI-Gesture-S
+*FAT:	okay . 25490_26070
+*FAT:	is that good CHILDNAME ? 27980_29850
+*CHI:	&=hums . 29210_31060
+*FAT:	okay so what else ? 30680_32460
+*FAT:	&=hums . 36070_36820
+*AAC:	CANDY ? 38450_41580
+%xPS:	CHI-AAC-S
+*FAT:	www . 41970_45370
+%xPCO:	parent speaking to researcher .
+*AAC:	SMARTIES ? 50020_55130
+%xPS:	CHI-AAC-S
+*FAT:	yeah Smarties . 54590_56870
+*FAT:	www . 59690_64040
+%xPCO:	parent speaking to researcher .
+*FAT:	okay . 72380_73440
+*FAT:	www . 76910_79940
+%xPCO:	parent speaking to sibling .
+*AAC:	SOUR PATCH KIDS . 81240_84400
+%xPS:	CHI-AAC-S
+*FAT:	oh of course, Sour_Patch_Kids again . 84420_87420
+*FAT:	www . 89050_90750
+%xPCO:	parent speaking to researcher .
+*CHI:	&=groans . 90450_92880
+*FAT:	&=laughs . 92930_94150
+*FAT:	www . 94290_104010
+%xPCO:	parent speaking to researcher .
+*CHI:	&=laughs . 97900_101190
+*FAT:	um . 105420_106500
+*FAT:	www . 112270_115060
+%xPCO:	parent speaking to researcher .
+*FAT:	I know +... 125300_127640
+*CHI:	&=groans . 126400_129810
+*FAT:	hey CHILDNAME . 132340_133710
+*FAT:	xxx . 146470_149480
+*FAT:	here are you thirsty ? 159860_162000
+*FAT:	alright CHILDNAME, you want milk or water ? 173860_180870
+*CHI:	&=grunts . 181540_183140
+*CHI:	&=groans . 189260_191610
+*FAT:	&=laughs . 191010_192390
+*CHI:	&=laughs . 194460_196810
+*FAT:	okay CHILDNAME . 200220_201470
+*CHI:	&=hums . 201620_202540
+*CHI:	&=hums . 204530_206590
+*FAT:	oh . 217600_218170
+*FAT:	xxx . 232060_232790
+*FAT:	oh really ? 237710_239020
+*FAT:	so +/. 257480_258210
+%xPCO:	parent interrupted by sibling .
+*FAT:	www . 259190_261140
+%xPCO:	parent speaking to sibling .
+*FAT:	www . 262920_264320
+%xPCO:	parent speaking to sibling .
+*FAT:	www . 269790_271630
+%xPCO:	parent speaking to sibling .
+*FAT:	okay CHILDNAME . 274990_276340
+*CHI:	&=coughs . 303320_306930
+*FAT:	alright CHILDNAME is there anything else in here you would like ? 303700_307450
+*AAC:	MandMs . 307000_311450
+%xPS:	CHI-AAC-P
+*FAT:	xxx . 308060_308940
+*FAT:	what's that ? 309150_310020
+*CHI:	eh . 309560_311500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*FAT:	M_and_M's I don't have M_and_M's dude . 311300_315010
+*FAT:	CHILDNAME . 315740_316830
+@End

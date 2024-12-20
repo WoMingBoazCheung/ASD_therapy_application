@@ -434,10 +434,10 @@ if __name__ == "__main__":
     assert cha_file is not None or csv_file is not None
 
     print("starting diarization")
-    base_dirization, improved_diarization, improved_diarization_2 = get_diarization_percentages(audio, csv_file, cha_file)
+    base_diarization, improved_diarization, improved_diarization_2 = get_diarization_percentages(audio, csv_file, cha_file)
     possible_measures = {0:'normal',1:'normal_without_silence',2:'simplified', 3:'simplified_without_silence', 4:'diarization_error', 5:'normal_without_silence_2', 6:'silence_percent'}
     measure_translation = {'normal':'accuracy with silences','normal_without_silence':"accuracy without silences",
-    'simplified':'accuracy with silences on extended diarization intervals', 'simplified_without_silence':'accuracy without silences on enxtended diarization intervals',
+    'simplified':'accuracy with silences on extended diarization intervals', 'simplified_without_silence':'accuracy without silences on extended diarization intervals',
      'diarization_error':'diarization error', 'normal_without_silence_2':'alternate calculation for accuracy without silences' , 'silence_percent':'accuracy of guessing silences'}
 
     for i in range(len(possible_measures)):

@@ -1,0 +1,113 @@
+@UTF8
+@PID:	11312/a-00082307-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;00.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	11_T3_2, video
+*COD:	C . 1_305000
+*CHI:	yung . 1_1560
+%xDN:	CHI-Speech-ND
+*MOT:	&=hums . 5090_5850
+*AAC:	PLAY . 10050_11680
+%xPS:	CHI-AAC-S
+*CHI:	enei . 10950_12100
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	play . 12330_12730
+*CHI:	play . 12600_13070
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=moving . 30420_31380
+%xIS:	CHI-Gesture-S
+*MOT:	put that xxx here . 30590_32740
+*CHI:	&=giving . 32190_33380
+%xIS:	CHI-Gesture-S
+*MOT:	and actually, sorry darling here . 33780_36190
+*CHI:	&=hums . 42380_43320
+*CHI:	&=breathes . 44850_45650
+*MOT:	stack . 45380_46340
+*MOT:	more . 46860_47520
+*CHI:	&=grunts . 48660_49540
+*MOT:	good+job . 49410_50620
+*CHI:	&=whines . 51310_52350
+*CHI:	atitu abusah . 56780_58760
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I know right . 57530_58580
+*MOT:	good+job darling . 58630_60080
+*MOT:	here . 61060_61600
+*MOT:	here, you wanna go take this one down ? 64390_67220
+*MOT:	here ? 68030_68640
+*MOT:	next . 70180_71080
+*MOT:	(o)kay you next . 72680_73780
+*MOT:	good, next . 74920_76360
+*MOT:	good+job, next . 77470_78530
+*MOT:	next . 79590_80220
+*MOT:	next . 81320_81970
+*MOT:	next . 83030_83650
+*MOT:	good+job . 84830_86260
+*MOT:	alright . 86480_87630
+*MOT:	you want to +/. 88420_89740
+*CHI:	na nigano . 89300_90710
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	no unigi unigina uniginigi niganiganiganiganiga  &=sighs . 90760_97220
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I know, hold on just give me one quick xxx here . 93530_97040
+*MOT:	&=hums . 98560_101320
+*AAC:	RICE . 103750_106780
+%xPS:	CHI-AAC-S
+*MOT:	rice . 107230_108080
+*MOT:	&=hums . 120230_123070
+*CHI:	sigung . 123230_124420
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums . 129320_132120
+*MOT:	xxx do something here . 135470_137700
+*MOT:	xxx . 148250_149450
+*MOT:	alright CHILDNAME can I borrow ? 220090_222480
+*MOT:	thank+you . 223220_224100
+*AAC:	PLAY . 229060_230920
+%xPS:	CHI-AAC-P
+*MOT:	play . 231910_233030
+*MOT:	let's do puzzle . 235560_237380
+*MOT:	puzzle first here, it's this one xxx .  237380_241070
+*CHI:	&=hums . 240140_240860
+*MOT:	&=hums . 247560_249250
+*MOT:	puzzle ? 249620_250490
+*CHI:	nanigini naniginiginiginigina . 250540_254300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	let's try this one . 254390_255720
+*CHI:	&=grunts . 255040_255960
+*MOT:	here, that [/] that . 256160_258690
+*MOT:	and +... 259710_260810
+*MOT:	this is a lion . 262320_263970
+*MOT:	we'll take the lion . 264230_265830
+*MOT:	you wanna try the lion ? 266710_268190
+*MOT:	here . 268220_268680
+*MOT:	here you go, put the xxx . 269520_271730
+*MOT:	&=hums . 273370_274480
+*MOT:	oh la, xxx . 274770_276600
+*MOT:	can you finish that one ? 276640_277900
+*MOT:	finish your one . 277940_279340
+*MOT:	I'm gonna try to find it . 280850_282410
+*MOT:	here, where do you place that ?  282410_285090
+*MOT:	put it there . 285980_287620
+*MOT:	is that it ? 288340_289740
+*MOT:	try it, here [/] here . 290930_293420
+*MOT:	keep going . 293780_295000
+*MOT:	go [/] go [/] go , good . 296810_298320
+*MOT:	try that first, this one . 298380_300240
+*AAC:	PLAY . 299090_300780
+%xPS:	CHI-AAC-S
+*MOT:	yup you can do it . 300300_301560
+*MOT:	Mama help . 301620_302820
+*MOT:	right there . 303690_304620
+*MOT:	and that one ? 304680_305660
+@End

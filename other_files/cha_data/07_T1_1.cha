@@ -1,0 +1,95 @@
+@UTF8
+@PID:	11312/a-00082286-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, FAT Father, AAC Media, COD Media
+@ID:	eng|AAC|CHI|6;09.|male|||Target_Child|||
+@ID:	eng|AAC|FAT|||||Father|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	07_T1_1, video
+*COD:	C . 1_256278
+*AAC:	No CHI-ACC observed . 1_1390
+*FAT:	www . 1_13550
+%xPCO:	Dad explaining context of video .
+*FAT:	alright CHILDNAME . 14370_15830
+*FAT:	okay . 18710_19600
+*FAT:	www . 25830_32610
+%xPCO:	parent showing toy bin to camera .
+*FAT:	alright CHILDNAME I want you to help me clean this up . 36170_40290
+*FAT:	you pick this up then put it in the toy bin . 40780_42850
+*FAT:	here CHILDNAME . 44430_45940
+*FAT:	&=taps this, put it in the toy bin . 47430_49300
+*FAT:	here, in the bin . 49630_52390
+*FAT:	okay here CHILDNAME . 54780_57090
+*FAT:	can you put it in the bin for me please ? 57460_60030
+*FAT:	no in here . 60720_61900
+*FAT:	froot+loop ? 64260_65240
+*FAT:	thank you put it <in the bin> [/] in the bin .  65590_69400
+*CHI:	&=breathes . 67150_68890
+*FAT:	CHILDNAME &=pointing . 70100_70930
+%xPCO:	parent points at Thomas the Tank Engine .
+*FAT:	good+job CHILDNAME . 71590_73260
+*FAT:	good+job . 73460_74470
+*FAT:	okay CHILDNAME here, why don't we take Thomas and put him in the bin . 76640_81480
+*FAT:	CHILDNAME [/] CHILDNAME [/] CHILDNAME .  82070_85920
+*FAT:	CHILDNAME take Thomas . 86820_88630
+*FAT:	CHILDNAME . 89680_90930
+*FAT:	CHILDNAME, Thomas, put him in the bin . 93010_95860
+*FAT:	yup in the bin . 97050_99010
+*FAT:	&=pointing in here . 99770_100800
+%xPCO:	parent points at toy bin .
+*FAT:	nope [/] nope  &=pointing . 100920_103500
+%xPCO:	parent points at Thomas the Tank Engine .
+*FAT:	or here put the dragon in the bin . 104460_107230
+*FAT:	good+job CHILDNAME . 107550_109330
+*FAT:	www . 113810_117790
+%xPCO:	parent instructing sibling .
+*FAT:	okay CHILDNAME . 119750_121000
+*FAT:	www . 122960_123780
+%xPCO:	parent responds to sibling .
+*FAT:	okay CHILDNAME here, can you put this in the bin for me too ? 124460_127420
+*FAT:	put it in the bin &=pointing . 127420_128570
+%xPCO:	parent pointing at toy bin .
+*FAT:	good+job CHILDNAME good+job . 129310_132440
+*FAT:	www . 133180_135620
+%xPCO:	parent instructing sibling .
+*FAT:	here, here's another item to put in the bin . 136940_139750
+*CHI:	anon &=groans . 137730_141440
+%xDN:	CHI-Speech-ND
+*FAT:	yeah . 144260_144950
+*CHI:	&=groans . 144570_146280
+*FAT:	CHILDNAME in the bin . 146660_147910
+*FAT:	good+job, and another one into the bin . 149080_152330
+*FAT:	okay good+job CHILDNAME . 153520_155890
+*FAT:	here you go . 156210_157530
+*CHI:	&=groans . 156250_157170
+*FAT:	www . 159340_163020
+%xPCO:	parent responding to sibling .
+*FAT:	here you go CHILDNAME here's another item you can put in there . 163460_168570
+*FAT:	and here too . 171630_173480
+*FAT:	CHILDNAME in the bin . 173590_175630
+*FAT:	CHILDNAME &=pointing . 177570_178660
+%xPCO:	parent gesturing to toy bin .
+*FAT:	put it in the bin . 179380_180870
+*FAT:	good+job CHILDNAME . 188010_190150
+*FAT:	okay now um +... 192470_195110
+*FAT:	good+job CHILDNAME . 204760_206260
+*FAT:	now do you want something to drink ? 207190_209570
+*FAT:	you want a drink CHILDNAME ? 214830_216850
+*CHI:	bey . 217700_218550
+%xDN:	CHI-Speech-ND
+*FAT:	www . 220350_222340
+*FAT:	CHILDNAME . 224930_226410
+*FAT:	here you go CHILDNAME . 232100_233620
+*FAT:	where'd your cup go ? 233890_235800
+*FAT:	www . 238610_239570
+%xPCO:	parent responding to sibling's request .
+*FAT:	here you go CHILDNAME here's your xxx . 241140_243650
+*FAT:	www . 244200_247750
+%xPCO:	parent instructing sibling .
+*FAT:	www . 248090_249990
+%xPCO:	parent talking to sibling .
+*FAT:	www . 254230_256250
+%xPCO:	parent talking to sibling .
+@End

@@ -1,0 +1,113 @@
+@UTF8
+@PID:	11312/a-00082297-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	09_T3_2, video
+*COD:	C . 1_318000
+*MOT:	okay, have here . 3570_5670
+*MOT:	CHILDNAME check it out . 22220_23290
+*CHI:	my made two . 25720_26790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah Mommy made two . 26780_28330
+*MOT:	&=hums . 30560_31280
+*MOT:	what is CHILDNAME making ? 43640_45050
+*MOT:	you're making egg . 52260_53760
+*CHI:	ee . 57190_58790
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME do you wanna do a race with your cars ? 62940_65460
+*CHI:	no . 65860_66580
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh okay we won't then . 66590_68470
+*MOT:	we'll keep playing blocks . 68940_70400
+*MOT:	oh what's this ? 78550_79990
+*CHI:	ree . 82030_82940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	it's three . 82990_83930
+*MOT:	look CHILDNAME . 100220_100850
+*MOT:	hiyo . 102570_103420
+*CHI:	I make green . 105730_106900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I make green, look . 106900_108700
+*AAC:	ON . 109560_110530
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*MOT:	on, <put it on> [/] put it on .  110460_114320
+*MOT:	Enzo what's Enzo, oh what did you make there ? 121080_124420
+*CHI:	Helicopter_Enzo . 123810_125460
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	xxx . 125610_127750
+%xDN:	CHI-Speech-ND
+*MOT:	Helicopter_Enzo ? 125650_127340
+*MOT:	who's this CHILDNAME ? 131830_133050
+*MOT:	what's this ? 136610_137450
+*CHI:	xxx . 138780_141530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	where's Enzo ? 142430_143810
+*MOT:	I don't know where Enzo is . 144690_145990
+*MOT:	who's that blue car ? 146030_146940
+*CHI:	&=hums . 147820_148770
+*CHI:	en [/] en . 154010_155610
+%xDN:	CHI-Speech-ND
+*CHI:	ay [/] ay [/] ay [/] ay [/] ay  ah . 158620_162680
+%xDN:	CHI-Speech-ND
+*MOT:	check it out CHILDNAME . 165930_167000
+*MOT:	hold on . 172980_173930
+*MOT:	oh . 174480_174930
+*AAC:	ON . 175660_176730
+%xPS:	CHI-AAC-P
+*MOT:	on, I put it on . 177080_179350
+*CHI:	an . 179280_179900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=hums . 181130_182270
+*MOT:	I put it on . 181590_182600
+*CHI:	go . 186660_187350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	can Mommy do a race ? 189480_191030
+*CHI:	no . 191570_192120
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no only wanna play blocks ay ?  192420_195910
+*CHI:	&=hums . 197190_198610
+*CHI:	ah . 243040_245320
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	MORE . 245280_246780
+%xPS:	CHI-AAC-P
+*MOT:	more please . 247080_248220
+*CHI:	more please . 248270_249240
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	xxx . 256510_258120
+%xDN:	CHI-Speech-ND
+*MOT:	what are you making now ? 260430_261820
+*MOT:	I'm making +... 265480_266580
+*CHI:	oh . 270250_271100
+%xDN:	CHI-Speech-ND
+*CHI:	&=groans . 276690_277700
+*CHI:	I'm making six . 285730_287700
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you're making six okay .  288010_289880
+*MOT:	what colour is this ? 291500_292770
+*CHI:	a . 295410_296110
+%xDN:	CHI-Speech-ND
+*MOT:	six is purple ? 296800_298390
+*CHI:	xxx . 305930_306600
+%xDN:	CHI-Speech-ND
+*CHI:	&=groans . 307750_308970
+*CHI:	a . 310920_311870
+%xDN:	CHI-Speech-ND
+@End

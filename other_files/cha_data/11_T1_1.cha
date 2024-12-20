@@ -1,0 +1,312 @@
+@UTF8
+@PID:	11312/a-00082303-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;00.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	11_T1_1, video
+*MOT:	it's right here darling . 150_2620
+*CHI:	&=hums . 1970_2700
+*COD:	C . 2000_312360
+*AAC:	NO OBSERVED CHILD AAC USE . 2020_4040
+*MOT:	wow so let's play, come on sit, sit down  .  2800_5130
+*MOT:	not lie down . 5780_6700
+*MOT:	ready one two three . 7090_9420
+*MOT:	up &=laughs . 9520_10690
+*CHI:	&=groans . 11570_14040
+*MOT:	come on . 13800_14480
+*MOT:	up Mama . 15000_15730
+*CHI:	&=laughs . 15930_18530
+*MOT:	good+job . 16040_17150
+*MOT:	okay let's play . 17210_18650
+*MOT:	okay help Mama ha what's this b@g ? 19140_21450
+*CHI:	&=hums . 19260_21290
+*MOT:	what's this ? 21800_22740
+*MOT:	apple . 24000_24820
+*CHI:	&=hums . 24210_25260
+*MOT:	what do you say ? 25300_26030
+*MOT:	apple . 26090_26790
+*CHI:	ebi . 26940_27500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for apple .
+*MOT:	apple . 27870_28600
+*MOT:	look at it, apple . 29050_30430
+*CHI:	ebi . 30470_30980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	where do you place the apple right here xxx &=pointing . 31420_33520
+%xPCO:	parent points to where child is supposed to place card .
+*MOT:	just right here, get it . 34200_35350
+*MOT:	just get this one . 36000_37160
+*MOT:	get . 37290_38260
+*CHI:	get . 38320_39290
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	here place your apple right here &=taps . 38360_39670
+%xPCO:	parent taps where child is to put the card .
+*MOT:	good+job . 40400_42270
+*CHI:	&=hums . 41300_44940
+*MOT:	what's this ? 42810_43800
+*MOT:	oh darling sit down properly . 44080_46320
+*CHI:	&=hums . 45940_51230
+*MOT:	<what's this> [/] what's this  this is a comb . 46530_49640
+*MOT:	what's this ? 50140_51370
+*MOT:	comb . 52670_53460
+*CHI:	dai . 53230_54520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child attempts comb .
+*MOT:	comb . 54760_55660
+*CHI:	a . 56690_57480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child attempts comb .
+*MOT:	good+job, oh you place that right here beside the apple, right here . 57560_62010
+*CHI:	&=other . 58260_58950
+%xgco:	Child high fives his mother .
+%xIS:	CHI-Gesture-I
+*MOT:	good . 62550_63640
+*MOT:	next [/] next [/] next . 63720_65380
+*CHI:	&=other . 64660_65440
+%xgco:	Child hugs his mother and gives her a kiss on the cheek .
+%xIS:	CHI-Gesture-S
+*MOT:	muah I love you too . 65450_67250
+*CHI:	&=laughs . 66010_68660
+*MOT:	what's this this is a +... 67490_70110
+*CHI:	++ tei . 70570_71140
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child attempts star .
+*MOT:	+, star . 70570_71370
+*CHI:	star . 71650_72310
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=reaching . 71990_73450
+%xIS:	CHI-Gesture-S
+*MOT:	good what's this again ? 72310_74050
+*CHI:	tei [/] tei . 74350_75870
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	star good . 74580_75350
+*MOT:	so you place that here . 76150_77350
+*MOT:	good . 77990_78650
+*MOT:	give Mama apple . 79050_80420
+*MOT:	where's apple ? 80420_81440
+*CHI:	&=reaching . 80470_81460
+%xgco:	Child is reaching towards his mother for a hug .
+%xIS:	CHI-Gesture-S
+*CHI:	ap .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	where's apple you bring Mama apple . 81830_83910
+*MOT:	where's the apple ? 83970_84680
+*MOT:	give Mama apple . 84730_85870
+*MOT:	that's a star where's apple ? 86770_88360
+*MOT:	apple [/] apple  see the apple ? 89560_92490
+*CHI:	&=other . 91510_92960
+%xgco:	Child puts his head in his mother's lap, seeming to request hugs and/or tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	oh come on, oh see [/] see [/] see [/] see  right here baby . 92570_96150
+*MOT:	here, where's the apple xxx . 96210_98010
+*MOT:	there you choose . 99500_101070
+*MOT:	where's the apple give Mama apple . 101220_103400
+*CHI:	&=other . 104850_106390
+%xgco:	Child puts his head in his mother's lap to request tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	oh &=laughs ei . 105430_108010
+*CHI:	&=laughs . 107330_108680
+*MOT:	where's the apple b@g ? 109420_110740
+*CHI:	&=other . 110570_112330
+%xgco:	Child puts his head in his mother's lap to request tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	you know where the apple is ? 111060_112640
+*MOT:	eh &=laughs . 114350_115600
+*CHI:	&=laughs . 114880_115700
+*MOT:	is this an apple ? 115910_117060
+*MOT:	apple no ? 117530_118460
+*CHI:	&=other . 118060_119910
+%xgco:	Child puts his head in his mother's lap to request tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	oh &=laughs . 119910_121550
+*CHI:	&=laughs . 120500_121600
+*MOT:	is this an apple or no ? 121610_122860
+*MOT:	apple ? 123820_124630
+*MOT:	www CHILDNAMEi come here . 124780_127580
+*CHI:	&=other . 125810_126810
+%xgco:	Child puts his head in his mother's lap to request tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	apple ? 127650_128220
+*CHI:	ebi . 128090_128950
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates apple .
+*MOT:	apple . 129050_130250
+*CHI:	ebi . 130280_130770
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	&=hums really give it to Mommy b@g . 130840_133490
+*MOT:	where's the apple b ? 133570_134630
+*MOT:	you grab the apple . 134670_135810
+*CHI:	e ebi &=pointing . 134830_136510
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	give Mama . 136290_137260
+*CHI:	&=other . 137620_138970
+%xgco:	Child puts his head in his mother's lap to request tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	xxx Mama . 138090_139580
+*MOT:	sit down properly . 139660_140610
+*MOT:	give apple Mama . 140680_142290
+*CHI:	ebi . 142420_143070
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	good+job . 142660_144260
+*MOT:	where's the star ? 144370_145440
+*CHI:	i e . 145150_146510
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	give Mama star . 145550_146660
+*CHI:	da . 146750_147760
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates star .
+*MOT:	star where's the star ? 147800_149100
+*MOT:	good+job high+five . 149170_151900
+*CHI:	&=other . 151970_152760
+%xgco:	Child gives his mother a high five after he requests one .
+%xIS:	CHI-Gesture-I
+*MOT:	where's the comb ? 152220_153720
+*CHI:	he . 153820_154600
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	ehey <good+job> [/] good+job .  154730_159450
+*CHI:	&=other . 157250_157910
+%xgco:	Child gives his mother a high five after she requests one .
+%xIS:	CHI-Gesture-I
+*CHI:	&=other . 158530_159810
+%xgco:	Child puts his head in his mother's lap to request tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	<sit down properly> [/] sit down properly . 159560_162970
+*MOT:	good . 163060_163900
+*MOT:	okay let's try to see these are your +... 165070_167720
+*MOT:	+, papers . 168360_169490
+*MOT:	what's this come on . 170250_172170
+*CHI:	&=other . 171140_172350
+%xgco:	Child puts his head in his mother's lap to request tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	what's this ? 172200_173060
+*CHI:	&=whines . 172710_174350
+*MOT:	<sit down properly> [/] sit down properly  b@g it's fine come on . 173160_177270
+*CHI:	&=other . 175170_176270
+%xgco:	Child puts his head in his mother's lap to request tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	you want to sit down properly ? 178120_180820
+*MOT:	hmm ? 181880_182690
+*MOT:	let's try this one . 184270_185990
+*MOT:	let's do matching . 187300_188870
+*MOT:	let's do your match . 189910_191780
+*MOT:	briya . 192690_193700
+*MOT:	help Mama find the matching colour . 194930_198340
+*MOT:	here . 199830_200560
+*MOT:	so you have your peach . 200670_203540
+*MOT:	peach is it grey &=pointing ? 203630_205690
+*MOT:	pink &=pointing ? 205830_206770
+*CHI:	ing . 207460_208190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child approximates pink .
+*MOT:	white &=pointing red &=pointing and blue &=pointing . 207900_210540
+*CHI:	red . 208800_209430
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	red . 210050_210610
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay here . 210630_211790
+*MOT:	where's the pink ? 212380_213400
+*MOT:	where's the pink one ? 213470_214900
+*MOT:	good+job that's the pink one . 215150_217710
+*MOT:	yeah right there &=pointing . 217970_219580
+*MOT:	what about this one ? 219790_221560
+*MOT:	good+job . 223000_224440
+*MOT:	what's this ? 224760_225900
+*MOT:	red . 226200_226720
+*CHI:	red . 226780_227300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	where's the red one ? 227360_228310
+*MOT:	good . 229310_230210
+*MOT:	what's this ? 230270_230820
+*MOT:	white . 230820_231460
+*CHI:	way . 231550_232340
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates white .
+*MOT:	where does it go ? 232400_233620
+*MOT:	good and how about this ? 233760_236040
+*CHI:	ray . 236130_236770
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child approximates grey .
+*MOT:	grey . 236610_237260
+*CHI:	ray . 237380_237980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	good+job . 238070_239260
+*MOT:	and what's this ? 239760_241280
+*CHI:	red, bur . 241380_242540
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	blue [/] blue . 242340_243850
+*CHI:	bur . 243940_244530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	&=hums good+job high+five b@g . 244470_246710
+*CHI:	&=other . 246170_246890
+%xgco:	Child high fives his mom after she requests one .
+%xIS:	CHI-Gesture-S
+*MOT:	yay . 246880_248250
+*CHI:	&=giving . 248110_249420
+%xIS:	CHI-Gesture-S
+*MOT:	okay let's switch up . 248400_249690
+*MOT:	let's switch up . 250420_251460
+*CHI:	&=other . 251500_252690
+%xgco:	Child puts his back against his mother's lap to request tickles .
+%xIS:	CHI-Gesture-S
+*MOT:	sit down properly bebe . 251760_253140
+*MOT:	sit down properly . 253530_254580
+*CHI:	&=moving . 254210_255130
+%xIS:	CHI-Gesture-S
+*MOT:	are you want hug ? 254680_255960
+*MOT:	you want Mama hug ? 256060_257030
+*CHI:	e . 257090_257490
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	hug [/] hug [/] hug [/] hug [/] hug [/] hug [/] hug [/] hug  &=hums . 257520_265670
+*MOT:	(o)kay <come on> [/] come on  sit down now . 265790_268240
+*CHI:	&=moving . 268070_269400
+%xIS:	CHI-Gesture-S
+*MOT:	we're all good xxx . 268310_269980
+*MOT:	finish la huggy xxx . 270030_272570
+*MOT:	sit down la bebe . 272640_273910
+*MOT:	sit down properly . 274000_274720
+*MOT:	ready one two three . 274820_277880
+*MOT:	up www come on . 278010_280060
+*MOT:	oi not there oi you have to find your own seat right here . 281930_284830
+*MOT:	sit down here . 284980_285710
+*MOT:	go [/] go [/] go [/] go [/] go [/] go [/] go [/] go  good . 285800_288210
+*MOT:	sit down properly bebe . 288400_290890
+*MOT:	sit down properly . 291770_293150
+*MOT:	(o)kay there . 293820_295130
+*MOT:	yeah cross your legs like that . 295340_297410
+*MOT:	xxx okay . 297480_298410
+*MOT:	next . 298860_299550
+*MOT:	let's do the bees . 300150_301830
+*MOT:	(o)kay where does the bee go ? 302020_304160
+*MOT:	let's match the colour . 304420_306880
+*MOT:	(o)kay let's see . 308670_311310
+@End

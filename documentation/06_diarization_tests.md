@@ -44,7 +44,18 @@ In order to run the diarization tests, head to test/diarization. There are two f
 - note: format of csv must be (start_time, end_time, speaker), where speaker is "child", "adult" or "overlap"
 Running diarization_runner.py will print out the measures the models were tested on, and their accuracy with respect to the ground truth.
 
-In order to batch test all the files, run diarization_stats_generator.py. This will automatically run the scripts on all of the audio files in other_files/audio, and create csv files which contain the data. These csv files can then be plotted through the graphing scripts in test/diarization/graphing. 
-- note: the measures in the csv have different names. Use the following dictionary to translate them {'normal':'accuracy with silences' 'normal_without_silence':"accuracy without silences", 'simplified':'accuracy with silences on extended diarization intervals', 'simplified_without_silence':'accuracy without silences on enxtended diarization intervals', 'diarization_error':'diarization error' 'normal_without_silence_2':'alternate calculation for accuracy without silences' , 'silence_percent':'accuracy of guessing silences'}
+In order to batch test all the files, run diarization_stats_generator.py. This will automatically run the scripts on all the audio files in other_files/audio, and create csv files which contain the data. These csv files can then be plotted through the graphing scripts in test/diarization/graphing. 
+- note: the measures in the csv have different names. Use the following key-value pairs to translate them: 
+  - 'normal':'accuracy with silences'
+  - 'normal_without_silence':"accuracy without silences"
+  - 'simplified':'accuracy with silences on extended diarization intervals'
+  - 'simplified_without_silence':'accuracy without silences on extended diarization intervals'
+  - 'diarization_error':'diarization error'
+  - 'normal_without_silence_2':'alternate calculation for accuracy without silences'
+  - 'silence_percent':'accuracy of guessing silences'
 
 The box plot graphing scripts compares the three models together, given a specific measure to compare the models. The CDF grapher is more flexible, comparing what models the user chooses, and what measures the user chooses. The CDF graphing script can also generate histograms, but the histograms it produces are usually too busy.
+
+Note that the graphing scripts must be run in their folder, otherwise their relative links will fail. 
+
+Run report_graphers.py to generate all diagrams used in the diarization report.

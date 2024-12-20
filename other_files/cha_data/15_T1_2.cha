@@ -1,0 +1,124 @@
+@UTF8
+@PID:	11312/a-00082322-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;04.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	15_T1_2, video
+*COD:	C . 1_57900
+*AAC:	No observed child AAC use . 30_2580
+*MOT:	No observed parent verbal prompts . 30_2580
+*MOT:	look at this one . 4580_5840
+*MOT:	Nate . 7850_8770
+*MOT:	Nate look . 13560_15340
+*MOT:	look at this . 15930_17050
+*CHI:	he ee . 17090_18100
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=gasps . 17370_18300
+*CHI:	uh . 18960_20980
+%xDN:	CHI-Speech-ND
+*MOT:	<where's Stanley> [/] where's Stanley ?  19590_22150
+*MOT:	you don't want to do reading ? 24310_26180
+*CHI:	ah . 26090_27590
+%xDN:	CHI-Speech-ND
+*MOT:	Nate . 26710_27300
+*CHI:	ar . 35920_37850
+%xDN:	CHI-Speech-ND
+*CHI:	uh . 40150_41050
+%xDN:	CHI-Speech-ND
+*CHI:	ya . 41370_42320
+%xDN:	CHI-Speech-ND
+*CHI:	hey . 42800_44960
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME, what should we do ? 45610_48220
+*CHI:	huh . 48580_49330
+%xDN:	CHI-Speech-ND
+*CHI:	we . 50880_52110
+%xDN:	CHI-Speech-ND
+*CHI:	&=groans . 53600_55570
+*MOT:	do you want your car, your plasma car ? 54970_57860
+*COD:	U . 57900_73000
+*MOT:	why don't you get on . 72330_73640
+*COD:	C . 73000_97000
+*MOT:	you wanna get on there ? 75180_76760
+*MOT:	drive around . 77770_79100
+*CHI:	xxx uh . 83530_85920
+%xDN:	CHI-Speech-ND
+*CHI:	&=hums . 86420_87140
+*MOT:	www . 89840_96950
+%xPCO:	conversation with the researcher .
+*COD:	U . 97000_135000
+*COD:	C . 135000_309560
+*CHI:	eh . 137630_138930
+%xDN:	CHI-Speech-ND
+*MOT:	are you gonna dump them ? 138390_139700
+*MOT:	three two +/. 140040_141400
+%xPCO:	interruption of video .
+*MOT:	+, one &=gasps good+job . 144550_148140
+*MOT:	do you wanna put them back, help me put them back in . 148250_150740
+*MOT:	in . 152080_152910
+*CHI:	xxx . 152340_153110
+%xDN:	CHI-Speech-ND
+*MOT:	in . 153680_154360
+*MOT:	(o)kay . 155450_156210
+*CHI:	&=other . 156980_157650
+%xgco:	Child pushes his mom's hand away .
+%xIS:	CHI-Gesture-S
+*MOT:	no you don't want them back in ? 159510_161000
+*MOT:	okay Mommy's gonna put them all back in . 161200_163560
+*MOT:	CHILDNAME come dump them . 171660_174630
+*MOT:	oh we're back over at the eggs . 174970_177090
+*CHI:	&=hums . 180060_181150
+*MOT:	that's the real egg . 183050_185200
+*MOT:	what do you think about the real egg ? 190980_193330
+*MOT:	what do you think ? 193480_194510
+*CHI:	uh . 197030_197970
+%xDN:	CHI-Speech-ND
+*MOT:	wow that's pretty cool . 204820_206970
+*MOT:	does it feel different ? 207550_209250
+*MOT:	do you see yourself, look, do you see the egg ? 212710_215910
+*CHI:	xxx . 220000_221340
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh . 223950_224510
+*MOT:	lick the egg . 225240_226580
+*MOT:	do you see CHILDNAME ? 228140_229940
+*CHI:	wey . 232130_234200
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you wanna look at this book ? 232910_234930
+*CHI:	&=giving . 237450_239200
+%xIS:	CHI-Gesture-S
+*MOT:	egg . 239630_240650
+*MOT:	should we put that egg in here ? 243120_244970
+*MOT:	in the carton ? 245780_247040
+*CHI:	&=laughs . 247000_248310
+*MOT:	no, cause that's a real egg . 247940_250720
+*CHI:	&=laughs . 249920_252960
+*MOT:	want Mommy to take it, if you want . 253290_256140
+*MOT:	www .  259920_266690
+%xPCO:	parent speaks to someone off camera .
+*CHI:	&=laughs . 260780_261970
+*CHI:	eebee . 263470_265470
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	wehee . 268830_270910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	uh . 277560_278820
+%xDN:	CHI-Speech-ND
+*CHI:	um beh . 280450_283140
+%xDN:	CHI-Speech-ND
+*MOT:	do you like the real egg ? 282870_285110
+*MOT:	real egg . 288140_290740
+*MOT:	real egg . 291900_294060
+*MOT:	are we gonna put it in there ? 296180_297810
+*CHI:	&=other . 301700_303980
+%xgco:	Child takes his mom's hand and pushes her away .
+%xIS:	CHI-Gesture-S
+*MOT:	okay do you want me to go, are you just gonna watch yourself ?  303090_307260
+@End

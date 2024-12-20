@@ -1,0 +1,84 @@
+@UTF8
+@PID:	11312/a-00082265-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|9;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	02_T2, video
+*COD:	C . 20_337780
+*MOT:	do  you like Allan Walker CHILDNAME ? 270_3590
+*MOT:	CHILDNAME . 5160_5800
+*CHI:	CHILDNAME . [+ per] 5750_6380
+%xDN:	CHI-Speech-ND
+*MOT:	look . 7500_7950
+*CHI:	look . [+ per] 7900_8740
+%xDN:	CHI-Speech-ND
+*MOT:	you want to play another one CHILDNAME ? 9050_11200
+*CHI:	you want to play another one CHILDNAME ? [+ per] 10460_13040
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	yeah Allan Walker, let's play Allan Walker . 13460_17840
+*AAC:	ALAN WALKER . 13770_15890
+%xPS:	P
+*CHI:	yeah . 15360_16320
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	oh there's no sound . 22820_24850
+*MOT:	oh excuse me . 27140_28480
+*MOT:	oh . 70300_70890
+*MOT:	do you want more ? 72490_73700
+*CHI:	do you want more ? [+ per] 73870_75370
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*AAC:	MORE . 75530_78260
+%xPS:	P
+*MOT:	more . 77370_78120
+*MOT:	okay more Allan Walker . 79330_81080
+*CHI:	&=hums . 109520_111090
+*AAC:	MORE . 112130_113980
+%xPS:	P
+*MOT:	more ? 112890_113480
+*CHI:	more ? [+ per] 113670_114340
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	okay more . 114410_115460
+*AAC:	MORE . 146870_147740
+%xPS:	P
+*MOT:	you want more ? 147400_148600
+*MOT:	okay . 149440_150110
+*AAC:	MORE . 179710_182240
+%xPS:	P
+*MOT:	more . 182160_182860
+*MOT:	all done . 214900_215810
+*AAC:	MORE . 217380_221310
+%xPS:	S
+*CHI:	no . 219160_220910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	more ? 220860_221520
+*MOT:	(o)kay more . 222270_223060
+*MOT:	finished [/] finished . 246760_249190
+*MOT:	do you want more ? 250850_252240
+*MOT:	CHILDNAME do you want to listen about universe ? 252630_256890
+*MOT:	let's search universe . 257420_258970
+*MOT:	okay . 259710_260440
+*MOT:	oh look at that . 263480_265030
+*AAC:	MORE . 291970_294090
+%xPS:	P
+*MOT:	you want more ? 292830_293940
+*MOT:	you know, want to know the universe ? 294010_296080
+*MOT:	(o)kay . 297590_298380
+*MOT:	all done . 318490_319280
+*CHI:	all done . [+ per] 319700_320440
+%xDN:	CHI-Speech-ND
+*AAC:	FINISHED . 325440_328730
+%xPS:	P
+*CHI:	xxx . 326530_328780
+*MOT:	finished ? 328870_329550
+*MOT:	all done ? 331610_332600
+*MOT:	okay . 333710_334680
+*CHI:	&=moans . 335450_336440
+@End

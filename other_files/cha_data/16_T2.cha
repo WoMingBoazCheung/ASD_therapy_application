@@ -1,0 +1,173 @@
+@UTF8
+@PID:	11312/a-00082328-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;03.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	16_T2, video
+*COD:	C . 1_340360
+*MOT:	CHILDNAME . 1240_2630
+*CHI:	I want . 1240_2630
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	WAIT . 5740_7110
+%xPS:	CHI-AAC-P
+*MOT:	wait, okay I wait . 6120_8070
+*CHI:	na di eh . 8260_9790
+%xDN:	CHI-Speech-ND
+*MOT:	give you two minutes, okay ? 9400_12970
+*CHI:	&=hums . 12880_13830
+*CHI:	na di eh oh neh a riu eh .  15360_20440
+%xDN:	CHI-Speech-ND
+*CHI:	wee . 21980_23160
+%xDN:	CHI-Speech-ND
+*CHI:	is that a tray ? 27530_28830
+%xDN:	CHI-Speech-ND
+*CHI:	wee . 30310_31530
+%xDN:	CHI-Speech-ND
+*MOT:	&=hums . 96980_98400
+*CHI:	um weh I really say is we need to uh establi . 102410_113030
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME . 113020_114580
+*CHI:	really that xxx . 114690_117100
+%xDN:	CHI-Speech-ND
+*MOT:	it's xxx . 117550_119030
+*CHI:	&=laughs . 118930_120370
+*CHI:	no . 120470_121470
+%xDN:	CHI-Speech-X
+*MOT:	binini lis .  120910_123040
+*CHI:	no . 122820_123610
+%xDN:	CHI-Speech-X
+*MOT:	xxx . 126060_127470
+*CHI:	oh nie . 127000_128740
+%xDN:	CHI-Speech-ND
+*CHI:	I really couldn't fix . 129130_130840
+%xDN:	CHI-Speech-ND
+*MOT:	xxx wow good+job .  132090_136470
+*CHI:	xxx . 133740_136470
+%xDN:	CHI-Speech-ND
+*CHI:	woah . 137450_138520
+%xDN:	CHI-Speech-ND
+*MOT:	xxx . 139620_140990
+*MOT:	Lisa I will help you with one . 144970_147140
+*CHI:	help you do one . 147600_149540
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	yes . 148980_149800
+*CHI:	&=cries . 150550_151730
+*MOT:	very good . 151550_152680
+*CHI:	let's +... 152490_153190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=cries no . 154380_156690
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yes you're xxx . 157470_159560
+*CHI:	no ah neya ereew . 159630_163380
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	wow good+job CHILDNAME . 163410_165410
+*MOT:	look I will help you with another one . 165520_168430
+*CHI:	oo . 170310_171190
+%xDN:	CHI-Speech-ND
+*MOT:	good+job . 170860_172060
+*MOT:	oh . 176720_178330
+*CHI:	&=other . 177560_178830
+%xgco:	Child high fives parent .
+%xIS:	CHI-Gesture-I
+*CHI:	oh . 180730_181670
+%xDN:	CHI-Speech-ND
+*MOT:	ei . 182140_182770
+*MOT:	xxx . 183410_187800
+*CHI:	niesi . 183840_184700
+%xDN:	CHI-Speech-ND
+*CHI:	&=whimpers . 187900_188900
+*MOT:	okay let's do this . 194580_196130
+*CHI:	uh not this &=cries .  194980_200480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	xxx . 199810_201970
+*CHI:	nos this, we need to stand .  201130_205830
+%xDN:	CHI-Speech-ND
+*MOT:	good+job xxx . 206940_208840
+*CHI:	we need to establish trade . 209620_213410
+%xDN:	CHI-Speech-ND
+*MOT:	good . 213300_214300
+*CHI:	we need to stop the trade . 215980_219790
+%xDN:	CHI-Speech-ND
+*MOT:	xxx . 220580_223300
+*CHI:	not the . 221210_222380
+%xDN:	CHI-Speech-ND
+*MOT:	no [/] no [/] no  where's the xxx ? 223760_226310
+*MOT:	good+job . 229150_231000
+*CHI:	xxx . 230680_233340
+%xDN:	CHI-Speech-ND
+*MOT:	good+job . 234310_235500
+*MOT:	what's that CHILDNAME ? 236710_237960
+*MOT:	one . 244870_245730
+*CHI:	oot . 247140_248000
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 250390_252010
+%xDN:	CHI-Speech-ND
+*MOT:	very good . 252090_253990
+*CHI:	kusmeh . 253370_254630
+%xDN:	CHI-Speech-ND
+*MOT:	good+job CHILDNAME [/] CHILDNAME . 255110_258120
+*CHI:	sapsmies . 255800_257140
+%xDN:	CHI-Speech-ND
+*MOT:	let's do another one . 259410_261060
+*CHI:	&=cries no [/] no [/] no [/] no [/] no .   260770_272340
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	hey <don't pick your nose> [/] don't pick your nose . 262860_266800
+*MOT:	you don't wanna do xxx ? 268980_270650
+*MOT:	no ? 271490_272380
+*CHI:	no [/] no .  272640_276770
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay . 274640_275500
+*MOT:	no or yes ? 277340_278820
+*CHI:	no . 278740_279500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no okay . 279670_280800
+*MOT:	just ai xxx . 281370_283480
+*CHI:	no [/] no .  283650_286020
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	xxx the bubbles . 286400_287690
+*CHI:	&=cries . 288260_289380
+*MOT:	now here . 294280_295430
+*MOT:	okay your turn . 295580_296620
+*MOT:	wow good+job . 298020_300370
+*CHI:	&=cries . 298820_299530
+*MOT:	wow nar . 301960_303390
+*MOT:	one more . 307560_308640
+*CHI:	&=cries . 308920_310180
+*MOT:	xxx . 310530_312080
+*CHI:	come on . 314100_315490
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums . 316960_317890
+*MOT:	and then finished . 318160_319840
+*CHI:	finish ? 319900_320970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	finished . 323020_323880
+*CHI:	finished &=moans .  324100_326740
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	CHILDNAME . 326830_327760
+*CHI:	&=breathes finished . 328070_329900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	FINISHED . 328580_330260
+%xPS:	CHI-AAC-P
+*MOT:	okay thank+you xxx . 330650_334410
+*CHI:	&=cries esa . 337300_339650
+%xDN:	CHI-Speech-ND
+*MOT:	I will give you . 338480_340360
+@End

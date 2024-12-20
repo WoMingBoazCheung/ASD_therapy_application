@@ -1,0 +1,394 @@
+@UTF8
+@PID:	11312/a-00082278-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;07.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	05_T1_1, video
+*COD:	C . 1_311007
+*CHI:	wa wa gu yeah okay note . 1_4960
+%xDN:	CHI-Speech-ND
+*AAC:	No AAC use, absence of AAC device . 20_870
+*MOT:	www . 780_1470
+%xPCO:	parent speaks to person behind the camera .
+*MOT:	okay [/] okay  what's this ? 3920_6690
+*CHI:	globe . 6700_7400
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	the globe that's the earth the globe okay what's this ? 7510_10280
+*CHI:	nake . 12410_13260
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'snake .'
+*MOT:	that's not a snake that's a seashell . 13680_15400
+*CHI:	that's a boat . 15370_16740
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	that's a boat very good what's this ? 16770_18310
+*CHI:	butterfly . 18750_19260
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	butterfly very good what's that ? 19390_21090
+*CHI:	binocular . 21430_21940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	binocular good what's that ? 22000_23680
+*MOT:	a what ? 24500_25230
+*CHI:	chun . 25550_26000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	that's a chick it's a baby chick . 26280_28220
+*MOT:	binocular, wait what's thi(s), let's see let's go back here .  29210_32300
+*MOT:	do you know what's this ? 32990_35630
+*CHI:	coconu non keech non jick . 33650_36500
+%xDN:	CHI-Speech-ND
+*MOT:	okay . 37540_38270
+*CHI:	uh uh . 37550_38240
+%xDN:	CHI-Speech-ND
+*MOT:	what's this ? 38720_39670
+*CHI:	&=hums . 39300_39900
+*MOT:	what's, what page are we going to ? 40540_42640
+*CHI:	uh yeah . 41850_43210
+%xDN:	CHI-Speech-ND
+*MOT:	okay . 43360_43970
+*CHI:	&=hums . 43750_44460
+*MOT:	CHILDNAME what's this ? 44410_45660
+*CHI:	&=moving . 45040_46630
+%xIS:	CHI-Gesture-S
+*MOT:	what's that ? 46320_47180
+*CHI:	tractor . 47100_47490
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	tractor very good what's that ? 47920_49380
+*CHI:	foon . 50140_50820
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what is foon ? 50800_51830
+*CHI:	meh . 51770_52400
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what's this ? 52290_53110
+*MOT:	what's that ? 53940_54710
+*CHI:	&=breathes . 54920_55880
+*MOT:	bak@o [/] bak@o [/] bak@o  what's that ? 55860_56930
+%xPCO:	parent is imitating a chicken .
+*MOT:	okay that's a chicken what's this ? 57920_59370
+*CHI:	le . 59160_59670
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'leaf' .
+*MOT:	a leaf good what's this ? 59580_60930
+*CHI:	a poon . 60790_61950
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'spoon' .
+*MOT:	a spoon ? 61780_62278
+*MOT:	it's a lemon . 62278_62870
+*MOT:	what's this ? 63120_63910
+*CHI:	a pot . 64030_64770
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	a pot ? 64790_65316
+*MOT:	it's a cup what's that ? 65316_66520
+*MOT:	you know what that is . 67540_68530
+*CHI:	da ga hee . 68920_71530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	it's a clothespin . 70820_72100
+*CHI:	ne na . 72110_73610
+%xDN:	CHI-Speech-ND
+*MOT:	what's this ? 72810_73810
+*MOT:	what animal is that ? 74220_75370
+*CHI:	wa &=breathes . 75430_76680
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what is this ? 76810_77930
+*MOT:	what's this ? 78570_79500
+*CHI:	&=hums . 79120_81900
+*MOT:	that's a dog . 80000_81020
+*MOT:	what's this ? 81300_82140
+*CHI:	pig . 82000_82520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	piggy bank good+job what's that ? 82710_84560
+*CHI:	&=groans vrawberry . 83920_85840
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child ios approximating 'strawberry' .
+*MOT:	strawberry very good what's that ? 85840_87550
+*CHI:	apple . 87570_88300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	apple ? 88270_88620
+*MOT:	it's a tomato . 88620_89570
+*CHI:	gla . 89860_90390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'glasses' .
+*MOT:	glasses sunglasses . 90660_91780
+*MOT:	do you know what this is ? 92000_93080
+*CHI:	xxx . 93750_94580
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	that's a spider . 94480_95210
+*MOT:	I know you know what this is . 95900_97100
+*CHI:	butterfly . 96950_97880
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	butterfly very good do you know what this is ? 97700_99250
+*CHI:	xxx . 98690_99480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	it's a lizard . 99790_100490
+*MOT:	what's this ? 102170_103140
+*CHI:	star . 103020_103580
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	star very good what's this ? 104040_105790
+*CHI:	brella . 106660_107270
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'umbrella' .
+*MOT:	umbrella very good what's this ? 107160_108730
+*CHI:	button . 109700_110330
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	button very good what's thi(s), do you know what this +/. 110150_112450
+*CHI:	tickle . 113120_113750
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	<tickle time> [/] tickle time  okay . 113830_117180
+*CHI:	undi time . 116750_117980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	do you know what +/. 117660_118530
+*CHI:	giant . 118460_119230
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	giant . 119130_119690
+*CHI:	bu . 119820_120350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'button' .
+*MOT:	giant button . 120320_121580
+*MOT:	what's that ? 121790_122260
+*CHI:	shoe . 122380_122730
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	shoe that's good, it's a sneaker . 122750_124060
+*CHI:	dar . 124110_124520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'star'
+*MOT:	star . 124580_125350
+*MOT:	those are cherries . 125760_127030
+*MOT:	and that's a button let's try another page . 127800_129650
+*MOT:	what's that ? 130140_130960
+*CHI:	no vu . 131350_132080
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what's that ? 132320_132770
+*CHI:	never . 132970_133560
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	that's a hairbrush . 133600_134750
+*MOT:	do you know what that is ? 135590_136800
+*MOT:	that's a hamster . 137410_138610
+*MOT:	what's that ? 138760_139190
+*CHI:	balloon . 139270_139930
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	balloon very good what's that ? 140010_141370
+*MOT:	for your hair . 141970_142540
+*CHI:	giant . 142740_143540
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	giant ? 143540_144070
+*CHI:	comb . 144400_145000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	giant comb good . 145010_146300
+*MOT:	<what's this> [/] what's this ? 146770_149360
+*CHI:	vuch . 150300_151660
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	the giant comb . 151860_153130
+*MOT:	what's this ? 153440_154180
+*MOT:	it's the hot air balloon . 154950_156220
+*MOT:	what's that ? 156530_157330
+*CHI:	chick . 157930_158600
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	chick very good what's that ? 158840_159960
+*CHI:	cat . 160120_160640
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	cat . 160650_161220
+*CHI:	sheep . 161270_161840
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	that's a moose not a sheep but close what's that ? 162000_164440
+*CHI:	zippy scissor . 164660_165510
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	zippy scissors okay that's good . 165670_167730
+*CHI:	hee . 166990_167570
+%xDN:	CHI-Speech-ND
+*MOT:	let's see what's next ? 168040_169390
+*MOT:	oh there's lots of new stuff lots of new animals on this page <do you know what that is> [/] do you know what that is ? 169780_175000
+*CHI:	xxx . 173160_174020
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	do you know what animal that is ? 176620_178210
+*CHI:	xxx Coconutty . 177710_179990
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you're not your Coconutty_Monkey do you know what animal that is ? 179750_182740
+*CHI:	&=breathes . 184530_185310
+*MOT:	okay let's try another, okay let's try this page . 184880_189050
+*CHI:	ay jaba hi gawa . 185970_188470
+%xDN:	CHI-Speech-ND
+*MOT:	what do you recognize on this page what's this ? 189730_192330
+*MOT:	that's the seahorse . 193320_194480
+*MOT:	you know what that is . 195660_196450
+*CHI:	ba [/] ba [/] ba  binocule . 196460_198560
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'binoculars' .
+*MOT:	binocular very good . 198820_200110
+*MOT:	okay let's try another page xxx page . 200200_202670
+*CHI:	I &=breathes cominailawkin da yin juk . 200820_205170
+%xDN:	CHI-Speech-ND
+*MOT:	<what's this> [/] what's this ?  202940_205380
+*MOT:	you wanna, okay which page do you wanna do ? 205630_207880
+*MOT:	no that's, there's no pages in between . 208570_210750
+*CHI:	uh &=breathes . 208570_210750
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 211020_211950
+%xDN:	CHI-Speech-ND
+*CHI:	tickle . 213510_214330
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	tickle . 214480_215130
+*CHI:	&=snorts . 214710_215130
+*MOT:	no break okay you said this was, what is this ? 215310_217520
+*CHI:	monkey . 219150_219760
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	monkey . 219930_220520
+*MOT:	do you know what this is ? 220630_221860
+*MOT:	it's a monkey and another monkey . 222760_224320
+*MOT:	do you know what the green one is ? 224700_225680
+*CHI:	nother . 225340_226060
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximaing 'another' .
+*MOT:	never ? 226390_227120
+%xPCO:	parent interprets child's speech as 'never' .
+*CHI:	ma . 227120_227620
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'monkey' .
+*MOT:	monkey . 227830_228520
+*CHI:	nover . 228700_229300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximaing 'another' .
+*MOT:	nu, another monkey very good that's right that's another monkey . 229420_233410
+*MOT:	do you know what the green one is ? 234050_235540
+*CHI:	&=breathes . 235700_236410
+*CHI:	tickle . 236600_237490
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=laughs . 237710_241330
+*MOT:	&=breathes . 237710_241330
+*MOT:	do you know what the green one is ? 241740_243430
+*CHI:	&=groans tickle . 243440_244790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what's the green one ? 244490_245700
+*CHI:	huh . 245900_246520
+%xDN:	CHI-Speech-ND
+*MOT:	we did it before is it a snake ? 246520_248410
+*CHI:	&=laughs . 248580_249750
+*CHI:	&~ti . 250760_251420
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	www . 251110_253210
+%xPCO:	parent speaks to person behind the camera .
+*CHI:	tickle &=snorts . 252990_254530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay let's do a little bit more and then we'll be on to the next one alright let's see here . 253680_258810
+*MOT:	do you know what this is ? 259440_260740
+*CHI:	&=moans . 259580_260330
+*CHI:	&=moving . 260910_262070
+%xIS:	CHI-Gesture-S
+*MOT:	okay what's that ? 262030_262700
+*CHI:	apple . 263940_264480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	apple . 264650_265270
+*MOT:	<what's that> [/] what's that ? 266550_269600
+*CHI:	&=breathes a ball . 269630_271520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	a ball what's that ? 271180_272370
+*CHI:	yarn . 272620_273160
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	a ball of yarn it's just a ball but okay what's this ? 273680_276200
+*CHI:	uh [/] uh . 274590_275380
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	ball . 276570_277180
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	ball of yarn . 277270_278350
+*MOT:	what's this ? 278910_279760
+*CHI:	banani . 280580_281190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'banana' .
+*MOT:	a banani . 281420_282040
+*CHI:	&=hums . 282150_283340
+*MOT:	do you know what, what that is ? 283940_285680
+*MOT:	okay you take me to the page you wanna go to . 286660_289110
+*CHI:	gogito . 288060_288910
+%xDN:	CHI-Speech-ND
+*CHI:	&=hums . 289530_290560
+*MOT:	what's this ? 291850_292680
+*CHI:	&=moving . 292060_293880
+%xIS:	CHI-Gesture-S
+*MOT:	what's that ? 293410_294080
+*MOT:	s@l u@l n@l what's that ? 295150_296670
+*CHI:	hun . 296840_297390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximaing 'sun' .
+*MOT:	sun very good <what's this> [/] what's this ?  297530_300150
+*CHI:	come on . 298510_299350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=moving . 299960_302010
+%xIS:	CHI-Gesture-S
+*CHI:	uh . 299960_302010
+%xDN:	CHI-Speech-ND
+*MOT:	what's that ? 302340_303030
+*CHI:	again . 303090_303710
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	a what ? 304060_304770
+*CHI:	tickle . 305170_305840
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	it looks like a blanket but it's a quilt . 305630_307560
+*MOT:	www . 308240_310650
+%xPCO:	person off camera speaks .
+*CHI:	xxx . 308240_310650
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+@End

@@ -1,0 +1,64 @@
+@UTF8
+@PID:	11312/a-00082317-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|3;01.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	14_T1_2, video
+*COD:	C . 1_370480
+*AAC:	No AAC use , no AAC system present . 1_2000
+*MOT:	ei . 3290_4120
+*MOT:	okay . 8430_9460
+*MOT:	wow . 11760_12630
+*MOT:	the elephant . 24720_26120
+*MOT:	elephant . 28320_29340
+*CHI:	oo . 50660_51840
+%xDN:	CHI-Speech-ND
+*MOT:	okay this is cab . 53010_54970
+*MOT:	this one ? 59970_61130
+*MOT:	truck, that's truck eh .  63150_66490
+*MOT:	nommy ice+cream . 76080_77920
+*MOT:	yup . 87330_88220
+*MOT:	look at that . 104960_106550
+*MOT:	okay sit here . 112370_114750
+*MOT:	xxx something . 159650_161470
+*MOT:	okay . 181430_182550
+*MOT:	I look for your xxx . 183170_185250
+*MOT:	ox . 189890_190770
+*MOT:	okay cheetup . 192300_193940
+*MOT:	bus a school bus . 205150_206780
+*MOT:	police car . 216590_217990
+*CHI:	um . 239810_241110
+%xDN:	CHI-Speech-ND
+*MOT:	oh+my+god . 241540_243620
+*MOT:	alright let's pack all of them . 245030_248020
+*MOT:	pack that . 251130_252450
+*MOT:	okay . 254860_255810
+*MOT:	oo, uh oh . 259190_263560
+*CHI:	oh . 266530_267500
+%xDN:	CHI-Speech-ND
+*CHI:	a . 269210_270190
+%xDN:	CHI-Speech-ND
+*MOT:	okay let's make it a balloon . 271190_275650
+*MOT:	balloon . 289080_290410
+*MOT:	balloon . 296290_297570
+*CHI:	&=grunts . 299190_300350
+*CHI:	&=squeals . 304260_306520
+*CHI:	flaing . 308550_310130
+%xDN:	CHI-Speech-ND
+*CHI:	uh &=breathes . 314370_317280
+%xDN:	CHI-Speech-ND
+*MOT:	okay let me get the tablet . 315900_318940
+*MOT:	tada . 330100_331800
+*MOT:	a@l . 340870_341780
+*MOT:	a@l . 344080_344890
+*MOT:	write a@l . 352050_353700
+*CHI:	xxx . 357100_359040
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME can we write a@l b@l c@l ? 358690_362370
+*MOT:	here . 364530_365180
+*CHI:	&=hums . 366130_367670
+@End

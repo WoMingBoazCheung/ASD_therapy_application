@@ -1,0 +1,68 @@
+@UTF8
+@PID:	11312/a-00082298-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|4;11.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	10_T1_1, video
+*AAC:	No observed child AAC use . 950_4000
+*COD:	C . 1000_120020
+*MOT:	is that a red car ? 3430_4870
+*MOT:	is this a red car ? 11150_12750
+*MOT:	this one's a red car . 16210_17750
+*MOT:	look . 18340_19130
+*MOT:	red car ? 20040_21100
+*CHI:	xxx . 21300_22340
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	good+job . 22790_23870
+*MOT:	baby we're gonna stay in here okay ? 23970_25900
+*MOT:	you just went pee_pee . 27220_28660
+*CHI:	pee_pee . 33950_35310
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	again ? 35330_36070
+*CHI:	pee_pee ? 36110_37130
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	the toilet was clogged when we left they're fixing it . 37170_39380
+*CHI:	&=squeals . 39410_40160
+*MOT:	I know baby but there's someone fixing the toilet right now . 40190_43170
+*MOT:	do you wanna play with uh your animals ? 52490_56220
+*MOT:	you want your dinosaurs ? 56470_58920
+*CHI:	&=laughs . 59280_60890
+*MOT:	what ? 61350_62330
+*MOT:	do you wanna play with your dinosaurs ? 110810_112440
+*COD:	U . 120020_136490
+*COD:	C . 136500_254700
+*CHI:	xxx . 140150_141970
+%xDN:	CHI-Speech-ND
+*MOT:	hello ? 192514_193102
+*MOT:	you just wanna watch T_V ? 195130_197020
+*MOT:	xxx baby . 200910_203650
+*MOT:	www . 230070_231490
+%xPCO:	parent speakers to researcher .
+*COD:	U . 254800_297040
+*COD:	C . 297070_309870
+*MOT:	hey babe xxx . 308200_311020
+*COD:	U . 309890_344960
+*COD:	C . 345000_485000
+*CHI:	we can wei xxx . 350280_352060
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	can wei . 352440_353850
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what do you want ? 353990_355130
+*CHI:	xxx . 354920_356680
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay but you have to wait . 356210_358310
+*CHI:	okay . 358410_359100
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	do you wanna play with your trains xxx ? 407140_409460
+@End

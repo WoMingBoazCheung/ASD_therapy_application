@@ -1,0 +1,209 @@
+@UTF8
+@PID:	11312/a-00082310-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|4;09.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	12_T2, video
+*COD:	C . 1_204330
+*MOT:	this is +... 1130_3290
+*CHI:	++ a cheese [/] cheese . 3410_5280
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	juice, a juice . 3430_5290
+*MOT:	this is juice . 5580_6540
+*CHI:	&=hums poy . 6930_9220
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child approximates pour .
+*MOT:	pour [/] pour  so we're gonna pour okay ? 8700_11500
+*CHI:	&=laughs . 10420_11850
+*MOT:	CHILDNAME xxx okay pour, pour the juice (o)kay . 11670_15940
+*MOT:	let's <pour juice> [/] pour juice . 20640_25450
+*MOT:	with ice, this . 26250_28740
+*CHI:	xxx juice . 26870_28000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	juice . 29200_30050
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	juice give me the juice . 30010_31680
+*MOT:	can I have the juice ? 32070_33600
+*MOT:	CHILDNAME the juice . 34670_36660
+*MOT:	no [/] no  this . 38720_41530
+*AAC:	POUR . 41850_44550
+%xPS:	CHI-AAC-P
+*MOT:	pour, this is pour we're not pouring . 43690_46110
+*MOT:	you're drinking your juice . 46850_47750
+*MOT:	can I have the juice ?  47800_48710
+*MOT:	yes juice give me the juice thank+you . 50260_54100
+*MOT:	juice bring me the juice . 54200_56660
+*AAC:	JUICE . 55340_56930
+%xPS:	CHI-AAC-P
+*MOT:	this ? 58290_58920
+*CHI:	juice . 58920_59660
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	juice, this ? 59730_60560
+*CHI:	juice . 60950_61600
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	pour . 61950_62540
+*AAC:	JUICE . 62340_64010
+%xPS:	CHI-AAC-S
+*MOT:	juice xxx drink your juice okay ? 63990_67300
+*CHI:	&=laughs . 64650_67250
+*MOT:	babies . 67430_68930
+*MOT:	ye, pour this is pour . 70050_71490
+*MOT:	this is not pour okay ? 73010_74780
+*MOT:	so <let's pour> [/] let's pour  do you want more ? 74850_77360
+*MOT:	CHILDNAME do you want more ? 77730_79560
+*MOT:	CHILDNAME look [/] look . 79630_81100
+*MOT:	want more juice ? 81430_82700
+*MOT:	look you pour, pour it . 82760_84090
+*MOT:	pour more . 85560_86600
+*MOT:	<good+job> [/] good+job  so take your juice .  87650_91770
+*MOT:	can you give me juice, can I drink some more ? 93550_96180
+*MOT:	<can I drink> [/] can I drink ?  97020_100140
+*AAC:	JUICE . 99450_102240
+%xPS:	CHI-AAC-S
+*MOT:	juice it's not juice . 101440_103900
+*AAC:	POUR . 103050_105900
+%xPS:	CHI-AAC-S
+*MOT:	pour [/] pour . 105110_106840
+*MOT:	CHILDNAME look xxx this .  108450_111100
+*MOT:	juice . 113120_114010
+*MOT:	and this ? 114900_116030
+*MOT:	what is this ? 117480_118420
+*CHI:	xxx . 118970_119620
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	xxx CHILDNAME . 120260_122410
+*MOT:	can I have it ? 123430_124950
+*CHI:	&=hums . 124700_125620
+*MOT:	can I have it CHILDNAME, can I drink some more ? 125750_127920
+*CHI:	&=hums . 128210_128740
+*MOT:	Mommy should drink some more ? 128270_129990
+*MOT:	can I drink your juice ? 130100_131620
+*CHI:	&=laughs . 131770_133010
+*MOT:	can I drink it ? 132360_133660
+*CHI:	no . 134550_135530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=hums . 135360_136530
+*MOT:	&=hums sweet . 137710_139450
+*AAC:	xxx . 139790_142430
+%xPS:	CHI-AAC-S
+*MOT:	juice . 140020_140470
+*MOT:	xxx no . 140850_143940
+*CHI:	no . 142470_143710
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	it's sweet okay give me juice . 144440_145760
+*MOT:	where is the juice ? 146160_147580
+*CHI:	here . 147660_148480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	this is juice [/] juice . 148220_150490
+*AAC:	xxx . 149050_153350
+%xPS:	CHI-AAC-S
+*MOT:	pour . 151440_152090
+*MOT:	pour okay pour this is pour . 152160_153620
+*CHI:	xxx . 153930_154240
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	pour, wait don't pour yet . 154360_156030
+*MOT:	give me the juice . 156090_156610
+*MOT:	juice [/] juice [/] juice .  157810_159640
+*AAC:	POUR JUICE . 159980_164830
+%xPS:	CHI-AAC-P
+*CHI:	sie . 159980_161610
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	juice grab it . 161260_162890
+*MOT:	can I have juice, no [/] no [/] no  pour, this is pour, I want xxx . 162960_168430
+*CHI:	&=laughs .  164490_170000
+*MOT:	okay . 168650_169060
+*CHI:	&=laughs . 171230_173120
+*MOT:	CHILDNAME, juice . 171430_172880
+*MOT:	look . 173340_173880
+*MOT:	juice . 174050_174810
+*CHI:	juice . 174810_175390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	pour . 175380_176200
+*CHI:	a . 176610_177360
+%xDN:	CHI-Speech-ND
+*MOT:	okay, plain juice . 176970_178360
+*MOT:	juice . 179220_180000
+*MOT:	where is your juice, where is it ? 180260_181760
+*MOT:	where is the juice, CHILDNAME where is it ? 182310_183990
+*MOT:	where is it ? 185390_186180
+*MOT:	give it to me . 186290_186950
+*AAC:	POUR JUICE . 188310_200540
+%xPS:	CHI-AAC-P
+*MOT:	good+job . 188540_190740
+*MOT:	this is called juice [/] juice . 190920_192650
+*MOT:	give it to me, can I have the juice ? 192780_195120
+*MOT:	CHILDNAME can I have it ? 196070_197400
+*MOT:	good+job this is pour . 198480_201950
+*CHI:	&=hums . 201520_202620
+*MOT:	okay CHILDNAME you come and pour . 202500_204390
+*COD:	U . 204340_234300
+*COD:	C . 234310_336640
+*MOT:	xxx . 237230_244770
+*MOT:	okay there you go . 250960_252120
+*MOT:	xxx . 252300_253910
+*MOT:	pour, juice, pour juice . 253970_259570
+*MOT:	I'm gonna pour juice . 260400_261800
+*CHI:	pour juice . 262870_265080
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	xxx pour like this . 266990_269160
+*MOT:	it's okay . 269560_270600
+*CHI:	a [/] a . 270680_271470
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	(o)kay here you go, juice . 271220_272990
+*CHI:	a juice . 273520_274640
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	say <thank+you> [/] thank+you .  274280_279160
+*MOT:	thank+you, can I have my juice ? 279920_282370
+*MOT:	thank+you, no [/] no [/] no  don't give me the pour give me the juice, can I have my juice ? 283090_288180
+*AAC:	POUR JUICE . 285480_288800
+%xPS:	CHI-AAC-P
+*MOT:	this is my juice (o)kay ? 289440_290870
+*CHI:	&=hums . 290570_291280
+*MOT:	this is my juice . 292400_293960
+*MOT:	can I have my juice ? 294680_296180
+*CHI:	&=hums . 296010_296960
+*AAC:	JUICE . 296450_299760
+%xPS:	CHI-AAC-P
+*MOT:	can I have it ? 296610_297590
+*CHI:	&=hums . 298370_299070
+*MOT:	thank+you <drink your juice> [/] drink your juice .  298640_303100
+*CHI:	&=hums . 301460_302160
+*MOT:	CHILDNAME is it sweet ? 306770_308790
+*MOT:	CHILDNAME ? 309630_310300
+*MOT:	sweet ? 310560_311580
+*CHI:	&=hums . 311750_312240
+*MOT:	the juice is good ? 312450_313760
+*CHI:	&=hums . 313640_314190
+*MOT:	xxx . 314250_314950
+*MOT:	this juice, you like it ? 315350_317660
+*MOT:	okay have your juice . 318380_320830
+*MOT:	have it . 321230_322120
+*MOT:	xxx . 322300_323850
+*MOT:	drink your juice . 325090_326530
+*MOT:	xxx juice . 326950_329420
+*AAC:	JUICE . 327290_331540
+%xPS:	CHI-AAC-S
+*MOT:	what is this ? 329590_330530
+*CHI:	&=hums . 330710_331360
+*MOT:	CHILDNAME what is it ? 331490_333040
+*MOT:	CHILDNAME look . 335080_336640
+@End

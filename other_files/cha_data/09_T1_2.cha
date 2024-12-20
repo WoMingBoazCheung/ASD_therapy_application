@@ -1,0 +1,216 @@
+@UTF8
+@PID:	11312/a-00082294-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	09_T1_2, video
+*COD:	C . 1_44000
+*AAC:	No AAC use , no AAC system present . 20_1030
+*MOT:	B@l is for +... 2610_3560
+*CHI:	the end . 5040_6360
+%xDN:	CHI-Speech-ND
+*MOT:	the end . 6370_7530
+*MOT:	what is Z@l for ? 8950_10230
+*MOT:	B@l is for +... 11850_13120
+*MOT:	come show Mommy your block .  14000_15210
+*CHI:	what you say ? 15010_16100
+%xDN:	CHI-Speech-X
+*MOT:	I said what color, what color is, can I see, what color is your block ? 16220_19450
+*CHI:	xxx . 17250_17920
+%xDN:	CHI-Speech-X
+*MOT:	yes what color is your block ? 20530_22630
+*MOT:	yes . 23640_24180
+*CHI:	&=hums . 24590_26090
+*MOT:	do you wanna come play with your, you wanna come play with your numbers board ? 25390_28490
+*CHI:	&=hums . 28450_28810
+*MOT:	do you wanna come play with your numbers board yes or no ? 29970_32800
+*CHI:	&=hums . 31120_31780
+*CHI:	&=hums yes . 32300_33570
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	yes okay you get some numbers, pick out some numbers please . 33520_37060
+*MOT:	no okay we don't have to, what do you wanna play ? 40440_42810
+*CHI:	&=hums . 43370_44000
+*COD:	U . 44000_70600
+*COD:	C . 70600_95000
+*MOT:	okay what numbers can we have, come tell me . 74820_77570
+*MOT:	what numbers do you see ? 77620_78790
+*MOT:	what numbers can you see ? 83520_85050
+*COD:	U . 95000_174480
+*COD:	C . 174480_499560
+*MOT:	www . 174860_180010
+%xPCO:	parent speaks to camera .
+*CHI:	&=hums . 175130_176280
+*MOT:	www . 180010_183480
+*MOT:	what's, what number do you have now, can you show Mommy, what number is that ? 188160_191490
+*MOT:	&=gasps that's a six . 191530_192870
+*MOT:	is the six spooky too ? 193000_194590
+*CHI:	oo . 194570_194960
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 196540_197590
+%xDN:	CHI-Speech-ND
+*MOT:	spooky . 197910_198770
+*CHI:	&=hums Tilly .  198790_200110
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	Tilly, do you love Tilly ? 200410_202390
+*CHI:	&=hums xxx . 201310_203180
+%xDN:	CHI-Speech-ND
+*MOT:	do you love Tilly ? 203310_204280
+*CHI:	xxx . 205910_207320
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 208140_210040
+%xDN:	CHI-Speech-ND
+*CHI:	volm ay six . 212600_214620
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	zombie six . 216030_217900
+*CHI:	it's a zombie . 220280_221820
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	zombie six, it's a zombie six . 221980_225050
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	can we make a zombie equation ? 227680_229390
+*MOT:	can we do zombie three plus zombie two equals zombie five ? 230760_237220
+*MOT:	oh you got another five, good+job high+five . 240010_242140
+*CHI:	&=other . 241420_243190
+%xgco:	Parent says "good job, high five' and holds her hand up ot child . Child high fives .
+%xIS:	CHI-Gesture-I
+*MOT:	yeah . 242930_243980
+*CHI:	seven . 247140_247790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you want me to find a seven, I'll look for a seven . 249790_251740
+*CHI:	&=hums . 251660_252280
+*MOT:	yes . 252340_253250
+*CHI:	&=hums . 253160_253650
+*MOT:	Stefans . 253640_254650
+*CHI:	seven . 254670_255520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	oh . 260800_261470
+%xDN:	CHI-Speech-ND
+*CHI:	oh [/] oh  &=hums . 262220_264620
+%xDN:	CHI-Speech-ND
+*CHI:	&=hums . 264860_265740
+*CHI:	da . 266250_267120
+%xDN:	CHI-Speech-ND
+*CHI:	&=hums . 269430_270600
+*MOT:	CHILDNAME what else is spooky ? 270530_272040
+*CHI:	&=hums . 272050_272960
+*MOT:	what other things are spooky ? 272580_273960
+*CHI:	xxx &=hums . 274900_275990
+*CHI:	xxx &=hums . 277580_279030
+%xDN:	CHI-Speech-ND
+*MOT:	where you going ? 279020_279610
+*MOT:	come sit down . 279680_280540
+*CHI:	datch &=hums datch [/] datch .  281830_284480
+%xDN:	CHI-Speech-ND
+*MOT:	you wanna read a book ? 285980_287520
+*CHI:	yes no . 287810_288910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	or would you, no okay . 288460_290060
+*MOT:	cause we have lots of your favorite books, we have My_Friend_Is_Sad and Happy_Pig_Day . 290990_295560
+*CHI:	meenay &=gasps . 295060_296320
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	can you read one to me ? 296390_297600
+*CHI:	yeah . 297170_297670
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	which one ? 297850_298340
+*MOT:	this one, can you read a little bit to me ? 300000_301460
+*MOT:	no okay back to number, that's okay . 303410_305330
+*CHI:	&=hums . 304250_305530
+*CHI:	Mario game . 306540_307650
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	Mario game ? 309300_310420
+*MOT:	what's that, what's that number ? 322980_324560
+*CHI:	&=hums . 329050_330130
+*CHI:	&=hums cat . 332670_333900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums ay ah . 334380_336570
+%xDN:	CHI-Speech-ND
+*MOT:	here honey why don't you use your chomp for a minute ? 336720_338630
+*MOT:	there you go chew [/] chew . 338710_340500
+*CHI:	xxx &=hums . 341170_343100
+%xDN:	CHI-Speech-ND
+*CHI:	yeah . 343430_344600
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums ah . 346990_349300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	do you, should we play, do you wanna play magnets ? 349430_352600
+*CHI:	may &=groans . 349930_352010
+%xDN:	CHI-Speech-ND
+*MOT:	(o)kay let's get our magnets maybe you can build something . 353570_356130
+*MOT:	you gonna build something with the magnets ? 356160_358160
+*MOT:	what if we built a cool triangle or tower ? 360000_364010
+*MOT:	see . 371730_372370
+*MOT:	oh check this out . 375920_377790
+*MOT:	&=gasps . 378160_378850
+*MOT:	would you like Mommy to build a house ? 382400_384010
+*CHI:	house . 384940_385580
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	oh you're gonna ha, oh, oh no it's broken . 392710_396360
+*CHI:	ah &=hums ah . 393530_395690
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums . 397990_398670
+*MOT:	you broke my house . 399180_400680
+*CHI:	&=hums . 399890_400740
+*CHI:	&=laughs . 401990_403070
+*CHI:	look me ma mdoo . 404450_406520
+%xDN:	CHI-Speech-X
+*CHI:	anya . 413020_413990
+%xDN:	CHI-Speech-ND
+*MOT:	what do you wanna do now, I want +... 417140_419310
+*MOT:	yes I want to +... 421680_422850
+*MOT:	I want to play +... 425990_427520
+*MOT:	what are you doing ? 433570_434400
+*MOT:	you took off your +... 436310_437510
+*MOT:	I took off my +... 439700_440990
+*CHI:	&=hums yes . 441100_441790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yes, you took off your sock . 441950_443720
+*MOT:	who's that ? 448710_449800
+*MOT:	who's that ? 452090_453130
+*CHI:	yes . 453230_453750
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you know who it is, who's this and this ? 454020_456280
+*CHI:	&=grunts yes . 456140_457500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	that is +... 457530_458530
+*CHI:	gye . 459150_459610
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	who do you see, on the picture, who do you see ? 459640_462220
+*CHI:	&=hums . 464070_466180
+*MOT:	who are the people you see in the picture ? 466430_468440
+*CHI:	&=hums . 467480_469250
+*CHI:	&=hums . 473130_474930
+*CHI:	dee . 475190_475960
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	would you like to look at your dinosaur book ? 479500_481570
+*MOT:	why don't you get your dinosaur book, it's right there, can you get it for Mommy ? 483280_486210
+*CHI:	dinosaur . 486730_487950
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	saurs, (o)kay bring it over here . 488230_490070
+*MOT:	bring, can you show it to Mommy please, bring it over here, show it to Mommy . 492290_495740
+*MOT:	here, put it here . 498250_499560
+@End

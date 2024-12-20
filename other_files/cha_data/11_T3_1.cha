@@ -1,0 +1,139 @@
+@UTF8
+@PID:	11312/a-00082306-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;00.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	11_T3_1, video
+*COD:	C . 1_317530
+*MOT:	you want to play ? 1090_2200
+*AAC:	RICE . 2730_4080
+%xPS:	CHI-AAC-S
+*MOT:	rice . 3960_4850
+*MOT:	rice . 9490_10210
+*MOT:	&=hums . 28760_30080
+*MOT:	can I borrow ? 39200_40210
+*MOT:	mama play rice . 41610_43300
+*AAC:	RICE . 44810_48240
+%xPS:	CHI-AAC-S
+*MOT:	oh you want rice ? 48110_49260
+*MOT:	I have it . 49330_50230
+*MOT:	borrow . 55770_56890
+*MOT:	mama play rice, thank you . 57970_59600
+*AAC:	RICE . 60790_63530
+%xPS:	CHI-AAC-S
+*MOT:	rice . 63730_64910
+*MOT:	can I borrow ? 82010_83550
+*MOT:	thank+you . 84660_85260
+*AAC:	RICE . 87390_89390
+%xPS:	CHI-AAC-S
+*MOT:	rice . 88500_89250
+*CHI:	ray . 89380_91310
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates rice
+*MOT:	&=hums . 91400_92070
+*MOT:	can I borrow ? 97040_98010
+*AAC:	RICE . 101550_103520
+%xPS:	CHI-AAC-S
+*CHI:	&=moans . 101730_103320
+*MOT:	oh you want rice . 103360_104890
+*CHI:	&=hums . 104020_104660
+*MOT:	xxx . 105570_106420
+*MOT:	good+job . 117380_118390
+*MOT:	can I borrow ? 131260_132210
+*MOT:	thank+you . 133680_134400
+*AAC:	RICE . 137010_138690
+%xPS:	CHI-AAC-S
+*MOT:	oh rice . 138130_139510
+*CHI:	ray . 139560_140350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates rice .
+*MOT:	yep, rice . 140170_142270
+*CHI:	&=hums . 153890_154790
+*MOT:	borrow ? 161230_162040
+*AAC:	RICE . 164470_166270
+%xPS:	CHI-AAC-S
+*CHI:	mmnini . 165630_166860
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh you want rice, here . 166750_168510
+*MOT:	good+job xxx . 169400_170540
+*MOT:	&=hums . 177370_178390
+*MOT:	can I borrow ? 186240_187260
+*MOT:	CHILDNAME you have apple . 189650_190700
+*MOT:	would you like apple ? 191300_191850
+*AAC:	APPLE . 191930_193150
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*MOT:	would you like apple ? 192940_193890
+*CHI:	apple . 194060_194780
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=other . 195540_196230
+%xgco:	Child pushes his moms hand down to indicate that he doesn't want the item that's in her hand .
+%xIS:	CHI-Gesture-S
+*MOT:	oh no you don't like apple, okay . 195770_198140
+*AAC:	RICE . 196680_199300
+%xPS:	CHI-AAC-S
+*MOT:	rice . 199670_200590
+*CHI:	anane . 201200_201980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	here . 202310_203020
+*MOT:	good+job . 205220_206030
+*MOT:	&=hums . 207480_210640
+*MOT:	can I borrow ? 213830_214950
+*MOT:	thank+you . 215510_216160
+*AAC:	RICE . 217520_219530
+%xPS:	CHI-AAC-S
+*MOT:	xxx . 217750_219260
+*CHI:	anane . 220040_220900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you want rice, here . 220220_222250
+*CHI:	xxx . 222070_222870
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME <do you want drink> [/] do you want drink ? 236210_237950
+*AAC:	DRINK . 238010_239760
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*MOT:	drink, you want this ? 239760_241390
+*CHI:	nani . 241320_242130
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	drink ? 241960_242560
+*CHI:	&=other . 242150_242930
+%xgco:	Child pushes his moms hand away to indicate that he doesn't want the item that's in her hand .
+%xIS:	CHI-Gesture-S
+*MOT:	no ? 242640_243110
+*MOT:	okay . 243150_243680
+*MOT:	can I borrow ? 247530_248630
+*AAC:	RICE . 251570_253860
+%xPS:	CHI-AAC-S
+*MOT:	oh rice, sure . 253880_255400
+*CHI:	&=grunts . 254650_255350
+*MOT:	you want rice, here you go . 255450_257320
+*MOT:	look CHILDNAME I got, here . 276440_279080
+*MOT:	CHILDNAME do you like bubble ? 289870_290980
+*MOT:	bubble ? 291790_292160
+*AAC:	BUBBLES . 295280_297600
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*MOT:	do you want bubble ? 296750_297890
+*CHI:	&=other . 299180_300120
+%xgco:	Child pushes his moms hand away to indicate that he doesn't want the item that's in her hand .
+%xIS:	CHI-Gesture-S
+*MOT:	no bubble, okay . 299740_301070
+*MOT:	can I borrow ? 304070_304880
+*AAC:	RICE . 307640_309170
+%xPS:	CHI-AAC-S
+*MOT:	rice, okay you want rice . 308340_310580
+*CHI:	&=moans . 308470_310040
+*MOT:	there you go . 311810_312890
+@End

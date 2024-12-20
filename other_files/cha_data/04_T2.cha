@@ -1,0 +1,120 @@
+@UTF8
+@PID:	11312/a-00082275-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media, FAT Father
+@ID:	eng|AAC|CHI|6;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@ID:	eng|AAC|FAT|||||Father|||
+@Media:	04_T2, video
+*COD:	C . 1_17360
+*MOT:	look . 1150_1670
+*AAC:	HELP . 4740_6050
+%xPS:	P
+*MOT:	help ? 6300_6820
+*MOT:	okay . 7020_8470
+*MOT:	help with a kiss from mommy . 8670_10010
+*MOT:	you want a kiss from mommy or from daddy ? 10180_12460
+*AAC:	TICKLE . 12840_13930
+%xPS:	S
+*MOT:	thank+you . 14620_15820
+*MOT:	and you pick up tickles [/] tickles [/] tickles [/] tickles [/] tickles [/] tickles [/] tickles  &=kisses . 16500_22900
+*COD:	U . 17360_57480
+*MOT:	ah, you want kisses . 56070_58200
+*COD:	C . 57480_70090
+*MOT:	look kiss &=laughs . 58280_61540
+*CHI:	&=moans . 59180_60090
+*FAT:	&=laughs . 59650_60670
+*MOT:	you have a kiss here . 61750_62860
+*CHI:	&=hums . 62780_63930
+*AAC:	KISS . 64520_65680
+%xPS:	P
+*MOT:	thank+you CHILDNAME . 65970_67650
+*CHI:	&=hums . 67410_68620
+*MOT:	and now I am giving you kisses [/] kisses [/] kisses [/] kisses [/] kisses [/] kisses [/] kisses  &=kisses . 68030_74600
+*COD:	U . 70100_84790
+*COD:	C . 84790_103580
+*FAT:	hey look at, look at the board, CHILDNAME, look at the board . 90340_93610
+*AAC:	KISS . 94640_95790
+%xPS:	P
+*MOT:	I will give you glowstick . 96220_98420
+*FAT:	let's kiss . 101150_102220
+*COD:	U . 103590_133990
+*MOT:	xxx look at the stages, and you can press the button if you choose the goal . 128730_135450
+*CHI:	&=moans . 130080_135100
+*COD:	C . 134010_154000
+*MOT:	look . 136780_137490
+*CHI:	&=hums . 137400_139540
+*MOT:	look at the board &=laughs . 138690_141350
+*MOT:	look . 142890_143690
+*CHI:	&=moans . 143850_145880
+*AAC:	TICKLE . 147880_148620
+%xPS:	P
+*MOT:	ah,<you choose tickles> [/] you choose tickles  tickles [/] tickles [/] tickles [/] tickles [/] tickles  not kisses &=laughs . 149200_156950
+*COD:	U . 154020_167000
+*MOT:	we play with the kisses and tickles . 166250_168060
+*COD:	C . 167010_178820
+*MOT:	let's see what we do now . 168260_170700
+*MOT:	kisses or tickles ? 171650_172820
+*MOT:	kisses or tickles, or do you want something else, hmm ? 175160_179010
+*COD:	U . 178830_223732
+*MOT:	yes, apa . 222950_225480
+*COD:	C . 223780_360920
+*FAT:	water . 226460_227270
+*MOT:	water . 226490_227330
+*MOT:	thank+you CHILDNAME . 234540_235900
+*MOT:	do you want to use the board and speak with mommy with the board ? 241550_245100
+*MOT:	do you know what is this ? 247390_249070
+*CHI:	&=moans . 249120_249980
+*AAC:	YES . 249360_250700
+%xPS:	P
+*MOT:	this is, yes [/] yes  da [/] da , you know to say da . 249660_254630
+*MOT:	ah <you want kisses> [/] you want kisses . 256220_258960
+*MOT:	but if you want kisses you know that you need to look to the board and choose the right one, yes ? 259090_263940
+*MOT:	look, this is kiss, this is the kiss . 264190_267000
+*MOT:	kiss . 267640_267990
+*MOT:	kiss CHILDNAME, you need to look . 270140_272060
+*AAC:	DAD . 271800_273330
+%xPS:	P
+%xSSE:	SSE
+*MOT:	this is daddy, daddy will help you with something . 272150_275290
+*MOT:	do you want the kiss from daddy ? 275460_277770
+*CHI:	&=hums . 277850_279000
+*MOT:	or do you want to play with daddy ? 278920_280210
+*MOT:	look we can play . 281290_281930
+*CHI:	&=moans . 282260_283420
+*FAT:	come, come here . 282300_283480
+*FAT:	okay you want kisses, okay . 285820_287700
+*FAT:	xxx face . 289260_290500
+*MOT:	where is it ? 289600_290240
+*MOT:	a kiss, you should show the kiss . 290980_292920
+*MOT:	tickles [/] tickles . 298040_298890
+*CHI:	&=hums . 298650_299380
+*FAT:	where the, where is it ? 300440_303450
+*CHI:	&=hums . 301270_301880
+*MOT:	where is the kiss ? 308670_309410
+*FAT:	kiss, where is it ? 309460_310650
+*FAT:	show me the kiss . 311750_312830
+*FAT:	look . 316590_317100
+*MOT:	ay CHILDNAME, don't be lazy . 317190_319580
+*FAT:	okay, nap . 320020_321710
+*AAC:	TICKLE . 321020_324130
+%xPS:	P
+*MOT:	that is tickles, give him tickles . 321850_323910
+*MOT:	you asked tickles you get tickles . 324020_325820
+*FAT:	xxx . 325500_327420
+*CHI:	ya . 327250_328650
+%xDN:	CHI-Speech-ND
+*FAT:	xxx you watch now here . 329900_331620
+*FAT:	xxx . 333510_334340
+*FAT:	CHILDNAME . 335030_335940
+*MOT:	www . 336780_339160
+*MOT:	xxx . 340310_341180
+*MOT:	and tickle you with a star . 347980_350340
+*MOT:	do you want to play with this ? 350990_352620
+*MOT:	xxx . 354420_355460
+*MOT:	yay . 355930_357050
+*MOT:	xxx star . 359700_360960
+@End

@@ -1,0 +1,116 @@
+@UTF8
+@PID:	11312/a-00082315-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|3;01.|female|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	13_T3_2, video
+*COD:	C . 1_300000
+*MOT:	(or)ange . 850_2450
+*MOT:	orange [/] orange . 2680_6590
+*MOT:	look planet . 6930_9040
+*MOT:	orange [/] orange . 9370_11730
+*MOT:	newspaper [/] newspaper . 11830_15170
+*MOT:	what do you think ? 15850_17780
+*MOT:	what do you think Lo ? 20790_22470
+*MOT:	look, okay look . 22580_24680
+*MOT:	where is the drum ? 25390_27360
+*MOT:	there is the drum . 27910_29610
+*MOT:	xxx . 29710_31110
+*MOT:	where is, where is the guitar ? 31510_35650
+*CHI:	&=hums . 36010_36850
+*MOT:	there is the guitar . 36830_39930
+*MOT:	do you wanna play ? 41320_43140
+*MOT:	xxx . 45390_46340
+*MOT:	what if we did some shaking, you wanna shake ? 47220_50430
+*MOT:	shake . 52010_53970
+*MOT:	shake [/] shake [/] shake [/] shake  shake your xxx . 56560_61750
+*MOT:	huh ? 62590_63510
+*MOT:	xxx . 66720_69020
+*MOT:	CHILDNAME look balloon . 69470_71600
+*MOT:	balloon xxx balloon . 72870_75840
+*MOT:	red balloon . 76350_77460
+*MOT:	green balloon . 81680_82860
+*MOT:	(o)kay CHILDNAMEcha, okay . 84990_88300
+*MOT:	Peppa_Pig . 88550_89460
+*MOT:	Susie_Sheep . 90320_92000
+*MOT:	Zoe_Zebra . 92310_93280
+*MOT:	Wendy_Wolf . 94270_95490
+*MOT:	Pedro_Pony . 96330_97550
+*CHI:	&=moving . 97900_99090
+%xIS:	CHI-Gesture-S
+*MOT:	Zoe_Zebra . 99870_100860
+*CHI:	&=moving . 100440_101480
+%xIS:	CHI-Gesture-S
+*MOT:	Wendy_Wolf [/] Wendy_Wolf [/] Wendy_Wolf [/] Wendy_Wolf . 101390_106490
+*CHI:	&=moving . 102090_102810
+%xIS:	CHI-Gesture-S
+*CHI:	&=moving . 103150_104030
+%xIS:	CHI-Gesture-S
+*CHI:	&=moving . 104430_105370
+%xIS:	CHI-Gesture-S
+*MOT:	CHILDNAME . 109030_110080
+*MOT:	Wendy_Wolf . 113400_114770
+*CHI:	&=reaching . 118350_120100
+%xIS:	CHI-Gesture-S
+*MOT:	look CHILDNAME . 119460_120820
+*AAC:	SAY . 124900_127410
+%xPS:	CHI-AAC-P
+*MOT:	yeah okay Susie_Sheep . 127450_131940
+%xPCO:	audio cuts out audio comes back .
+*CHI:	&=moving . 130960_132440
+%xIS:	CHI-Gesture-S
+*MOT:	xxx Wendy_Wolf [/] Wendy_Wolf [/] Wendy_Wolf [/] Wendy_Wolf [/] Wendy_Wolf .  132980_141370
+*MOT:	Wendy huff and Wendy puff and Wendy blow the house down . 142000_149220
+*MOT:	come back . 155370_156410
+*MOT:	look Danny_Dog and Emily_Elephant and Pedro_Pony . 157640_162290
+*CHI:	&=moving . 161170_163570
+%xIS:	CHI-Gesture-S
+*MOT:	Wendy_Wolf . 163880_165680
+*MOT:	Wendy_Wolf &=laughs . 176190_177760
+*MOT:	look . 179780_180580
+*MOT:	the@si one@si the@si only@si Pedro_Pony@si . 181350_183880
+*MOT:	www . 184550_186880
+%xPCO:	parent speaks another language .
+*MOT:	what would you think, what ? 189180_191640
+*MOT:	&=groans look . 192340_193980
+*MOT:	oh who's this ? 197210_199690
+*MOT:	would you like me to say ? 201420_202920
+*MOT:	say ? 205870_206560
+*MOT:	CHILDNAME . 207300_208440
+*MOT:	look . 212350_213380
+*MOT:	Zoe_Zebra . 214860_215980
+*MOT:	&=neighs . 216940_218000
+%xPCO:	parent is imitating zebra .
+*MOT:	I don't know what she says, yeah &=neighs, she says neigh . 219190_222590
+*MOT:	squeak@o [/] squeak@o . 224870_226480
+%xPCO:	parent is imitating an animal .
+*MOT:	Rebecca_Rabbit . 227220_228850
+*MOT:	you're gonna want more Cheerios . 229960_232120
+*MOT:	there we are . 235870_236940
+*MOT:	would you like more Cheerios CHILDNAME ?  238000_240050
+*MOT:	CHILDNAMEarini [/] CHILDNAMEarini ?  242410_245700
+*MOT:	would you like more ? 246750_247830
+*MOT:	cereal . 251850_252770
+*MOT:	what do you think ? 252830_253940
+*MOT:	do you want more, do you want anything xxx . 255010_258470
+*MOT:	huh ? 261120_262000
+*MOT:	cereal ? 262100_263060
+*AAC:	CEREAL . 263640_265720
+%xPS:	CHI-AAC-P
+*MOT:	that's right good+job . 264110_267260
+*MOT:	cereal, good+job . 267450_270350
+*CHI:	&=other . 268440_269900
+%xgco:	Child claps in response to receiving requested food .
+%xIS:	CHI-Gesture-S
+*MOT:	see when you know you want something you know how to ask . 270960_274940
+*MOT:	you just don't know what you want lately huh, I feel you that's okay . 277800_282550
+*MOT:	xxx . 286690_287410
+*MOT:	Freddy+Fox . 288630_290200
+*MOT:	I'm Freddy_Fox . 290880_292390
+*MOT:	I can smell . 294330_296060
+*MOT:	you smell like babies . 297190_299990
+@End

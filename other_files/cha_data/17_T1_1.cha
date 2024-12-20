@@ -1,0 +1,159 @@
+@UTF8
+@PID:	11312/a-00082331-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;02.|female|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	17_T1_1, video
+*COD:	C . 1_316520
+*AAC:	No observed child AAC use . 1_2070
+*MOT:	come . 720_1640
+*MOT:	which color do you want ? 2720_4110
+*MOT:	which color ? 6150_7050
+*MOT:	okay let's judge . 7140_8460
+*CHI:	&=hums &=groans . 8110_11910
+*MOT:	CHILDNAME can judge the color if you want . 9180_11550
+*MOT:	which color do you want CHILDNAME ? 12210_14160
+*MOT:	we have a very many color . 15300_17790
+*MOT:	we have very many color . 19000_20530
+*MOT:	which color do you want ? 21680_22930
+*MOT:	can, bring one color, pick one color .  23610_26070
+*MOT:	this is +... 27100_27890
+*CHI:	un . 27890_28460
+%xDN:	CHI-Speech-ND
+*MOT:	which color is this one ? 28930_30360
+*CHI:	&=breathes . 30310_31080
+*MOT:	this is +... 32340_33200
+*MOT:	blue color . 34910_36460
+*MOT:	say [/] say  blue color .  37990_40870
+*CHI:	&=reaching . 40790_41710
+%xIS:	CHI-Gesture-S
+*CHI:	blue color .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	good+job . 42180_43280
+*MOT:	okay what are you going to do, we are going to write the alphabet .  43640_48380
+*MOT:	are you know to write the alphabet ? 48940_50930
+*MOT:	eh ? 52240_52780
+*MOT:	you want to write alphabet ? 53110_55030
+*MOT:	CHILDNAME . 57960_58610
+*MOT:	okay let's write alphabet .  59470_62550
+*MOT:	okay . 63180_63900
+*MOT:	write it, take a marker and write alphabet . 64280_68400
+*MOT:	a@l . 68610_69780
+*MOT:	good+job, b@l .  70460_72530
+*MOT:	c@l . 74580_75420
+*MOT:	d@l . 76280_77220
+*MOT:	e@l . 78970_79770
+*MOT:	f@l . 81420_82340
+*MOT:	g@l . 84520_85400
+*MOT:	h@l . 87070_88100
+*MOT:	i@l . 89090_89950
+*MOT:	no, write pencil very well, you don't hold pencil very well .  91800_95850
+*MOT:	k@l .  97180_98220
+*MOT:	k@l . 100150_100910
+*MOT:	no that is not a k@l CHILDNAME .  102060_104340
+*MOT:	look . 104380_104890
+*MOT:	okay, we are start again okay, we are start again here .  105200_108660
+*MOT:	okay let's check our pencil, write me letter a@l .  108850_112800
+*MOT:	here . 113750_114490
+*MOT:	a@l good+job . 117000_118420
+*MOT:	b@l .  119980_121060
+*MOT:	good+job . 122410_123730
+*MOT:	no, c@l . 124070_125990
+*MOT:	good+job . 127450_128260
+*CHI:	ah . 127500_128210
+%xDN:	CHI-Speech-ND
+*MOT:	d@l .  128820_129450
+*CHI:	d@l . 129330_130060
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	e@l . 131260_132160
+*MOT:	all pencil, very well . 133150_134410
+*MOT:	don't do that hold .  134510_136380
+*MOT:	e@l d@l e@l .  136790_139380
+*MOT:	okay f@l . 142460_143940
+*MOT:	number . 144880_146190
+*MOT:	this is number +... 146860_148150
+*MOT:	this is number four . 150290_151640
+*MOT:	oh CHILDNAME this is number +... 152730_155500
+*MOT:	three . 155910_156510
+*MOT:	okay you read what you write, oh my god bravo give me five . 157850_163690
+*CHI:	&=other . 163830_165080
+%xgco:	Child gives mom high five .
+%xIS:	CHI-Gesture-I
+*MOT:	ee this is number three . 164180_167270
+*MOT:	okay CHILDNAME write number five . 167650_169890
+*MOT:	um I'm not sure this is number five . 170550_175450
+*MOT:	oh okay [/] okay [/] okay [/] okay [/] okay  let's [/] let's  do another thing okay ? 176920_183980
+*MOT:	just do another thing . 184460_186400
+*MOT:	write one . 187690_189090
+*MOT:	here . 189500_190120
+*MOT:	no okay write two . 191030_192370
+*MOT:	here . 192640_193960
+*CHI:	xxx . 192880_194040
+%xDN:	CHI-Speech-ND
+*MOT:	what is that ? 197600_198920
+*MOT:	what [/] what  is this ? 204410_206000
+*CHI:	eh . 206600_207450
+%xDN:	CHI-Speech-ND
+*MOT:	what is this ? 207780_208810
+*CHI:	ah . 208600_209470
+%xDN:	CHI-Speech-ND
+*MOT:	okay you [/] you  want to change the color ? 210780_212680
+*MOT:	and you want to change the color ? 213190_214680
+*MOT:	okay <say change color> [/] say change color . 215680_221050
+*CHI:	&=reaching . 219930_221220
+%xIS:	CHI-Gesture-S
+*CHI:	uh . 220860_221670
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	say change color . 221730_223430
+*MOT:	change color . 224910_226140
+*CHI:	purple . 225930_226690
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay . 226660_227200
+*MOT:	wait . 227670_228200
+*MOT:	okay oo . 228630_230610
+*MOT:	which color do you want CHILDNAME ? 231020_233010
+*MOT:	I have many color .  233300_235040
+*MOT:	okay I have a purple, I have a black, I have a &+g red, I have a green . 235940_244160
+*MOT:	I have a yellow . 244740_246400
+*MOT:	I have a pink, I have red, what, which color do you want ? 247200_250540
+*MOT:	which color ? 252600_253440
+*MOT:	this is +... 254880_255990
+*MOT:	which color is this one ? 257460_258800
+*CHI:	&=hums . 258490_259480
+*MOT:	red, good+job give me five . 259330_262180
+*CHI:	&=other . 261990_263160
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	xxx . 262660_264460
+*CHI:	ah um xxx . 264790_268430
+%xDN:	CHI-Speech-ND
+*MOT:	okay we going to coloring, uh what are we going to coloring ? 265010_271080
+*CHI:	ume . 271650_273210
+%xDN:	CHI-Speech-ND
+*MOT:	okay lady . 272300_274020
+*MOT:	you will use this color lady . 274420_276080
+*MOT:	parfait@s:fra . 276680_277580
+*MOT:	are you see the lady ? 278590_279980
+*MOT:	this is the +... 280690_281930
+*MOT:	this is the +... 282480_283550
+*MOT:	who is this one ? 284660_285850
+*MOT:	look at here . 286770_287670
+*MOT:	who is the this lady, who is this one ? 288280_290410
+*MOT:	CHILDNAME [/] CHILDNAME  who is this ? 292680_294720
+*MOT:	this is the lady . 295980_298140
+*MOT:	okay now we are coloring, color the lady .  298260_301730
+*CHI:	&=hums . 299950_300690
+*CHI:	&=hums . 302920_303810
+*MOT:	color her . 302970_303720
+*MOT:	you coloring the lady, color .  310020_312250
+*CHI:	heh . 310350_311310
+%xDN:	CHI-Speech-ND
+@End

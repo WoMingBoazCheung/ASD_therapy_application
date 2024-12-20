@@ -1,0 +1,192 @@
+@UTF8
+@PID:	11312/a-00082296-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	09_T3_1, video
+*COD:	C . 1_357960
+*MOT:	oh I'm making six . 12890_14890
+*CHI:	I'm making six . 15300_16850
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	<what do we> [/] what do we  do to make six ? 18590_20310
+*CHI:	ya . 19840_20380
+%xDN:	CHI-Speech-ND
+*CHI:	be . 21090_22200
+%xDN:	CHI-Speech-ND
+*MOT:	what do we do to make six ? 25950_27460
+*CHI:	xxx . 29110_29920
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	xxx . 30270_31380
+*AAC:	ON . 36650_38810
+%xPS:	CHI-AAC-P
+*MOT:	put it on . 39390_40340
+*CHI:	it on . 41040_41860
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	can you do it ? 42020_42730
+*MOT:	here . 42970_43500
+*CHI:	uh . 43280_43800
+%xDN:	CHI-Speech-ND
+*CHI:	uh oh . 49270_50050
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	uh oh . 50040_50850
+*MOT:	oh we did it good work . 53600_54960
+*MOT:	good work . 56250_57050
+*CHI:	xxx . 62580_64270
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME . 64070_64630
+*MOT:	do you wanna read with Mommy ? 66440_67740
+*CHI:	no . 67760_68570
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no . 68610_69360
+*MOT:	are you really enjoying playing with blocks today ? 70960_73830
+*MOT:	are you liking the blocks ? 75920_77490
+*MOT:	yeah . 80060_81020
+*MOT:	oh look at this . 84500_86220
+*MOT:	you think you could take this apart ? 87050_88890
+*CHI:	&=hums . 87330_88990
+*MOT:	do you think we could take these pieces apart ? 88980_90550
+*CHI:	yes . 91220_91760
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	can you help Mommy ? 92720_93930
+*MOT:	what are you making ? 100740_101850
+*MOT:	oh that's so cool . 102860_104340
+*MOT:	do you need something ? 107940_109060
+*MOT:	xxx . 115880_116660
+*CHI:	shan . 116870_118360
+%xDN:	CHI-Speech-ND
+*CHI:	oh ba [/] ba . 118700_120640
+%xDN:	CHI-Speech-ND
+*CHI:	yee . 128540_129880
+%xDN:	CHI-Speech-ND
+*CHI:	oh . 135600_136630
+%xDN:	CHI-Speech-ND
+*CHI:	oh free . 138980_141200
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME should we play some magnets ? 141790_143790
+*CHI:	no . 144270_144840
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no . 144970_145780
+*CHI:	yes . 146190_146780
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yes you wanna play magnets okay we'll play magnets . 146990_149590
+*MOT:	how many do we have, let's get xxx out here . 150330_152950
+*MOT:	we make a shape with the magnets . 153280_154830
+*CHI:	no . 154690_155970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no . 155830_156900
+*MOT:	what do you wanna do then ? 157910_159150
+*CHI:	no . 160010_161170
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no . 161260_162110
+*CHI:	oh . 165290_166190
+%xDN:	CHI-Speech-ND
+*MOT:	you want more blocks ? 167770_169110
+*CHI:	yes . 170170_170820
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	(o)kay . 171100_171850
+*CHI:	play . 173490_174580
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	wang . 178080_179180
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	fwangs what's that ? 180710_182050
+*MOT:	play ? 186290_187090
+*CHI:	yes . 194750_195340
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yes ? 195710_196500
+*MOT:	oop oh CHILDNAME no thank+you . 196870_200200
+*MOT:	say sorry Mommy +/. 200290_201370
+*CHI:	sorry Mommy . 201550_202300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is repeating parent
+*MOT:	+, for throwing my toys . 202340_203370
+*CHI:	for throwing my toys . 203580_205200
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is repeating parent .
+*MOT:	(o)kay look . 205130_205880
+*AAC:	PLAY . 210180_210920
+%xPS:	CHI-AAC-P
+*MOT:	I want to play . 211640_212580
+*CHI:	I want to play . 212780_213850
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	okay let's keep playing . 214320_215610
+*MOT:	oh orange squares . 221340_223330
+*MOT:	Mommy's gonna try to make seven, Mommy's favourite is seven . 224560_227690
+*MOT:	let's see what we got . 229940_231210
+*MOT:	I've got green and blue and red, what else do I need ? 240920_244050
+*CHI:	wob . 241240_241890
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 245820_246420
+%xDN:	CHI-Speech-ND
+*MOT:	how can we make seven ? 246710_247790
+*MOT:	look what Mommy's got . 249710_250780
+*CHI:	&=groans . 251720_252250
+*CHI:	a rainbow . 269580_270910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	the rainbow . 271190_272250
+*AAC:	MORE . 273810_275160
+%xPS:	CHI-AAC-P
+*MOT:	more please . 275920_276770
+*CHI:	more please . 276770_277790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*AAC:	MORE . 301680_302490
+%xPS:	CHI-AAC-P
+*MOT:	more please . 302260_302840
+*CHI:	more please . 303060_303880
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	there you go . 304100_305020
+*MOT:	great job . 306940_308070
+*MOT:	I think Mommy can, she can make a rainbow too . 309710_312200
+*MOT:	there's lot of different colours over here . 313400_315250
+*MOT:	purple and indigo and blue and green . 318320_323920
+*CHI:	green . 322870_323640
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=hums . 324610_325240
+*MOT:	now where's orange ? 325380_326630
+*MOT:	and yellow . 328760_330260
+*CHI:	&=moans . 334690_335670
+*MOT:	(o)kay Mommy's almost done . 335690_336960
+*MOT:	CHILDNAME . 340970_341730
+*MOT:	look at Mommy's rainbow . 343780_344850
+*MOT:	is it finished ? 346940_347990
+*CHI:	yeah . 348390_349090
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	can I be finished ? 349170_350260
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	are you sure ? 349190_349990
+*MOT:	can I be finished ? 350450_351450
+*CHI:	xxx . 350540_351520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what are you +/. 352080_352950
+*CHI:	xxx done calling . 352990_354840
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	can I finish and be done calling, yeah . 355610_357520
+@End

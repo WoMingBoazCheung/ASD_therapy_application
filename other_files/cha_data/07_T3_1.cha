@@ -1,0 +1,107 @@
+@UTF8
+@PID:	11312/a-00082289-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, FAT Father, AAC Media, COD Media
+@ID:	eng|AAC|CHI|6;09.|male|||Target_Child|||
+@ID:	eng|AAC|FAT|||||Father|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	07_T3_1, video
+*COD:	C . 1_135000
+*FAT:	you know what ? 1990_3960
+*FAT:	here CHILDNAME . 5310_6660
+*CHI:	ouk . 9080_10050
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	DRINK . 9310_11440
+%xPS:	CHI-AAC-S
+*FAT:	drink [/] drink . 10890_13180
+*FAT:	good+job CHILDNAME . 24770_26370
+*FAT:	switch them up, resetting xxx . 28260_31600
+*AAC:	COMB . 32060_33320
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*FAT:	oh, comb . 32310_34440
+*FAT:	CHILDNAME that's the comb . 35840_38070
+*FAT:	comb, see ? 39730_40850
+*FAT:	you want the drink you want this one . 44580_46130
+*FAT:	this one's for drinking . 46180_48670
+*FAT:	reset it . 51330_52340
+*AAC:	COMB . 54680_56580
+%xPS:	CHI-AAC-S
+%xSSE:	CHI-AAC-SSE
+*FAT:	oh CHILDNAME that's comb . 55620_58140
+*FAT:	see, comb . 60260_61760
+*FAT:	it's the comb one . 64230_65580
+*FAT:	if you want the drink you want this one, the drink . 65630_67800
+*FAT:	see ? 69270_69950
+*FAT:	reset [/] reset . 71360_73110
+*FAT:	which one CHILDNAME ? 75290_76620
+*FAT:	you ready ? 76960_77830
+*AAC:	COMB . 77910_79690
+%xPS:	CHI-AAC-P
+*FAT:	aw buddy +... 78380_79800
+*FAT:	comb . 81600_83010
+*FAT:	see ? 86510_87340
+*FAT:	okay CHILDNAME . 89760_91120
+*AAC:	DRINK . 98220_100280
+%xPS:	CHI-AAC-P
+*FAT:	drink . 100550_101360
+*FAT:	www . 109490_112440
+%xPCO:	Dad speaking to sibling .
+*FAT:	okay CHILDNAME, let's try something different .  119770_123450
+*FAT:	okay ? 127510_128240
+*FAT:	cookies . 128660_130320
+*AAC:	COOKIES . 128760_131130
+%xPS:	CHI-AAC-S
+*FAT:	that is a cookie . 131100_133480
+*FAT:	snack . 134590_135450
+*COD:	U . 135010_151760
+*COD:	C . 151770_214900
+*FAT:	a good snack ? 153770_154870
+*FAT:	okay . 159190_160030
+*FAT:	cookies xxx . 170200_171860
+*FAT:	okay CHILDNAME let's try xxx . 176060_178320
+*CHI:	&-hums . 183890_184900
+*CHI:	&=hums . 185890_186970
+*FAT:	CHILDNAME . 194480_195610
+*FAT:	more cookies ? 196050_197020
+*FAT:	oh  . 198260_198820
+*FAT:	you want a drink . 204590_205620
+*FAT:	let me put it back there . 208830_210570
+*COD:	U . 214900_247700
+*COD:	C . 247710_265850
+*CHI:	&=laughs . 247720_249520
+*FAT:	oh just hold on a second . 250090_252510
+*FAT:	okay CHILDNAME . 254890_256170
+*FAT:	catch . 257790_258700
+*AAC:	CATCH . 258200_260250
+%xPS:	CHI-AAC-S
+*FAT:	catch good+job . 259730_261560
+*FAT:	www . 261880_263030
+%xPCO:	Dad talking to sibling .
+*COD:	U . 265850_276070
+*COD:	C . 276080_283840
+*FAT:	you want the ball ? 278420_279790
+*AAC:	CATCH . 279350_281170
+%xPS:	CHI-AAC-S
+*FAT:	catch good+job . 280230_282040
+*FAT:	&=laughs he took the, he took the ball . 283340_285950
+*COD:	U . 283860_305130
+*COD:	C . 305130_331850
+*AAC:	CATCH . 306760_308850
+%xPS:	CHI-AAC-S
+*FAT:	good+job CHILDNAME . 307140_309170
+*FAT:	good+job CHILDNAME . 315870_317410
+*FAT:	www . 319340_320610
+%xPCO:	parent speaks to other child .
+*FAT:	CHILDNAME . 322560_323530
+*FAT:	it's ready . 324820_326120
+*AAC:	CATCH . 325890_328350
+%xPS:	CHI-AAC-S
+*FAT:	good+job catch . 327270_328790
+*CHI:	&=reaching . 329210_330350
+%xgco:	Target child reaches out hand for ball
+%xIS:	CHI-Gesture-S
+@End

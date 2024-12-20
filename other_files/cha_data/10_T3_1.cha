@@ -1,0 +1,139 @@
+@UTF8
+@PID:	11312/a-00082301-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|4;11.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	10_T3_1, video
+*COD:	C . 2000_183000
+*MOT:	do you wanna put the water beads in ? 3000_5140
+*CHI:	e . 4320_5290
+%xDN:	CHI-Speech-ND
+*CHI:	in . 5850_6460
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	in . 6660_7340
+*CHI:	water . 7810_8710
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah . 8860_9360
+*MOT:	in . 23460_24060
+*CHI:	water doo . 24290_25640
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah you're putting the water beads in the container . 26020_29330
+*MOT:	too distracted by the T_V we'll put this back on after okay ?  34390_38740
+*CHI:	toowai . 35940_37160
+%xDN:	CHI-Speech-ND
+*MOT:	xxx . 47820_48990
+*CHI:	this ones ? 48770_49800
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=pointing .
+%xIS:	CHI-Gesture-S
+*MOT:	I know she's gone she's coming back . 50420_52290
+*CHI:	uh . 53300_53950
+%xDN:	CHI-Speech-ND
+*CHI:	a bo [/] bo  ka awa ga a . 62880_67760
+%xDN:	CHI-Speech-ND
+*CHI:	wa ga [/] ga  wa ga xxx awa ga wa ga . 68710_75910
+%xDN:	CHI-Speech-ND
+*MOT:	do you wanna put the container in the container ? 75200_78030
+*CHI:	wa ga wa gee . 79220_80890
+%xDN:	CHI-Speech-ND
+*CHI:	<wa ga> [/] wa ga  wa gee . 81510_83690
+%xDN:	CHI-Speech-ND
+*CHI:	&=hums . 84450_85050
+*MOT:	out ? 86010_86480
+*MOT:	you wanna take them out ? 86730_88310
+*MOT:	are you gonna take them out ? 90070_91710
+*CHI:	out . 91870_92540
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*AAC:	OUT . 93990_94680
+%xPS:	CHI-AAC-P
+*CHI:	out . 94160_94880
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah good+job . 94510_96020
+*MOT:	do you know what this is ? 100750_102220
+*CHI:	uh no . 103020_104470
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what's this ? 103650_104610
+*MOT:	<is this an octopus> [/] is this an octopus ? 105710_110500
+*CHI:	du lede [/] lede . 112040_114150
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 114290_116300
+%xDN:	CHI-Speech-ND
+*MOT:	is this a walrus ? 117350_119060
+*MOT:	like in your book ? 120630_122050
+*CHI:	oh . 122080_123060
+%xDN:	CHI-Speech-ND
+*MOT:	a walrus . 122240_123320
+*CHI:	a walrus . 124000_125190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=pointing . 124740_125350
+%xIS:	CHI-Gesture-I
+*MOT:	yeah good+job . 125240_126530
+*CHI:	the all walrus . 126830_128990
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah like in your book . 128550_130990
+*CHI:	a bo [/] bo  ka awaga bans . 134210_138110
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 140020_142740
+%xDN:	CHI-Speech-ND
+*MOT:	a penguin ? 141500_142620
+*CHI:	ginwe . 143450_144290
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates penguin .
+*CHI:	look &=breathes . 145580_146960
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh no this might be an octopus I think I don't know what the other one was . 150010_153820
+*MOT:	this one's an octopus . 155350_156740
+*CHI:	topus . 157050_158170
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates octopus
+*MOT:	are you putting everybody in here ? 161200_163400
+*MOT:	in the green thing ? 164490_167650
+*MOT:	let's maybe not get all of the water beads all over the floor again . 169010_172170
+*MOT:	xxx . 175370_176900
+*COD:	U . 183000_267000
+*COD:	C . 267000_339960
+*MOT:	yeah but we gotta clean up . 267260_268590
+*CHI:	oh . 267890_268490
+%xDN:	CHI-Speech-ND
+*CHI:	time to clean up ? 269350_270750
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	not everything just this mess . 271040_272570
+*CHI:	time to clean up . 272540_274030
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you're gonna clean it ? 272610_273930
+*MOT:	clean ? 274380_275310
+*CHI:	clean . 275940_276830
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	clean . 276630_277430
+*CHI:	clean . 277540_278350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	yeah . 278470_279160
+*MOT:	you want help ? 279990_281420
+*CHI:	help please . 281550_282950
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	good+job . 308570_309410
+*MOT:	do you want to put it inside ? 309770_310970
+*MOT:	gonna put it in ? 311940_313520
+*MOT:	xxx put this back over here and then we'll stop filming . 332710_336780
+@End

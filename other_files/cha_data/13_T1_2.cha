@@ -1,0 +1,91 @@
+@UTF8
+@PID:	11312/a-00082312-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|3;01.|female|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	13_T1_2, video
+*COD:	C . 1_84000
+*AAC:	No AAC use , no AAC system . 1_840
+*MOT:	wow CHILDNAME . 1140_2790
+*MOT:	hammer down [/] down [/] down . 9110_13780
+*MOT:	couple up . 14030_14960
+*MOT:	down dada@si . 15090_16730
+*MOT:	what do you think ? 24050_25260
+*MOT:	do you wanna use the hammer ? 26050_27810
+*MOT:	that's right . 29000_30570
+*MOT:	good+job . 31350_33570
+*MOT:	great job xxx . 33860_35850
+*MOT:	great job . 37340_38950
+*MOT:	&=laughs it's easier to push them sometimes huh ? 43030_47390
+*MOT:	wow . 52080_53720
+*MOT:	green . 54620_55830
+*MOT:	blue yellow orange there's so many colors . 56670_60760
+*MOT:	so many, pink . 62160_64000
+*MOT:	green . 64850_66230
+*MOT:	purple . 67210_68980
+*MOT:	red, do you need your juice (be)cause you know it's right here . 69890_74490
+*CHI:	&=reaching . 72090_74110
+%xIS:	CHI-Gesture-S
+*MOT:	that's right <it is your juice> [/] it is your juice .  75020_78240
+*MOT:	do you wanna play +... 79750_81640
+*COD:	U . 84000_116000
+*COD:	C . 116000_224000
+*MOT:	what are you doing ? 116350_117860
+*MOT:	are you playing on your ball ? 122010_123700
+*MOT:	ball [/] ball [/] ball [/] ball [/] ball [/] ball [/] ball [/] ball [/] ball [/] ball [/] ball . 125020_129710
+*MOT:	bounce <bouncie ball> [/] bouncie ball  bounce [/] bounce  ball . 135080_138590
+*MOT:	bounce ball . 139110_140930
+*MOT:	ball . 141930_142910
+*MOT:	bounce . 144440_145260
+*CHI:	&=breathes . 145810_146910
+*MOT:	nose . 148230_149120
+*MOT:	where are we going now ? 156590_158060
+*MOT:	what did you find under there ? 159020_160930
+*MOT:	oh . 161990_162890
+*MOT:	a green star . 163970_165600
+*MOT:	green star, where does it go ? 166070_168920
+*MOT:	it goes in the xxx . 169330_171420
+*MOT:	here . 172360_172980
+*MOT:	that's right CHILDNAME . 173670_175300
+*MOT:	yahoo great job &=claps . 175660_179730
+*MOT:	www . 181570_182420
+%xPCO:	parent is speaking to themselves .
+*MOT:	that's right . 190250_191100
+*MOT:	can we sort some shapes ? 191690_193470
+*MOT:	shall we sort some shapes, I don't wanna block you . 194920_199580
+*CHI:	ra . 200990_202050
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	ra &=laughs . 201950_204290
+*MOT:	xxx .  204500_209830
+*CHI:	&=hums . 206190_207460
+*MOT:	square . 210790_212150
+*MOT:	orange square, woop careful [/] careful [/] careful .  213140_217990
+*MOT:	no we're gonna have a snack now ? 220340_222840
+*COD:	U . 224000_236000
+*MOT:	CHILDNAME . 235360_236970
+*COD:	C . 236000_306084
+*MOT:	oops it'll fall . 238570_240580
+*MOT:	right . 241330_242140
+*MOT:	ah . 253060_254680
+*MOT:	wow . 261600_263250
+*MOT:	www . 264000_266630
+%xPCO:	self utterace .
+*MOT:	would you like to play with this ? 271100_272780
+*MOT:	ba [/] ba [/] ba [/] ba [/] ba [/] ba [/] ba [/] ba  bum ba . 277690_279880
+*MOT:	you wanna lay down ? 282040_283570
+*MOT:	what about your puzzle ? 285440_286800
+*MOT:	you wanna xxx, so tired . 290010_293540
+*MOT:	poor bumbas I love you . 294560_296370
+*CHI:	&=hums . 294850_295400
+*CHI:	ayay . 297240_298550
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	ayu I feel you . 298110_300150
+*MOT:	I feel tired too . 301080_303140
+*MOT:	okay that's it . 303500_306084
+@End

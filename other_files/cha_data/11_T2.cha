@@ -1,0 +1,189 @@
+@UTF8
+@PID:	11312/a-00082305-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;00.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	11_T2, video
+*COD:	C . 2000_330760
+*MOT:	ju . 5880_6700
+*CHI:	&=whines . 11520_12400
+*MOT:	oh wow you like that ? 12290_16320
+*MOT:	you like to play ? 16470_18450
+*MOT:	you want some more ? 22970_24840
+*MOT:	wow . 25300_26490
+*MOT:	here mommy xxx again . 26510_27970
+*MOT:	xxx . 28270_31820
+*CHI:	&=hums . 38760_39760
+*AAC:	PLAY . 42020_44360
+%xPS:	CHI-AAC-P
+*MOT:	play . 44820_45610
+*MOT:	play ? 45660_46300
+*MOT:	play CHILDNAME . 46880_48030
+*MOT:	good+job . 51120_53110
+*MOT:	&=hums . 59160_60570
+*MOT:	Mama's gonna get that okay ? 67610_70450
+*MOT:	let's try this again . 71670_73430
+*MOT:	good . 73910_75050
+*MOT:	okay . 76870_78380
+*AAC:	PLAY . 77610_79060
+%xPS:	CHI-AAC-S
+*MOT:	wait [/] wait  if you wanna play . 79030_81470
+*MOT:	play . 82400_84000
+*CHI:	play . 84170_84900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	play . 84980_85760
+*MOT:	xxx let's play . 92080_93430
+*MOT:	here . 93430_94240
+*MOT:	stack . 95090_96470
+*MOT:	(o)kay do that, here . 99000_101060
+*MOT:	you go next . 102070_103020
+*MOT:	good+job . 103690_105160
+*MOT:	next . 105420_106250
+*CHI:	uwee . 106610_108150
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child makes noise of excitement .
+*MOT:	right . 108570_109720
+*MOT:	pink . 109910_110570
+*MOT:	green . 111930_112770
+*MOT:	blue . 114490_115440
+*MOT:	and oops red good+job . 115940_118640
+*MOT:	here . 118750_119400
+*MOT:	place it back, right here . 119740_121790
+*MOT:	here . 122110_122760
+*MOT:	xxx more . 124130_125780
+*CHI:	done . 128880_129620
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	(o)kay good+job . 132660_134440
+*CHI:	&=hums . 136930_138570
+*MOT:	hold on . 137860_139140
+*AAC:	PLAY . 141860_144070
+%xPS:	CHI-AAC-P
+*MOT:	play . 144700_145350
+*MOT:	xxx it here . 145690_147810
+*MOT:	play . 147900_148990
+*MOT:	like that . 151410_152470
+*MOT:	okay . 157320_158440
+*MOT:	&=hums . 171740_173290
+*MOT:	here Mama's gonna get that okay ? 176740_178910
+*MOT:	hold on . 179270_180110
+*MOT:	come on . 183220_184290
+*MOT:	oops . 189340_190070
+*AAC:	PLAY . 194200_195560
+%xPS:	CHI-AAC-P
+*MOT:	play . 195540_196230
+*CHI:	ple . 196150_196700
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates play .
+*MOT:	play . 196940_197570
+*MOT:	this one . 201500_202530
+*MOT:	Mama's gonna get this . 212320_213840
+*MOT:	play here . 214090_215620
+*AAC:	CATCH . 224340_225940
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*CHI:	xxx . 227060_227830
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	catch [/] catch . 227460_229150
+*CHI:	ca . 228430_228940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child imitates catch .
+*MOT:	hold on . 229940_230830
+*CHI:	yeeyu . 231480_232940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child makes noise of excitement .
+*MOT:	catch . 233070_233800
+*CHI:	yee &=laughs . 233950_235380
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh okay here [/] here . 236350_238350
+*AAC:	PLAY . 240010_241980
+%xPS:	CHI-AAC-P
+*MOT:	play [/] play . 241130_243250
+*CHI:	play &=hums . 241750_243500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	play . 244180_244680
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just one more okay ? 247600_249310
+*MOT:	good+job . 264490_266560
+*MOT:	gonna get that okay ? 266590_268220
+*MOT:	xxx . 272110_273830
+*MOT:	no more play . 275150_276230
+*AAC:	PLAY . 275490_277040
+%xPS:	CHI-AAC-S
+*MOT:	woops no more la . 278000_279770
+*CHI:	wa wanadigidigidigidada ee . 279970_283460
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME play +... 284180_287660
+*CHI:	digi [/] digi [/] digi  dana anegawa . 285570_288350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	play not available . 287910_290610
+*CHI:	wen . 290050_291040
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=whines . 291210_294260
+*MOT:	play not available . 291950_293240
+*MOT:	here let's do this one . 294420_295720
+*CHI:	&=hums e [/] e  a [/] a [/] a  &=hums . 295370_301240
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	here clay . 295860_297680
+*AAC:	BALL . 298280_299900
+%xPS:	CHI-AAC-P
+*MOT:	ball, catch . 300510_302340
+*CHI:	ya . 302360_302900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	catch . 302950_303540
+*CHI:	yu . 303620_303980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	catch . 304260_305050
+*CHI:	yung . 305110_305840
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching .
+%xIS:	CHI-Gesture-S
+*CHI:	niun . 307350_307940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	catch . 310620_311770
+*CHI:	&=hums nia . 311410_312890
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	good . 313560_314220
+*CHI:	&=grunts . 313560_314220
+*CHI:	done . 316290_317100
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	catch . 317300_318210
+*CHI:	niun . 318360_319050
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	catch . 319900_320530
+*CHI:	&=grunts . 319900_320530
+*CHI:	done . 321920_322630
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	mama . 322750_323350
+*CHI:	&=hums done . 323150_324250
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	catch . 324570_325370
+*CHI:	&=grunts . 324730_325670
+*MOT:	catch . 327590_328450
+@End

@@ -1,0 +1,119 @@
+@UTF8
+@PID:	11312/a-00082326-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;03.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	16_T1_1, video
+*COD:	C . 1_167970
+*AAC:	No AAC use , no AAC system present . 10_1170
+*MOT:	CHILDNAME ? 1150_2150
+*CHI:	oowa . 1410_2680
+%xDN:	CHI-Speech-ND
+*MOT:	boot . 3800_4530
+*MOT:	those are CHILDNAME's . 4710_6400
+*CHI:	ah  ↫s↫stop right . 5900_9590
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME put your socks on please .  8850_11640
+*CHI:	no aiya . 9920_13820
+%xDN:	CHI-Speech-ND
+*CHI:	uwa . 16690_17890
+*MOT:	here you go . 18010_18930
+*CHI:	&=moans . 18810_21310
+*MOT:	CHILDNAME, don't you wanna have xxx .  21340_25140
+*CHI:	&=moans . 21980_25140
+*CHI:	&=breathes ma . 25230_29640
+%xDN:	CHI-Speech-ND
+*MOT:	very good . 30980_32050
+*CHI:	&=moans . 31120_33280
+*MOT:	CHILDNAME no . 32660_33730
+*MOT:	put your pants . 33810_34980
+*CHI:	he na &=breathes . 35330_38360
+%xDN:	CHI-Speech-ND
+*CHI:	&=moans . 43550_44810
+*MOT:	put your pants on . 44990_46800
+*CHI:	yes I saw Hugh . 48280_51310
+%xDN:	CHI-Speech-ND
+*MOT:	xxx . 52410_53920
+*MOT:	try again xxx .  54500_56970
+*MOT:	and your other leg . 61910_64100
+*MOT:	CHILDNAME . 66620_67450
+*MOT:	yes . 71300_73290
+*MOT:	very good . 75970_77530
+*MOT:	put your pants on . 85290_86880
+*MOT:	xxx . 91000_92510
+*MOT:	good+job . 96590_97830
+*CHI:	good . 97840_98360
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	CHILDNAME . 98260_98900
+*CHI:	huh ? 99220_99830
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	now . 101190_102180
+*CHI:	&=hums .  103340_105730
+*MOT:	please . 106850_107610
+*MOT:	put your shirt on . 112280_113820
+*CHI:	&=hums . 114040_115180
+*MOT:	xxx . 118210_119840
+*CHI:	&=hums . 119470_120400
+*MOT:	xxx . 120470_121510
+*MOT:	this one . 122400_123230
+*MOT:	from this side xxx . 123860_125250
+*CHI:	xxx . 124660_126600
+%xDN:	CHI-Speech-ND
+*CHI:	enfos . 129210_131220
+%xDN:	CHI-Speech-ND
+*MOT:	wow . 132320_133740
+*CHI:	&=grunts . 133550_135250
+*MOT:	look at that . 135380_136950
+*CHI:	e a hehuh . 135910_137630
+%xDN:	CHI-Speech-ND
+*MOT:	you're doing great . 139720_141040
+*CHI:	&=hums posa . 142980_145500
+%xDN:	CHI-Speech-ND
+*MOT:	wow . 146470_147520
+*MOT:	CHILDNAME do you want water ? 148150_149850
+*MOT:	CHILDNAME do you want water ? 153980_155930
+*CHI:	stop bringing xxx . 156000_157720
+%xDN:	CHI-Speech-ND
+*MOT:	do you want water CHILDNAME ? 157500_159460
+*CHI:	&=hums I'm tired . 160000_162690
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME . 160540_161350
+*MOT:	do you want water ? 163210_164190
+*CHI:	water . 164190_165530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	xxx . 165200_166540
+*CHI:	a water break . 166710_168150
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*COD:	U . 167980_177990
+*COD:	C . 178000_252888
+*CHI:	&=moans . 182890_184510
+*CHI:	stop right here &=moans .  189430_194850
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME calm down . 191940_193540
+*CHI:	&=hums . 197230_198300
+*CHI:	&=moans . 204730_206030
+*CHI:	&=moans . 212490_214540
+*MOT:	calm down will you ? 213210_214470
+*CHI:	&=moans . 216080_217580
+*MOT:	okay CHILDNAME xxx .  242050_245020
+*CHI:	&=moans . 245470_248690
+*MOT:	CHILDNAME do you want to pick a book ? 246030_248090
+*MOT:	CHILDNAME pick a book . 250790_253490
+*COD:	U . 253000_271990
+*COD:	C . 271990_272850
+*COD:	U . 272860_302870
+*CHI:	book . 302570_303340
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*COD:	C . 302870_316600
+*MOT:	book yes . 304140_305490
+@End

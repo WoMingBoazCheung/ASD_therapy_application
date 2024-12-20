@@ -1,0 +1,202 @@
+@UTF8
+@PID:	11312/a-00082330-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;03.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	16_T3_2, video
+*COD:	C . 1_196610
+*CHI:	make this . 3800_5920
+%xDN:	CHI-Speech-ND
+*MOT:	hey CHILDNAME . 7900_9090
+*MOT:	I'm gonna give you two minutes okay ? 17690_19970
+*MOT:	&=hums CHILDNAME are you watching Paw_Patrol ? 25200_29770
+*CHI:	no . 30050_31110
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no ? 31280_32040
+*CHI:	what's up dog . 32040_33850
+*CHI:	&=sighs waldesu . 33910_35560
+%xDN:	CHI-Speech-ND
+*MOT:	that's Paw_Patrol . 34510_36150
+*CHI:	xxx Paw_Patrol xxx . 35770_40060
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	xxx . 41340_44030
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	ah . 44800_46590
+*CHI:	let's skip through . 46160_48040
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=gasps oh no . 49330_51400
+*CHI:	look xxx . 50400_52490
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=hums . 53030_54030
+*CHI:	I want juice . 54500_55310
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you want mango juice look . 54520_56940
+*CHI:	mango juice ? 55940_56940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	ah you want to drink ? 57710_59410
+*MOT:	okay . 59830_60700
+*AAC:	DRINK . 61960_64850
+%xPS:	CHI-AAC-P
+*MOT:	hmm would you like to drink more juice okay very good . 63450_66480
+*MOT:	thank+you CHILDNAME . 68800_69970
+*CHI:	oh . 72910_74410
+%xDN:	CHI-Speech-ND
+*CHI:	&=sighs . 75260_76300
+*CHI:	is this fits . 85020_86850
+%xDN:	CHI-Speech-ND
+*CHI:	&=gasps . 90450_91480
+*CHI:	oh . 98070_99280
+%xDN:	CHI-Speech-ND
+*CHI:	oh . 100810_102030
+%xDN:	CHI-Speech-ND
+*CHI:	what's that ? 120500_121700
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	xxx CHILDNAME . 120660_122200
+*AAC:	FINISHED . 126510_128460
+%xPS:	CHI-AAC-S
+*CHI:	endanse . 129360_130980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	finished ? 131360_132420
+*CHI:	finished ? 132390_133160
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	no more tablet ? 133210_134220
+*CHI:	uketa . 134730_135600
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	finished . 135720_136168
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay no more tablet or more duck ? 137460_140130
+*CHI:	ek tou twis . 140280_142400
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME . 143770_145280
+*CHI:	&=hums . 145530_146240
+*MOT:	CHILDNAME . 146550_147510
+*MOT:	what do you want come on . 148000_148860
+*AAC:	MORE . 148520_149960
+%xPS:	CHI-AAC-P
+*CHI:	xxx . 149279_149733
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	or not . 149590_150440
+*CHI:	that one . 151550_152670
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	that one ? 152790_153430
+*MOT:	okay . 153430_153890
+*MOT:	I'll give you +... 155700_157560
+*MOT:	++ three more minutes . 159030_160650
+*MOT:	CHILDNAME . 164420_165320
+*MOT:	three minutes . 165770_166970
+*AAC:	MORE . 182270_184530
+%xPS:	CHI-AAC-S
+*CHI:	here . 184285_184785
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	continue ? 184860_186100
+*CHI:	&=breathes . 186200_187030
+*MOT:	look . 191380_192190
+*COD:	U . 196610_229410
+*COD:	C . 229410_376360
+*MOT:	xxx . 263200_264150
+*CHI:	oh no . 266130_266970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	FINISHED . 267930_270850
+%xPS:	CHI-AAC-S
+*MOT:	can play with bubble . 269430_271990
+*CHI:	&=coughs . 272330_274740
+*MOT:	xxx . 272930_273960
+*MOT:	oh . 275050_275900
+*CHI:	&=coughs .  276910_281320
+*AAC:	FINISHED . 277550_280420
+%xPS:	CHI-AAC-S
+*MOT:	oh CHILDNAME my turn . 280500_282540
+*CHI:	she cry . 289080_290680
+%xDN:	CHI-Speech-ND
+*MOT:	finished ? 290170_290840
+*CHI:	you know how pink that taste . 290790_292350
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME let's play look at the board . 292540_295660
+*CHI:	yuhuh . 295260_296130
+%xDN:	CHI-Speech-ND
+*AAC:	MORE . 295700_302231
+%xPS:	CHI-AAC-S
+%xSSE:	CHI-AAC-SSE
+*MOT:	your turn, have a look . 295850_297680
+*MOT:	here . 298200_298790
+*CHI:	&=coughs . 299090_301950
+*MOT:	oh . 300770_301700
+*AAC:	FINISHED . 302980_305110
+%xPS:	CHI-AAC-S
+*MOT:	more bubble ? 303280_304300
+*CHI:	no . 304890_305590
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums . 307610_308800
+*MOT:	your turn CHILDNAME . 310310_311810
+*CHI:	turn ? 311390_311980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	yes . 312590_313320
+*MOT:	wow let's bubble . 314990_318600
+*MOT:	wow awesome . 319480_323040
+*MOT:	good+job . 323900_325790
+*MOT:	CHILDNAME . 325870_326630
+*MOT:	my turn . 327860_329070
+*CHI:	you need more ? 329230_330900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	BUBBLES, FINISHED . 331200_337050
+%xPS:	CHI-AAC-S
+*MOT:	it's my turn . 331420_332570
+*CHI:	finished [/] finished .  335390_338790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME . 335800_337160
+*MOT:	that's the bubbles . 339540_341200
+*CHI:	with the xxx . 341760_343350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	finished ? 343560_344520
+*CHI:	&=hums . 344570_345150
+*CHI:	xxx no more &~san . 345810_349650
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay . 348930_349700
+*CHI:	da . 350490_351290
+%xDN:	CHI-Speech-ND
+*MOT:	what do you want CHILDNAME ? 353080_354510
+*CHI:	couch, tansut . 355080_356970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	tell me what do you want . 356240_357210
+*AAC:	TV . 356710_358420
+%xPS:	CHI-AAC-P
+*CHI:	tansya . 357690_358470
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	ah . 358870_359680
+*MOT:	CHILDNAME . 359960_360800
+*CHI:	tan . 363170_364090
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	one more . 364320_365880
+*MOT:	not television . 368160_370020
+*CHI:	&=coughs . 373920_376060
+@End

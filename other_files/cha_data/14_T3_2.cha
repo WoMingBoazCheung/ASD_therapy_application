@@ -1,0 +1,154 @@
+@UTF8
+@PID:	11312/a-00082320-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|3;01.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	14_T3_2, video
+*COD:	C . 1_280000
+*AAC:	No AAC use observed . 180_970
+*CHI:	0. 180_970
+*MOT:	come here . 5750_7750
+*MOT:	let's skip, here brown . 8460_10720
+*MOT:	colour brown, yeah . 11320_13130
+*CHI:	brown . 13960_15080
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	brown . 14830_16080
+*MOT:	yeah . 17120_19050
+*MOT:	tell you what, it's sp, okay, wow it's +... 19560_24650
+*CHI:	wa . 24020_24830
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	brown . 24920_25410
+*CHI:	what . 25100_25890
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay this is black . 26540_28560
+*CHI:	black . 26980_28160
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	black . 28980_29730
+*MOT:	yeah black . 31390_32430
+*CHI:	yay . 34560_35940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	wa . 41100_42370
+%xDN:	CHI-Speech-ND
+*MOT:	yeah . 42780_43710
+*CHI:	watst . 43250_44820
+%xDN:	CHI-Speech-ND
+*MOT:	colour of the dog . 45600_47650
+*MOT:	brown dog and this is a black dog . 47900_51890
+*CHI:	pink . 51780_52590
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	purple . 52720_53420
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	purple, a pink oh yeah . 53420_56250
+*CHI:	purple . 55690_57320
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay pink . 57150_58080
+*MOT:	pink, oh you have pink dog, wow . 59270_65280
+*CHI:	a pink dog . 65760_67610
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	yeah, pink dog . 67510_70350
+*CHI:	ei . 71450_73580
+%xDN:	CHI-Speech-ND
+*MOT:	that is orange dog . 74430_75720
+*MOT:	orange dog . 75800_77350
+*MOT:	yucky orange dog . 79620_82330
+*MOT:	hey you wanna do a yellow dog ? 83960_86100
+*MOT:	okay CHILDNAME, yellow dog . 86310_88930
+*MOT:	yeah . 89590_90950
+*CHI:	a . 93400_94160
+%xDN:	CHI-Speech-ND
+*MOT:	yellow . 94660_96740
+*MOT:	yellow dog, I don't ever seen a yellow dog . 97600_102130
+*CHI:	trayak . 100870_102810
+%xDN:	CHI-Speech-ND
+*MOT:	yellow dog . 103120_104760
+*MOT:	what is that we should call that a green dog . 106310_111110
+*MOT:	yeah let's pass the other page . 114100_117460
+*MOT:	oh you have only xxx . 117670_120630
+*MOT:	ok I want, I'd like to colour a black dog . 120820_124250
+*CHI:	&=laughs . 123640_124590
+*MOT:	black dog . 125650_127320
+*CHI:	ya [/] ya [/] ya [/] ya [/] ya [/] ya [/] ya [/] ya [/] ya [/] ya [/] ya .  143830_149200
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay . 146550_147350
+*MOT:	where is yellow ? 149390_150230
+*MOT:	this is yellow . 150380_151430
+*MOT:	yellow . 151990_152850
+*CHI:	yelololo . 154770_156640
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	yellow . 156500_157490
+*CHI:	yellow [/] yellow [/] yellow [/] yellow  &=hums . 157450_161150
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	yellow . 160140_161130
+*MOT:	yellow dog . 161440_163020
+*MOT:	a . 163190_164580
+*CHI:	a . 165370_166860
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	wow so we have a +... 167030_172680
+*CHI:	wa [/] wa . 171560_173500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	see . 174100_175030
+*CHI:	xxx . 177330_179110
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 187010_188380
+%xDN:	CHI-Speech-ND
+*MOT:	so <let's do picture> [/] let's do picture .  187570_192250
+*CHI:	xxx . 191710_192630
+%xDN:	CHI-Speech-ND
+*MOT:	picture CHILDNAME, look here . 192500_193930
+*CHI:	xxx . 195690_197080
+%xDN:	CHI-Speech-ND
+*CHI:	&=mumbles . 199570_201860
+*MOT:	alright . 203960_205090
+*CHI:	xxx . 206820_207960
+%xDN:	CHI-Speech-ND
+*MOT:	okay, you still wanna draw ? 209120_211560
+*MOT:	alright let me see what this is xxx . 211700_214090
+*CHI:	&=laughs . 221600_223830
+*MOT:	yeah CHILDNAME is colouring yay [/] yay . 223070_227820
+*CHI:	yay . 226250_227440
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	black dog woo . 230250_233110
+*MOT:	&=kisses &=laughs . 235350_237390
+*CHI:	ei . 238650_239510
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah . 239690_241140
+*CHI:	&=hums . 240340_241330
+*MOT:	oh+my+god yucky . 244990_248850
+*MOT:	yucky . 251810_254010
+*CHI:	ei . 253260_254520
+%xDN:	CHI-Speech-X
+*MOT:	okay xxx . 258160_260530
+*CHI:	adu . 260070_261720
+%xDN:	CHI-Speech-ND
+*MOT:	so we got the puzzle <xxx put the puzzle together> [/] xxx put the puzzle together . 262360_268020
+*MOT:	baby CHILDNAME come . 268840_270910
+*MOT:	come CHILDNAME . 274060_275480
+*CHI:	&=hums . 275100_276200
+*CHI:	ebi uh . 277910_279760
+%xDN:	CHI-Speech-ND
+*COD:	U . 280000_293670
+*MOT:	where's the other one ? 293390_294790
+*COD:	C . 293670_300000
+*MOT:	can't find it . 295540_297310
+*MOT:	oh . 297950_299000
+@End

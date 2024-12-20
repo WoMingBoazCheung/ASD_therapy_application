@@ -1,0 +1,138 @@
+@UTF8
+@PID:	11312/a-00082313-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|3;01.|female|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	13_T2, video
+*COD:	U . 1_38000
+*MOT:	yeah could you ask first ? 37880_40030
+*COD:	C . 38000_351520
+*MOT:	read . 40190_41320
+*AAC:	READ . 40320_42120
+%xPS:	CHI-AAC-P
+*MOT:	&=breathes . 42420_43330
+*MOT:	good+job, read . 45050_47490
+*MOT:	you're going to read . 48650_50590
+*MOT:	do you see that CHILDNAME ? 56480_58060
+*MOT:	yeah . 58080_59220
+*MOT:	xxx . 69000_71380
+*MOT:	that's pretty cool huh ? 73900_76150
+*MOT:	I can't make that happen again girl . 77970_81180
+*CHI:	&=reaching . 80360_83660
+%xIS:	CHI-Gesture-S
+*MOT:	&=laughs okay hold on cause I'm gonna make you ask for that cause I have to get a chair CHILDNAME, cause I'm not falling off .  81660_89690
+*MOT:	CHILDNAME you're gonna have to wait two seconds my love, I'll come do it .  90480_95290
+*MOT:	but I have to get a chair . 95600_97150
+*AAC:	MUSIC . 99610_100440
+%xPS:	CHI-AAC-P
+*CHI:	&=hums . 100140_101030
+*MOT:	woohoo good+job, music [/] music . 100300_104920
+*MOT:	music . 107350_108880
+*MOT:	xxx take the binder xxx . 111730_113930
+*CHI:	&=reaching . 118500_121580
+%xIS:	CHI-Gesture-S
+*MOT:	yes ? 122710_123650
+*MOT:	smile to the camera . 128800_131360
+*MOT:	that's right . 134540_136210
+*MOT:	you like the light xxx . 136540_140500
+*CHI:	&=moving . 140000_141240
+%xIS:	CHI-Gesture-S
+*CHI:	&=pointing . 141560_142100
+%xIS:	CHI-Gesture-S
+*CHI:	uh . 144020_144740
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	over there my love, look CHILDNAME, look [/] look [/] look [/] look . 145420_150980
+*MOT:	look [/] look [/] look . 151930_153050
+*AAC:	MUSIC . 153800_155240
+%xPS:	CHI-AAC-S
+*MOT:	good+job, music [/] music . 154810_159180
+*MOT:	music [/] music [/] music . 162970_168700
+*CHI:	&=reaching . 167040_168720
+%xIS:	CHI-Gesture-S
+*MOT:	you're good . 170190_171410
+*CHI:	&=moving . 171950_174080
+%xIS:	CHI-Gesture-S
+*MOT:	don't worry I'm standing here, don't worry bug . 173950_176990
+*CHI:	&=reaching . 185170_186820
+%xIS:	CHI-Gesture-S
+*MOT:	what do you want ? 186910_188100
+*CHI:	&=reaching . 188560_189430
+%xIS:	CHI-Gesture-S
+*MOT:	that's a xxx . 189120_190680
+*CHI:	uh [/] uh . 190490_191740
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	uh [/] uh [/] uh . 191600_193020
+*MOT:	xxx . 197970_199250
+*MOT:	yay . 199530_200770
+*MOT:	yee . 201280_202470
+*MOT:	Hakuna_Matata . 202870_205430
+*CHI:	xxx . 205180_206250
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah . 206310_207440
+*MOT:	Hakuna . 207800_209630
+*CHI:	&=moving . 209310_210420
+%xIS:	CHI-Gesture-S
+*MOT:	Haku . 210010_211040
+*CHI:	&=pointing . 210430_210790
+%xIS:	CHI-Gesture-S
+*MOT:	back there see ? 213990_215900
+*CHI:	&=hums . 215510_216680
+*MOT:	look CHILDNAME . 217730_219740
+*MOT:	CHILDNAME look . 220110_221390
+*MOT:	music . 223570_224990
+*AAC:	MUSIC . 227570_229280
+%xPS:	CHI-AAC-P
+*MOT:	music [/] music  xxx . 229200_233270
+*CHI:	&=pointing . 230010_230650
+%xIS:	CHI-Gesture-S
+*MOT:	music [/] music . 234480_236980
+*CHI:	&=reaching . 235940_237280
+%xIS:	CHI-Gesture-S
+*MOT:	music . 239350_240620
+*CHI:	&=moving . 240810_242550
+%xIS:	CHI-Gesture-S
+*CHI:	&=reaching . 242930_243740
+%xIS:	CHI-Gesture-S
+*MOT:	music . 243060_244100
+*MOT:	that's right bug . 246030_248510
+*MOT:	music . 249160_250900
+*CHI:	&=moving . 250030_251300
+%xIS:	CHI-Gesture-S
+*MOT:	&=laughs xxx . 254590_258870
+*CHI:	uh &=grunts . 256190_257500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching . 264950_265990
+%xIS:	CHI-Gesture-S
+*AAC:	MUSIC . 269250_276710
+%xPS:	CHI-AAC-P
+*MOT:	good+job, you're nearly, that's right good+job . 272520_276500
+*MOT:	music [/] music . 277020_280540
+*CHI:	&=hums . 281370_282410
+*MOT:	music &=hums music . 281800_285840
+*CHI:	&=reaching . 283130_284400
+%xIS:	CHI-Gesture-S
+*CHI:	&=moving . 292310_294250
+%xIS:	CHI-Gesture-S
+*CHI:	&=pointing . 296660_297750
+%xIS:	CHI-Gesture-S
+*MOT:	xxx &=hums . 299280_302170
+*MOT:	xxx . 309670_311000
+*MOT:	yay . 312550_314400
+*MOT:	xxx . 319030_320440
+*MOT:	yay that's right . 321280_324240
+*AAC:	MUSIC . 322770_325030
+%xPS:	CHI-AAC-S
+*MOT:	good+job . 324340_326160
+*MOT:	music [/] music  CHILDNAME, music yay .  326600_333800
+*CHI:	&=hums . 329850_331060
+*MOT:	woohoo . 337830_339320
+*MOT:	that's right CHILDNAMEa(rina) . 341590_343200
+@End

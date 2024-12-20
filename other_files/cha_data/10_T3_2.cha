@@ -1,0 +1,231 @@
+@UTF8
+@PID:	11312/a-00082302-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|4;11.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	10_T3_2, video
+*COD:	C . 180000_482000
+*MOT:	does CHILDNAME read ? 180290_182010
+*CHI:	no [/] no  <ba be> [/] <ba be> [/] <ba be> [/] <ba be> [/] ba be . 182380_187630
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	polar+bear [/] polar+bear  what do you hear ? [+ bkr] 186390_188800
+%xPCO:	parent is reading book .
+*CHI:	one . 196700_197270
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=hums . 197970_198910
+*CHI:	&=pointing . 198940_200330
+%xIS:	CHI-Gesture-S
+*MOT:	lion . 201690_202810
+*CHI:	liwun . 203850_204960
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates lion .
+*CHI:	&=pointing .
+%xIS:	CHI-Gesture-I
+*MOT:	what do you hear ? [+ bkr] 205550_207290
+%xPCO:	parent is reading the book .
+*MOT:	I hear a, uh okay . [+ bkr] 209220_211040
+%xPCO:	parent is reading the book .
+*CHI:	hippomapa . 214280_215560
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'hippopotamus' .
+*MOT:	a hippopotamus in my ear you're right &=laughs . 215800_218330
+%xPCO:	parent is reading the book .
+*CHI:	hippo . 224420_225520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	hippopotamus . 225990_227250
+*CHI:	lookie [/] lookie . 227800_229240
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I hear a flamingo floating in my ear . [+ bkr] 229660_233560
+%xPCO:	parent is reading the book .
+*CHI:	mingo . 231060_232040
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	flamingo xxx . [+ bkr] 234010_236480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*CHI:	enga . 238050_238900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	what do you hear ? [+ bkr] 239610_241150
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*CHI:	there's a zebra xxx . [+ bkr] 241220_244230
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*MOT:	in my ear . [+ bkr] 244600_245660
+*CHI:	on my ear . [+ bkr] 245970_247260
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is reading the book .
+*MOT:	good+job . 247440_248190
+*CHI:	zebra [/] zebra  what do you hear ? [+ bkr] 248490_251390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*CHI:	I hear a boa constrictor with xxx in my ear . [+ bkr] 251790_256390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*CHI:	<wowa structor> [/] wowa structor  what do you hear ?  [+ bkr] 256620_261030
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book and approximating 'boa constrictor' .
+*CHI:	I hear elephant xxx my ear . [+ bkr] 261080_263910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*CHI:	elephant [/] elephant  what do you hear ? [+ bkr] 263960_266790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*MOT:	I hear a +... 267070_268170
+%xPCO:	parent is reading the book .
+*CHI:	I hear a +... 268500_269760
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is reading the book .
+*MOT:	a leopard . [+ bkr] 272910_274490
+*CHI:	leopard . [+ bkr] 275010_275850
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	leopard [/] leopard  what do you hear ? [+ bkr] 276690_279810
+%xPCO:	parent is reading the book .
+*CHI:	hear . 279190_279810
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	I hear a peacock xxx my ear . [+ bkr] 281040_285620
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*MOT:	peacock [/] peacock  what do you hear ? [+ bkr] 286220_288990
+%xPCO:	parent is reading the book .
+*CHI:	walrus xxx my ear . [+ bkr] 291480_294760
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*MOT:	walrus [/] walrus , good+job . [+ bkr] 295930_298580
+*CHI:	walrus what do you hear ? [+ bkr] 296330_299500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is reading the book .
+*CHI:	xxx in my ear . [+ bkr] 300110_304000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*CHI:	okay sookay . 308260_309970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	okay gills okay ge . 311240_313920
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	what do you hear ? [+ bkr] 314580_315720
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*MOT:	I hear a +... 316250_317570
+%xPCO:	parent is reading the book .
+*MOT:	polar+bear . 318680_319660
+*CHI:	&=pointing . 320020_320810
+%xIS:	CHI-Gesture-S
+*CHI:	a kolar+bear a xxx . [+ bkr]
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is approximating 'polar bear .'
+*CHI:	&=pointing . 321460_322120
+%xIS:	CHI-Gesture-S
+*MOT:	uh a lion a +... 323610_326490
+*CHI:	&=moving . 327180_328560
+%xIS:	CHI-Gesture-S
+*CHI:	&=pointing . 330110_331050
+%xIS:	CHI-Gesture-S
+*CHI:	&=pointing . 332020_332780
+%xIS:	CHI-Gesture-S
+*MOT:	a hippopotamus .  [+ bkr] 332880_334650
+*CHI:	&=pointing . 336320_337260
+%xIS:	CHI-Gesture-S
+*CHI:	flamingo and zebra goes xxx elephant uh [/] uh . [+ bkr] 338610_343900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading the book .
+*CHI:	&=pointing .
+%xIS:	CHI-Gesture-S
+*CHI:	&=pointing .
+%xIS:	CHI-Gesture-S
+*MOT:	&=hums leopard . 343910_344990
+*CHI:	leopard . [+ bkr] 345110_346050
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=pointing . 346030_346950
+%xIS:	CHI-Gesture-S
+*CHI:	keekop . 346630_347900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'peacock .'
+*MOT:	and +... 348080_348670
+*CHI:	++ keep . [+ bkr] 349110_349870
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=pointing . 349940_350970
+%xIS:	CHI-Gesture-I
+*MOT:	yeah you said peacock good job . 350320_351950
+*CHI:	keekop . 352030_353070
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is approximating 'peacock .'
+*MOT:	and +... 353510_354080
+*CHI:	++ woah . 354120_355380
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=pointing .
+%xIS:	CHI-Gesture-I
+*MOT:	good+job bye [/] bye . 355590_359580
+*MOT:	good+job . 360760_362100
+*MOT:	you want me to read you this book ? 365570_367330
+*CHI:	xxx . 374790_375900
+%xDN:	CHI-Speech-ND
+*MOT:	are those trains ? 384570_386680
+*MOT:	are those trains ? 390550_392190
+*CHI:	tre . 393720_394910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is approximating trains
+*AAC:	TRAIN . 396880_397980
+%xPS:	CHI-AAC-P
+*MOT:	thank+you it's trains . 399420_401540
+*MOT:	yeah . 402650_403420
+*MOT:	is that a xxx ? 408100_409300
+*MOT:	is that animals ? 411280_413080
+*CHI:	&=hums . 413590_414220
+*MOT:	&=hums woah . 416180_418200
+*MOT:	you wanna maybe, let's read . 419230_420980
+*MOT:	calling all trains . [+ bkr] 425400_427150
+%xPCO:	parent is reading the book .
+*MOT:	and then we do this one ? 433770_435780
+*MOT:	today's mega mission goes out to Rescue_Reg . [+ bkr] 436220_440590
+%xPCO:	parent is reading the book .
+*MOT:	you'll pick up the shipment of helmets [/] helmets  and pogo+sticks . [+ bkr] 441470_447060
+%xPCO:	parent is reading the book .
+*MOT:	from Port_Station and deliver them to school &~st, I can't focus if you ↫p↫pressing buttons while I'm talking xxx . [+ bkr] 447980_454940
+%xPCO:	parent is reading the book .
+*MOT:	you have . [+ bkr]
+*MOT:	go with the pictures that it's showing you . 455590_459180
+*CHI:	&=pointing . 458160_459070
+%xIS:	CHI-Gesture-I
+*CHI:	go picture . 459620_460950
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	&=hums . 461220_462250
+@End

@@ -1,0 +1,77 @@
+@UTF8
+@PID:	11312/a-00082299-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|4;11.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	10_T1_2, video
+*AAC:	No observed child AAC use . 990_4020
+*COD:	C . 1000_330800
+*MOT:	good+job . 2360_3990
+*CHI:	playdoh . 4460_5910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you're playing with playdoh ? 5940_7800
+*MOT:	I know you want her to come back but she's gonna come back in a bit . 15160_19000
+*MOT:	honey look there's the dinosaur too . 30120_33300
+*CHI:	sawr . 33910_35050
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is approximating dinosaur .
+*CHI:	a dinesawr . 35770_37270
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating dinosaur .
+*MOT:	&=laughs . 44030_45050
+*MOT:	what are you doing ? 59490_60900
+*MOT:	oh no . 63850_65180
+*MOT:	what happened here ? 65360_66880
+*MOT:	you wanted to mix everything ? 72140_74560
+*CHI:	xxx . 73070_73720
+%xDN:	CHI-Speech-ND
+*CHI:	okay . 76720_77510
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay . 77530_78310
+*CHI:	owa . 78030_78760
+%xDN:	CHI-Speech-ND
+*CHI:	woah . 79090_79950
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 84950_85870
+%xDN:	CHI-Speech-ND
+*CHI:	wewa . 123520_124960
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=laughs . 124820_127360
+*MOT:	pink dinosaur ? 137850_140130
+*CHI:	blue dinosaur . 142370_143980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	good+job . 143740_145260
+*MOT:	is that a yellow car ? 147260_149230
+*CHI:	car . 149930_150660
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	and a green car ? 150190_151640
+*CHI:	green car . 151640_153390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	oh . 188110_188860
+*CHI:	doth ? 209350_210720
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah here . 211220_213210
+*MOT:	you might actually have to pick it up kiddo I can't pick it up with my nails here . 219270_223460
+*MOT:	good+job . 223690_225230
+*MOT:	yeah you don't like it up there &=laughs ? 240890_244390
+*MOT:	xxx . 246750_247610
+*MOT:	what are you doing ? 280870_282710
+*CHI:	disawr . 319260_320900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating dinosaur .
+*MOT:	is that the pink dinosaur ? 322180_324210
+@End

@@ -1,0 +1,126 @@
+@UTF8
+@PID:	11312/a-00082323-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;04.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	15_T2, video
+*COD:	C . 1_12020
+*MOT:	oh, there you go, you get a cracker . 1040_4180
+*MOT:	yeah you get a cracker . 8490_10530
+*COD:	U . 12020_32640
+*COD:	C . 32640_347000
+*MOT:	want to eat . 32650_33390
+*MOT:	please sit down . 37350_38670
+*MOT:	down . 39870_41410
+*MOT:	sit down . 43010_44470
+*MOT:	good+job . 44840_45920
+*MOT:	okay . 49310_50510
+*MOT:	you don't have any bumps, you're okay . 50700_53520
+*MOT:	you're just fine . 54480_55830
+*MOT:	CHILDNAME . 58720_59930
+*MOT:	you have a cracker in your bowl . 60780_64500
+*MOT:	and some juice to drink . 65410_67910
+*CHI:	&=moving . 72340_74590
+%xgco:	Child grabs moms hand and puts it to his head so that she can scratch it .
+%xIS:	CHI-Gesture-S
+*MOT:	which one ? 72460_73550
+*MOT:	oh okay . 73790_75070
+*CHI:	wuh .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah there's no bumps there . 75150_77060
+*MOT:	there's a little scratch, that's all it is, there's no bumps . 77670_82640
+*CHI:	&=hums a bump . 78190_81030
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no bumps . 84200_85540
+*MOT:	are you going to drink the juice ? 89780_93320
+*MOT:	drink . 94250_94820
+*MOT:	we also have a cracker .  97310_100620
+*CHI:	&=reaching . 102050_104050
+%xIS:	CHI-Gesture-S
+*MOT:	oh [/] oh  can you give me the cracker thing again ? 103800_106910
+*CHI:	he . 106980_108090
+%xDN:	CHI-Speech-ND
+*MOT:	give that one to me . 108790_110200
+*AAC:	BEDROOM . 109360_111120
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*MOT:	yeah that's bedroom, that's not the right one . 110440_113250
+*MOT:	this one, woop [/] woop . 113750_115870
+*CHI:	&=reaching . 113860_115120
+%xIS:	CHI-Gesture-S
+*MOT:	can you give me cracker, look . 115950_117900
+*MOT:	cracker . 118670_119660
+*MOT:	this one, right here . 119710_121260
+*CHI:	&=reaching . 120940_122550
+%xIS:	CHI-Gesture-S
+*CHI:	no .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	look . 123300_124010
+*MOT:	cracker, take it off give it to Mommy . 124600_128510
+*AAC:	CRACKER . 127140_129190
+%xPS:	CHI-AAC-P
+*MOT:	good+job and now you get the other one . 128880_131890
+*CHI:	&=hums . 129090_129880
+*MOT:	yeah you knew that that one was broken in half, didn't you ? 132730_136150
+*MOT:	you wanted the whole thing . 137290_138780
+*MOT:	okay . 147980_149200
+*MOT:	oh we could put a cracker on Isabella, look at that . 149380_154230
+*MOT:	crackers . 154360_155460
+*MOT:	look at that, we put crackers on the train . 155740_158690
+*MOT:	that's funny, you don't like that like that ? 159400_162160
+*MOT:	okay . 162210_163090
+*CHI:	&=laughs . 164520_166190
+*CHI:	&=hums . 170930_171830
+*CHI:	ah . 184700_186010
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	uh . 187960_188920
+%xDN:	CHI-Speech-ND
+*CHI:	ah . 190160_191510
+%xDN:	CHI-Speech-ND
+*MOT:	are you eating a cracker ? 191700_194880
+*MOT:	oh you're having a drink of juice . 209790_212840
+*CHI:	&=breathes . 222680_224320
+*MOT:	oh well, that's Isabella_The_Truck . 230160_233310
+*MOT:	can Isabella go +... 234380_236370
+*MOT:	ready set +... 237800_241150
+*CHI:	&=breathes . 241800_242970
+*MOT:	go . 243640_245100
+*MOT:	wow . 245620_246550
+*MOT:	ready set go . 247390_249300
+*MOT:	go, good+job you said go . 251310_254130
+*MOT:	you see Isabella right there on the screen, see look . 260260_263770
+*CHI:	huh . 264390_265390
+%xDN:	CHI-Speech-ND
+*MOT:	that's pretty cool . 264830_266270
+*MOT:	you want Mommy to put it on ? 266890_270100
+*MOT:	oh, it came off, you want it on ? 270820_275380
+*MOT:	say yes . 275790_276900
+*MOT:	say . 280450_281530
+*AAC:	YES . 280540_282940
+%xPS:	CHI-AAC-P
+*MOT:	yes Mommy I want you to help me thank+you .  282510_285810
+*MOT:	want you to help me . 286000_287810
+*MOT:	there we go . 291080_292460
+*MOT:	look, we have the go, look . 302770_305350
+*MOT:	let's do this . 305970_307130
+*MOT:	ready set, can you get go ? 307760_311540
+*CHI:	&=reaching . 309510_311320
+%xIS:	CHI-Gesture-S
+*AAC:	GO . 314480_316650
+%xPS:	CHI-AAC-P
+*MOT:	we say go, good+job . 315980_321050
+*MOT:	are you itchy ? 328600_329960
+*MOT:	okay . 330400_331740
+*MOT:	www . 332410_333940
+%xPCO:	parent speaks to someone off camera .
+*MOT:	www . 339990_343910
+%xPCO:	parent speaks to someone off camera .
+@End

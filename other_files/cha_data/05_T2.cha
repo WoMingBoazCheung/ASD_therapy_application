@@ -1,0 +1,279 @@
+@UTF8
+@PID:	11312/a-00082280-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;07.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	05_T2, video
+*COD:	C . 1_321120
+*MOT:	I see you looking, I see you xxx, what do you wanna play ? 2290_5790
+*MOT:	you wanna show me ? 6880_8180
+*CHI:	the boat . 7390_8660
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	boat ? 8790_9670
+*MOT:	there's a boat in the bathtub .  9790_11470
+*MOT:	do you wanna show me on the pictures which, what you wanna do ? 11690_14830
+*MOT:	do you want to, CHILDNAME do you want to do something, these are the things we usually do in the bath . 16000_25760
+*CHI:	a piggy . 25460_26480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	a piggy bank what do we do with the piggy bank ? 26770_29130
+*MOT:	you're getting the piggy ? 30790_31885
+*MOT:	good . 31885_32530
+*CHI:	xxx . 32040_33410
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what do you want me to do with the piggy ? 33230_34740
+*AAC:	DROP . 34920_37050
+%xPS:	CHI-AAC-P
+*MOT:	you want me to drop the piggy . 36240_37930
+*MOT:	perfect we're gonna put it here . 38090_39760
+*MOT:	<can I have the piggy> [/] <can I have the piggy> [/] can I have the piggy ? 39970_44870
+*CHI:	take that .  43400_44310
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	hey pisa .  44900_46430
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	thank you . 45240_46060
+*MOT:	one two three drop . 46430_50250
+*MOT:	just like the picture we dropped it .  50980_53010
+*CHI:	je . 53060_53620
+%xDN:	CHI-Speech-ND
+*MOT:	what do you wanna do next ? 54160_55760
+*MOT:	you wanna do the same thing ? 56090_57880
+*MOT:	do you wanna play with +... 58500_61570
+*CHI:	just like the picture.  [+ per] 61170_63320
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	well show me what you want me to do with the piggy . 62750_64980
+*CHI:	just like the xxx.  [+ per] 64020_65940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	you wanna show me ? 67800_69110
+*AAC:	DROP . 69170_70830
+%xPS:	CHI-AAC-P
+*MOT:	okay show me, you want me to drop it like we just did . 70520_74520
+*MOT:	so we're gonna count one two three drop, oh that made a splash . 74750_81640
+*CHI:	xxx . 79350_80420
+%xDN:	CHI-Speech-ND
+*MOT:	see this is splash we just had a splash .  81680_84360
+*AAC:	DROP . 83540_84520
+%xPS:	CHI-AAC-P
+*MOT:	again you want me to drop it ? 84640_85930
+*MOT:	can I have it back, thank you . 86230_88000
+*CHI:	xxx . 88130_89190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay so we're gonna do one two three drop . 89540_95630
+*CHI:	xxx . 97143_97888
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	drop like the gurgling pool . 97390_98960
+*CHI:	je . 98760_99570
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	jet ? 100340_101120
+*CHI:	just like je.  [+ per] 101140_102300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	just like the gurgling pool . 102540_104320
+*CHI:	just like piggy+bank.  [+ per] 104410_106550
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just like the piggy bank . 106490_107900
+*MOT:	good stuff . 108280_109140
+*CHI:	just like the xxx.  [+ per] 108790_110060
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just like the +..? 110350_111340
+*CHI:	just [* s:per] . 110950_111630
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just ? 111670_112210
+*CHI:	just like the brokening.  [+ per] 112310_114020
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just like the brokening ? 114290_115750
+*CHI:	yana . 115740_116450
+%xDN:	CHI-Speech-ND
+*MOT:	okay do you wanna play with the bottles CHILDNAME ? 116440_118650
+*CHI:	okay . 118850_119510
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you wanna play with the bottles ? 119710_120750
+*CHI:	like the boat.  [+ per] 120790_121670
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	the &~bo, what do we do with the bottles CHILDNAME show me . 121720_124530
+*CHI:	just like the puzzle.  [+ per] 123880_125290
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	just, just like this xxx ? 125260_127020
+*MOT:	show me what we, you want me to do with the bottle . 127180_129090
+*CHI:	just like the puzzle . 128260_129680
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=pointing . 129290_130540
+%xgco:	Parent comments that child points to puzzle (not on video) .
+%xIS:	CHI-Gesture-S
+*MOT:	just like the puzzle and you pointed to the puzzle pieces, good . 129660_133110
+*CHI:	just like the puzzle.  [+ per] 131960_133230
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just like the puzzle . 133220_134240
+*CHI:	na . 134120_134660
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	now do you want to play with the bottle ? 134800_138180
+*CHI:	just like puzzle.  [+ per] 139180_140940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what do we do with +... 140660_142220
+*CHI:	like the puzzle.  [+ per] 141800_142670
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	just like the puzzle . 142590_143650
+*CHI:	wete . 143530_144230
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what do we do with the, what do with the bottle CHILDNAME, we fill it up and then +..? 144390_149020
+*CHI:	xxx . 148770_149590
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME look . 150880_152410
+*MOT:	what do we do with the bottle ? 152550_153920
+*MOT:	what do we do after we fill up the bottle ? 156870_159250
+*CHI:	just like the brokenin.  [+ per] 158280_160390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	xxx . 161160_162070
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME what do we do +... 162990_164420
+*MOT:	when we take this bottle +... 166270_168660
+*MOT:	and we fill it up with water, what is it you want me to do ? 170570_173890
+*CHI:	just like the brokening.  [+ per] 174110_175860
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	just like the brokening, you wanna show me ? 175750_177700
+*MOT:	CHILDNAME you wanna show me ? 178640_181080
+*AAC:	TOWEL . 182730_184390
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*CHI:	xxx . 183040_184220
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you want me, no that's the towel . 184670_186900
+*CHI:	you.  [+ per] 185510_186490
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	and you want me to pour . 188560_190160
+%xPCO:	Intonation suggests this is paired with a parent prompt but as she is not in frame, this is unidentifiable .
+*MOT:	okay so we're gonna take the bottle, oops take the bottle . 190540_194650
+*MOT:	we're gonna fill it up with water . 195110_196760
+*MOT:	here . 197680_198380
+*CHI:	&=laughs xxx .  203030_206020
+%xDN:	CHI-Speech-ND
+*MOT:	and now what are we gonna do, we're gonna pour the water . 205870_209380
+*MOT:	we're gonna pour it in your hand we're gonna pour it on your arm we're gonna pour all the water out of the bottle and back into the tubbie . 209480_218020
+*CHI:	&=reaching . 217870_219300
+%xgco:	Child reaches towards toy - parent interprets as a request to go faster .
+%xIS:	CHI-Gesture-S
+*MOT:	on your hand, oh you want me to pour faster . 218400_221020
+*MOT:	uh now it's empty . 221440_222970
+*MOT:	should we start again ? 224570_225650
+*CHI:	xxx . 225790_226760
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	xxx . 228450_229230
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	show me what you feel like doing . 228510_230660
+*CHI:	xxx . 230380_231110
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	we ? 231460_232230
+*CHI:	xxx the bottle . 232330_233910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	it's the bottle that's right . 234010_234970
+*CHI:	just like the boat.  [+ per] 234980_236190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	just like the boat . 236370_237620
+*CHI:	uh yeah just [* s:per] . 237710_238770
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	&~bo, just like the boat, what's +... 238410_240980
+*CHI:	just  [* s:per] . 240360_241000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just like the boat, but CHILDNAME [/] CHILDNAME  what are we gonna do when we play with the bottle ? 241290_246510
+*CHI:	just like.  [+ per] 247030_247950
+%xDN:	CHI-Speech-ND
+*MOT:	no [/] no  <leave that alone> [/] leave that alone  please . 248360_250880
+*MOT:	CHILDNAME look . 251320_252510
+*CHI:	xxx . 252450_253150
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what do we do with the bottle oh . 254870_257030
+*MOT:	mister smiles . 258420_259770
+*MOT:	just living your best life . 261440_263070
+*CHI:	xxx . 262280_263290
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME sweetheart . 263360_265490
+*MOT:	you wanna play that or you wanna play with that ? 266350_270690
+*MOT:	oh no . 272960_274180
+*CHI:	&=laughs . 273510_274450
+*MOT:	hahow . 275190_276220
+*MOT:	you wanna play with the pig, what do you want me to do with the pig ? 277520_280220
+*MOT:	show me . 280330_281290
+*CHI:	just like the pig.  [+ per] 280890_282720
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just like the pig, what do we, show me what you want me to do with the pig . 282440_285590
+*MOT:	oh you're filling up, <show me> [/] show me .   287020_290410
+*CHI:	shoy ja . 287580_289130
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	like the brokenin.  [+ per] 290080_291580
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	just like the broken, show me what you want me to do with the pig . 291810_294400
+*CHI:	just like the xxx.  [+ per] 294230_296140
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just like the &~gir, show me what you want me to do . 296240_298510
+*CHI:	xxx . 297800_299210
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME, just like the puzzle, show me . 299690_302000
+*CHI:	just like.  [+ per] 299970_300940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*AAC:	PUZZLE . 301950_304300
+%xPS:	CHI-AAC-P
+%xSSE:	CHI-AAC-SSE
+*MOT:	give me . 303100_304030
+*MOT:	you want me to, oh that's puzzle pieces honey I asked you what you wanted to do with the pig . 304050_309800
+*CHI:	just like the brokenin.  [+ per] 311200_313100
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	just like the broken . 313160_314160
+*CHI:	just  [* s:per] . 314170_314780
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just like the +... 314830_315940
+*CHI:	just like the puzzle.  [+ per] 316320_318130
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	just like the puzzle but we're talking about the pig now . 318210_320910
+*CHI:	just like.  [+ per] 320750_321120
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+@End

@@ -1,0 +1,99 @@
+@UTF8
+@PID:	11312/a-00082295-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	09_T2, video
+*COD:	C . 1_302040
+*MOT:	okay . 1770_2570
+*MOT:	here . 4590_5380
+*MOT:	okay can you, CHILDNAME can you, um, what do you want to put on first ? 7790_11990
+*MOT:	look [/] look  what do we have, what do you want to put on first ? 13020_15310
+*MOT:	okay . 18000_18610
+*MOT:	alright . 31720_32560
+*MOT:	very good . 34050_34880
+*MOT:	okay what's next ? 35070_36200
+*CHI:	&=pointing . 38680_41220
+%xIS:	CHI-Gesture-S
+*CHI:	T+shirt . 41480_42270
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	t+shirt awesome . 42410_43990
+*MOT:	okay put on your t+shirt . 44830_46330
+*MOT:	&=laughs . 63290_64850
+*MOT:	www . 65510_67010
+%xPCO:	parent speaks to someone off camera .
+*MOT:	very good, oh I like the dinosaur riding a bike on your t+shirt . 69860_73790
+*MOT:	(o)kay what's next ? 74270_75270
+*MOT:	next ? 78530_79170
+*CHI:	&=pointing . 80100_81130
+%xIS:	CHI-Gesture-S
+*CHI:	socks . 80840_81350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	socks okay . 81280_82990
+*MOT:	put on your socks . 83290_84120
+*MOT:	wow great work . 107980_110480
+*AAC:	HELP . 130690_133170
+%xPS:	CHI-AAC-P
+*MOT:	I need help . 134560_135240
+*CHI:	I need help . 135260_135940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	(o)kay let Mommy help you . 137520_139350
+*MOT:	good job asking for help come here . 139870_141380
+*MOT:	(o)kay come over here . 141880_142770
+*MOT:	there we go . 144230_144950
+*MOT:	okay now can you zip it up ? 149490_151250
+*CHI:	a meed help . 159710_160930
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child approximates "I need help"
+*MOT:	&=laughs I need help . 160800_162540
+*CHI:	I need help . 162760_163640
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	(o)kay here CHILDNAME . 163900_165830
+*AAC:	HELP . 165900_167810
+%xPS:	CHI-AAC-P
+*MOT:	great come here . 168210_169550
+*MOT:	great job asking for help . 172010_173780
+*MOT:	(o)kay . 174390_175240
+*AAC:	FINISHED . 188620_191280
+%xPS:	CHI-AAC-P
+*MOT:	I'm finished . 191550_192550
+*CHI:	I'm finished . 192500_193390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	good work . 193620_194450
+*MOT:	what should we do now ? 201010_202210
+*MOT:	what's that sweetie ? 210540_211490
+*CHI:	call Angela . 210620_212270
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	call Angela &=laughs . 212500_215010
+*MOT:	&=breathes . 218090_219130
+*MOT:	yes that's +... 222690_223810
+*MOT:	Angela's taking a break . 226290_227770
+*MOT:	what does CHILDNAME want ? 230390_231810
+*CHI:	xxx . 237200_238220
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	me, can you say it again sweetie ? 238880_241150
+*MOT:	say it again ? 244950_245890
+*CHI:	call Angela . 246700_247570
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=laughs call Angela I know . 247460_249730
+*MOT:	um, is there something else you wanna do right now while we wait, Angela is coming back in a minute, do you wanna, what can we do while we wait ? 250240_256840
+*MOT:	&=laughs yes . 259320_260100
+*MOT:	&=laughs oops . 276570_278790
+*MOT:	www . 282570_288680
+%xPCO:	parent speaks to camera .
+*MOT:	www . 289560_294190
+%xPCO:	parent speaks to camera .
+@End

@@ -1,0 +1,155 @@
+@UTF8
+@PID:	11312/a-00082334-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;02.|female|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	17_T3_1, video
+*COD:	C . 1_324560
+*AAC:	xxx . 11170_12810
+%xPS:	CHI-AAC-P
+*CHI:	&=hums . 11640_12320
+*MOT:	&=hums . 20160_20810
+*MOT:	he . 22750_23330
+*CHI:	&=other . 25390_27530
+%xgco:	Child pushes mom's hand out of the way .
+%xIS:	CHI-Gesture-S
+*AAC:	COOKIE . 27410_29380
+%xPS:	CHI-AAC-P
+*MOT:	what ? 28580_29370
+*CHI:	cookie . 29340_30280
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you want a cookie ? 30540_31890
+*MOT:	okay . 32400_33400
+*MOT:	CHILDNAME want a cookie . 33770_36850
+*MOT:	okay, cookie . 37550_39000
+*MOT:	&=hums . 39530_40420
+*MOT:	ah okay, what do you wanna ? 40660_43400
+*MOT:	come on kee, come on show me . 43460_45400
+*MOT:	&=hums what do you want ? 45520_46710
+*MOT:	what do you want CHILDNAME ? 47810_49120
+*MOT:	&=hums . 50060_50920
+*AAC:	WATER . 54430_55800
+%xPS:	CHI-AAC-P
+*MOT:	water . 56360_57400
+*MOT:	water . 58490_59550
+*MOT:	good+job, I give you water .  59750_62570
+*MOT:	I give you with the cup, okay we are put it inside the bottle, &=hums ? 62750_68680
+*MOT:	okay let's go, pour . 70200_73510
+*MOT:	pour eh . 73800_75330
+*MOT:	CHILDNAME drink it . 75730_77030
+*MOT:	okay . 78730_79750
+*MOT:	there xxx . 81300_82170
+*MOT:	xxx, okay come on, oui@s:fra . 82890_86620
+*CHI:	oui@s:fra . 87010_87740
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	oui@s:fra . 88090_88970
+*AAC:	DRINK . 88150_90270
+%xPS:	CHI-AAC-P
+*MOT:	oui@s:fra a drink, okay . 89850_94320
+*MOT:	drinking [/] drinking . 94970_98310
+*AAC:	WATER . 100970_104040
+%xPS:	CHI-AAC-P
+*MOT:	yes drinking water, good+job . 103370_107450
+*MOT:	okay [/] okay  CHILDNAME drinking . 107940_110990
+*MOT:	oo, okay give it to me, okay, say Mommy come . 119330_123710
+*MOT:	↫l↫look [/] look . 123820_125410
+*MOT:	is +... 125750_126380
+*MOT:	is +... 128210_128780
+*MOT:	is, water is +... 131900_134290
+*AAC:	FINISHED . 139890_141390
+%xPS:	CHI-AAC-P
+*CHI:	xxx . 140050_140970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	give water is finished [/] finished .  141110_145390
+*MOT:	okay water is finished . 146290_148420
+*MOT:	okay let's say +... 148620_150340
+*MOT:	ar, it's uh xxx, what [/] what  do you want Na ? 151390_156310
+*MOT:	what do you want ? 157790_159040
+*AAC:	ICE CREAM . 160970_162520
+%xPS:	CHI-AAC-P
+*MOT:	ice+cream, you need ice+cream, okay [/] okay , come on show me . 163000_167290
+*MOT:	come on give me . 167450_168600
+*AAC:	NOT AVAILABLE . 171350_172780
+%xPS:	CHI-AAC-P
+*MOT:	not available okay [/] okay . 172820_177350
+*MOT:	okay what do you want to do now, okay let's +... 177450_180620
+*AAC:	WRITE . 182450_183710
+%xPS:	CHI-AAC-P
+*MOT:	writing . 183980_185680
+*MOT:	oui@s:fra . 186240_187240
+*AAC:	PAPER . 188760_190050
+%xPS:	CHI-AAC-P
+*MOT:	oui@s:fra paper and +... 189970_193310
+*AAC:	PEN . 194040_195230
+%xPS:	CHI-AAC-P
+*MOT:	and pen, good+job give me five . 194810_199300
+*CHI:	&=other . 198750_199890
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	oo okay . 199750_201830
+*MOT:	this is book okay . 201980_204520
+*MOT:	writing on the book . 205080_206800
+*MOT:	uh start writing when CHILDNAME going to writing, let's look at the plan . 207600_214820
+*MOT:	okay it's here, not there, okay here . 215140_220380
+*MOT:	okay [/] okay . 220810_222750
+*MOT:	I have uh, many color, okay . 222920_227370
+*MOT:	okay CHILDNAME come on, choose . 227500_229660
+*MOT:	come on choose which color do you want, which color is uh this one ? 230030_233240
+*MOT:	come on choose . 233340_234170
+*MOT:	this one is +... 234540_236020
+*CHI:	xxx . 237810_238530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	nah this is, which color is this one ? 238600_240860
+*MOT:	not xxx, color . 241010_242970
+*MOT:	hee . 243300_243940
+*AAC:	xxx . 248420_250390
+%xPS:	CHI-AAC-P
+*CHI:	orange . 248420_249100
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay no . 250100_251600
+*MOT:	it's +... 252290_253030
+*CHI:	&=hums . 254550_255420
+*MOT:	xxx is . 255880_258060
+*AAC:	YELLOW . 257980_259470
+%xPS:	CHI-AAC-P
+*MOT:	yellow color . 260160_262480
+*MOT:	this is yellow color . 262670_264930
+*MOT:	what about this, this is +..? 264980_266590
+*MOT:	xxx this, this one . 267570_269360
+*AAC:	PINK . 270480_271880
+%xPS:	CHI-AAC-P
+*MOT:	this is pink color okay . 271640_274020
+*MOT:	can you come and write it ? 274240_275890
+*MOT:	Na, you come and write it, okay you wanna sit down and write it okay [/] okay . 275920_280690
+*MOT:	come here xxx . 282220_283240
+*MOT:	xxx here . 284850_286220
+*MOT:	bring it here xxx . 286580_288450
+*MOT:	xxx . 289920_293170
+%xPCO:	audio cuts out .
+*MOT:	&=hums . 293250_294240
+*MOT:	uh . 296630_297360
+*MOT:	write it . 297830_298960
+*MOT:	come on write . 299130_300390
+*AAC:	CARROT . 302340_304000
+%xPS:	CHI-AAC-S
+*CHI:	xxx . 303620_304290
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you wanna carrots, oh carrots . 305430_308880
+*MOT:	here ? 309200_309960
+*AAC:	NOT AVAILABLE . 310230_311650
+%xPS:	CHI-AAC-P
+*MOT:	it's not available . 311280_314580
+*MOT:	okay get a chair sit down and write it . 315240_318280
+*MOT:	yes bring your chair . 318790_320420
+*MOT:	it's the orange, xxx Mama@g . 322330_324560
+@End

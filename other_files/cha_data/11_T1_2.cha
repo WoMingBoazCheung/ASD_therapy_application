@@ -1,0 +1,339 @@
+@UTF8
+@PID:	11312/a-00082304-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;00.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	11_T1_2, video
+*MOT:	match the pictures okay . 430_3240
+*COD:	C . 1000_333040
+*AAC:	NO OBSERVED CHILD AAC USE . 1010_3020
+*MOT:	learning . 3280_4240
+*MOT:	here . 4300_5230
+*MOT:	www can you please stand up for me ? 7040_10390
+*MOT:	stand up . 10490_11570
+*MOT:	good+job . 11630_12980
+*MOT:	stand up please . 13050_13840
+*MOT:	up [/] up  xxx here . 13900_16390
+*MOT:	grab . 16920_18010
+*CHI:	&=hums . 18080_18910
+*MOT:	sorry darling can you grab it and then match ? 18310_21570
+*MOT:	match with the remote, where's the remote ? 21660_23400
+*CHI:	&=hums . 26160_26740
+*MOT:	right there, okay can you place that there on that remote picture ?  26530_31260
+*MOT:	this one right here ? 31340_32730
+*MOT:	place that right here . 33540_34600
+*MOT:	good+job . 34710_35750
+*MOT:	next, apple, where's your apple ? 35880_37540
+*MOT:	good, match your apple, where, where is it ? 38510_40420
+*CHI:	xxx . 38580_39530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	right there, good . 40650_41670
+*MOT:	next where's your banana ? 41920_43780
+*MOT:	banana, where's your banana picture ? 44730_46670
+*MOT:	right here . 47160_47900
+*MOT:	good+job . 48420_49670
+*MOT:	(o)kay . 50520_51290
+*MOT:	and here let's see . 52180_54390
+*MOT:	so where is the water ? 54770_56630
+*MOT:	can you grab me the water ? 56900_58550
+*MOT:	water . 58630_59920
+*CHI:	riri . 58760_59790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for water .
+*MOT:	that's a comb darling . 59950_61620
+*MOT:	you got the comb, and then grab the water . 62400_66340
+*CHI:	riri . 66510_67240
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for water .
+*MOT:	where's your water ? 67120_68440
+*MOT:	right here . 68530_69490
+*CHI:	riri . 69510_70110
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child's word for water .
+*MOT:	good+job . 69900_71460
+*MOT:	give me a high+five . 71740_73080
+*CHI:	&=other . 72470_73360
+%xgco:	Child gives his mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	another one . 73260_74090
+*CHI:	&=other . 73620_74440
+%xgco:	Child gives his mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	high+ten . 74310_75020
+*CHI:	&=other . 74830_75680
+%xgco:	Child gives his mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	good+job . 75260_76730
+*CHI:	&=other . 76470_77170
+%xgco:	Child gives his mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	here . 77080_77770
+*CHI:	&=other . 77620_79510
+%xgco:	Child puts his head in his mother's lap .
+%xIS:	CHI-Gesture-S
+*MOT:	it's okay . 78020_79350
+*MOT:	(o)kay <come on> [/] come on . 79650_81080
+*MOT:	let's see . 81340_82450
+*MOT:	so what's this again ? 83730_85230
+*CHI:	riri . 85480_86130
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child's word for water .
+*MOT:	water . 86170_86980
+*MOT:	(o)kay let's match the picture to the actual item okay ? 87170_92290
+*CHI:	&=reaching . 91590_93080
+%xIS:	CHI-Gesture-S
+*MOT:	so I'm just gonna place that right here . 92480_95140
+*MOT:	dumnoling . 95280_97370
+*MOT:	can you, can you stay here with Mommy, here . 97900_100260
+*MOT:	www . 100290_101020
+*MOT:	we're just gonna place them there . 101100_103070
+*MOT:	you have your comb . 104200_105910
+*MOT:	and what's this, apple . 106480_107880
+*CHI:	abi . 108230_108890
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	apple . 109410_110050
+*MOT:	okay . 110330_110930
+*MOT:	and your remote, what's this ? 111400_112990
+*CHI:	rimin . 113530_114270
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	remote . 114150_115280
+*MOT:	(o)kay &=grunts . 115560_116770
+*MOT:	(o)kay grab me the picture of the apple . 117130_120520
+*MOT:	where's the apple b@g ? 120640_121840
+*MOT:	grab the apple, where's the apple ? 121980_123480
+*CHI:	abi . 124020_124920
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for apple .
+*MOT:	apple [/] apple . 124460_126410
+*CHI:	abi . 126520_127250
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for apple .
+*MOT:	good+job, oh you get the apple . 126920_128510
+*CHI:	abi . 128890_129500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for apple .
+*MOT:	get, get the +... 129270_130420
+*MOT:	and then, where's the apple, there . 131300_133390
+*MOT:	match . 133630_134290
+*MOT:	where's your apple ? 134650_135500
+*MOT:	match . 135590_136040
+*MOT:	good+job . 136070_137300
+*MOT:	next where's your banana ? 137320_138890
+*MOT:	hold on, let's go first with the banana . 140050_142210
+*MOT:	where's the banana ? 142230_143230
+*MOT:	grab your banana picture . 143770_145380
+*MOT:	where's the banana ? 145590_146810
+*MOT:	banana . 147070_148220
+*CHI:	nana . 148720_149280
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for banana .
+*MOT:	where's banana ? 148850_149950
+*CHI:	mama . 151850_152520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for banana .
+*MOT:	banana, good, where is it ? 151940_153690
+*MOT:	where's your banana ? 153770_154870
+*MOT:	good+job . 154970_156020
+*MOT:	on next . 156080_156860
+*MOT:	water . 157000_157630
+*CHI:	riri . 157920_158540
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for water .
+*MOT:	okay where's the water now ? 158480_160010
+*MOT:	good+job darling . 160780_162080
+*MOT:	(o)kay <where's your comb> [/] where's your comb ?  163620_166850
+*CHI:	weh . 165850_166970
+%xDN:	CHI-Speech-ND
+*MOT:	oh good . 167230_168360
+*MOT:	we match it . 168620_170070
+*CHI:	&=hums . 170220_171120
+*MOT:	good, and where's your remote ? 170700_172250
+*CHI:	ri . 172850_173430
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child's word for remote .
+*MOT:	where's your remote ? 173120_174270
+*MOT:	good, can you match it ? 174940_176110
+*CHI:	&=hums . 176420_177160
+*MOT:	good+job darling . 176790_177990
+*MOT:	good . 179180_179780
+*CHI:	degah . 179860_180560
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay, give me a high+five . 180230_182720
+*CHI:	&=other . 182190_183010
+%xgco:	Child gives his mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	great . 183120_183800
+*MOT:	again . 183950_184640
+*MOT:	so +... 185590_186690
+*MOT:	let's see . 187410_188410
+*MOT:	what's this again ? 189260_190500
+*CHI:	ingi . 190880_191540
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what's this ? 191630_192700
+*CHI:	riri . 193090_193900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child's word for water .
+*MOT:	water . 194450_195380
+*CHI:	rini . 195870_196570
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child's word for water .
+*MOT:	oh we forgot . 196360_198010
+*MOT:	what about this one darling ? 198030_199540
+*MOT:	you wanna drink your water ? 199590_201410
+*MOT:	see your drink . 201710_202440
+*CHI:	riri . 201850_202620
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child's word for water .
+*CHI:	&=moving .
+%xIS:	CHI-Gesture-S
+*MOT:	what do you say to Mom ? 202620_203740
+*CHI:	me . 203980_204390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	hmm ? 204430_204920
+*MOT:	&=taps what do you want me to do ? 205200_206760
+%xPCO:	parent gestures to water bottle .
+*CHI:	&=moans . 207410_207910
+*MOT:	what is it ? 208460_209470
+*MOT:	oh . 213330_214190
+*MOT:	what's that ? 217140_218030
+*MOT:	(o)kay what about this, you want me to help you with this ? 220540_223290
+*CHI:	&=hums . 221670_222700
+*CHI:	ne . 223200_223880
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you want to eat ? 223750_224550
+*MOT:	eat banana no ? 225570_226550
+*CHI:	nu . 226660_227300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no ? 227440_228170
+*MOT:	what's that ? 229040_229830
+*CHI:	&=giving . 229360_230650
+%xIS:	CHI-Gesture-S
+*MOT:	you want me to open this no ? 229860_231700
+*CHI:	&=hums . 232890_234060
+*MOT:	yeah ? 233840_234430
+*MOT:	no ? 234620_235260
+*MOT:	hmm can you set that aside baby ? 236230_238320
+*MOT:	yes place that right here . 238600_240070
+*MOT:	what do you ask Mama when you're asking for help ? 240620_244480
+*MOT:	you say +... 244570_245270
+*CHI:	++ te . 245430_246260
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	beh . 246790_247530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates please .
+*MOT:	please . 247840_248660
+*CHI:	blees . 248540_249250
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child approximates please .
+*MOT:	good . 249480_250080
+*MOT:	help me please . 250300_251750
+*CHI:	bee . 251690_252400
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	please . 252360_253000
+*MOT:	see you can +... 253050_254020
+*CHI:	&=hums . 254050_254800
+*MOT:	you want me to open it up for you ? 254670_256330
+*MOT:	you want me to open up the banana ? 257450_259780
+*CHI:	&=hums . 257970_259770
+*MOT:	here come here . 259840_260590
+*MOT:	www . 260630_261740
+*MOT:	you stay here with ma, I'm gonna give that to you hold on . 261780_264340
+*CHI:	guang . 264150_265450
+%xDN:	CHI-Speech-ND
+*MOT:	it's okay come here xxx . 264770_266750
+*MOT:	oh . 267300_267890
+*MOT:	what xxx . 268090_269240
+*MOT:	www . 269310_271100
+*MOT:	it's okay . 271450_272290
+*CHI:	&=other . 272050_273290
+%xgco:	Child hugs his mom and sits in her lap .
+%xIS:	CHI-Gesture-S
+*MOT:	later okay ? 272900_273920
+*MOT:	we'll play with the phone alright ? 273950_275770
+*MOT:	what's this ? 275860_276910
+*CHI:	riri . 276940_277600
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child's word for water .
+*MOT:	ai, look at this one what's this ? 277500_279680
+*CHI:	riri . 279750_280440
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	banana ? 280260_281130
+*CHI:	nana . 281380_281950
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	open . 282070_282760
+*CHI:	emi . 282760_283630
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you want me to open no ? 283670_285390
+*CHI:	nana . 285420_286130
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no, okay sorry I didn't know you didn't like it . 285990_289320
+*MOT:	so, ma, no open banana . 289330_291190
+*CHI:	riri . 291730_292660
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay I'm just gonna set this one aside alright ? 292400_294630
+*CHI:	riri . 295580_296310
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay good there . 295930_297710
+*MOT:	there you go . 298550_300140
+*CHI:	riri . 300190_300890
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=hums . 300880_301820
+*MOT:	(o)kay there . 302910_304150
+*MOT:	and +... 304610_305640
+*MOT:	what do you want ? 305860_306910
+*MOT:	what do, what else do you want to do man ? 306940_309180
+*MOT:	huh ? 309860_310540
+*MOT:	you sit down properly sat baby . 311360_313450
+*MOT:	sit down www . 313490_314850
+*MOT:	sit down properly it's okay baby it's okay . 314930_317400
+*MOT:	you have to sit down properly can you ? 317490_319620
+*MOT:	it's fine, it's okay . 321020_323050
+*CHI:	&=cries . 321570_324000
+*MOT:	I know it's okay come here . 323610_325300
+*CHI:	&=whines . 324410_325840
+*MOT:	can you give Mama a hug ? 325670_327120
+*MOT:	come on, ready . 327240_328480
+*MOT:	xxx it's okay . 328560_331180
+*CHI:	&=other . 328860_331060
+%xgco:	Child hugs his mom after she asks for one .
+%xIS:	CHI-Gesture-I
+*CHI:	&=cries .
+@End

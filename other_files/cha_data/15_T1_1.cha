@@ -1,0 +1,137 @@
+@UTF8
+@PID:	11312/a-00082321-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, FAT Father, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;04.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|FAT|||||Father|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	15_T1_1, video
+*COD:	C . 1_314760
+*AAC:	No observed child AAC use . 30_2040
+*MOT:	No observed parent verbal prompts . 50_1240
+*MOT:	okay . 1240_2270
+*MOT:	can you put all the eggs in ? 2470_4960
+*MOT:	can you put them in and match them up ? 6410_8460
+*CHI:	&=grunts . 19460_20050
+*MOT:	can we put them back in ? 23570_25110
+*CHI:	&=coughs . 26790_27910
+*MOT:	oh no . 33840_35250
+*MOT:	can you go get that one please ? 37610_39240
+*MOT:	go get the one that fell .  40010_41550
+*CHI:	ah aygi . 44800_47250
+%xDN:	CHI-Speech-ND
+*MOT:	can you go get it ? 47980_49740
+*CHI:	&=groans . 51170_53450
+*MOT:	I will take the eggs if you keep doing that . 51490_54000
+*CHI:	ay . 58310_60390
+%xDN:	CHI-Speech-ND
+*MOT:	Mommy's gonna put them back let's xxx, no . 63040_66390
+*CHI:	&=groans . 67430_68550
+*CHI:	xxx . 69720_71480
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME . 70210_71680
+*MOT:	stop . 72580_73590
+*MOT:	okay . 73840_74680
+*MOT:	well . 75210_75940
+*MOT:	okay . 77200_78110
+*FAT:	CHILDNAME <look at Daddy> [/] look at Daddy .   79680_83680
+*FAT:	hey [/] hey  CHILDNAME hey . 83940_87280
+*FAT:	look at Daddy . 88830_90080
+*FAT:	can we not throw them on the ground can we listen to Mommy please ? 90830_94040
+*CHI:	&=shaking . 92860_96440
+%xIS:	CHI-Gesture-S
+*FAT:	can we listen to Mommy please ? 94800_96770
+*MOT:	let's put them all back in the carton . 98520_100330
+*FAT:	let's put them in the cart . 100250_101290
+*FAT:	which one goes here ? 103520_105290
+*CHI:	xxx . 105790_106780
+%xDN:	CHI-Speech-ND
+*FAT:	xxx . 105890_107120
+*FAT:	which one goes here, does that one go there ? 107210_109580
+*CHI:	no . 109180_109880
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*FAT:	does that, oh good+job CHILDNAME good+job . 111160_115480
+*FAT:	oh we got another one . 116420_118480
+*MOT:	xxx . 119960_121130
+*FAT:	CHILDNAME which, where's the yellow one ? 120560_122830
+*FAT:	where's the yellow one CHILDNAME ? 124450_126590
+*FAT:	CHILDNAME where's yellow ? 126850_128370
+*FAT:	show Daddy yellow . 128600_130020
+*FAT:	CHILDNAME show Daddy yellow . 131020_133490
+*FAT:	CHILDNAME can you show Daddy yellow ? 134490_136830
+*FAT:	can you put up the yellow one on ? 137580_139900
+*CHI:	neyoo . 140830_142530
+%xDN:	CHI-Speech-ND
+*FAT:	can you put the yellow one on ? 142980_145320
+*FAT:	don't hit Daddy please . 146680_148280
+*CHI:	&=groans . 147210_149390
+*FAT:	come here . 148510_149420
+*FAT:	can you put the yellows together ? 149490_151250
+*CHI:	canyu ay . 152600_155880
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	help ? 155130_156020
+*FAT:	good+job . 156750_158200
+*FAT:	good+job CHILDNAME . 164140_166070
+*MOT:	put them in . 165860_166830
+*FAT:	good+job . 167400_169000
+*MOT:	do you need help ? 168040_169310
+*FAT:	look . 169530_170450
+*FAT:	good job, put that one in . 171720_174040
+*FAT:	good_job@si . 176200_177510
+*CHI:	weeyuh . 191040_194510
+%xDN:	CHI-Speech-ND
+*MOT:	last one . 200730_201530
+*FAT:	last one CHILDNAME . 201740_202940
+*FAT:	put it together . 203190_204510
+*MOT:	yay . 207710_209580
+*FAT:	yay good+job CHILDNAME . 207830_211620
+*FAT:	close it up . 212430_213510
+*FAT:	good+job . 213770_215280
+*FAT:	wow very good job buddy . 215680_218210
+*MOT:	xxx . 219900_220920
+*MOT:	should we open it again ? 232310_234240
+*MOT:	open . 238740_239820
+*MOT:	open ? 242770_243750
+*CHI:	ewee oo pupu . 244110_246720
+%xDN:	CHI-Speech-ND
+*MOT:	open . 246770_247650
+*MOT:	close . 249540_250420
+*CHI:	ee uh . 251210_252830
+%xDN:	CHI-Speech-ND
+*CHI:	&=other . 254190_256490
+%xgco:	Kid pushes mom's hand away .
+%xIS:	CHI-Gesture-S
+*CHI:	awa .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	there's CHILDNAME . 259990_261180
+*CHI:	&=shaking . 261840_263820
+%xIS:	CHI-Gesture-S
+*CHI:	&=breathes . 263640_265140
+*MOT:	do you see CHILDNAME ? 264030_265970
+*CHI:	&=shaking . 265550_267100
+%xIS:	CHI-Gesture-S
+*CHI:	&=groans . 267400_268430
+*MOT:	open the eggs . 271090_273160
+*CHI:	&=hums . 274380_276820
+*MOT:	should we open ? 274520_277380
+*CHI:	&=other . 276500_278030
+%xgco:	Kid pushes mom's hand away .
+%xIS:	CHI-Gesture-S
+*MOT:	close . 278710_279640
+*MOT:	open . 287310_289770
+*CHI:	&=other . 289090_290360
+%xgco:	Kid pushes mom's hand away .
+%xIS:	CHI-Gesture-S
+*MOT:	open . 290940_291730
+*MOT:	open, close . 293150_294780
+*MOT:	open . 298480_300240
+*MOT:	are you watching yourself ? 302090_303930
+*MOT:	do you see CHILDNAME and Mommy ? 306470_308740
+*MOT:	you want open ? 313170_314650
+@End

@@ -1,0 +1,230 @@
+@UTF8
+@PID:	11312/a-00082332-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|5;02.|female|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	17_T1_2, video
+*COD:	C . 1_322080
+*AAC:	No observed child AAC use . 90_2030
+*MOT:	clap the hands . 790_1700
+*MOT:	clap [/] clap  the hands clap . 1760_4910
+*CHI:	&=other . 4570_5540
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	clap Mommy hand . 5310_7080
+*MOT:	allez@s:fra claps . 7110_8890
+*MOT:	clap Mommy hand . 9060_10480
+*CHI:	&=other . 10210_10670
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	clap again clap . 10590_12340
+*CHI:	&=other . 12860_13540
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	clap again . 13320_14640
+*CHI:	&=other . 15170_15770
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	clap, you see, Angela is see you, clap again . 15490_19250
+*CHI:	&=other . 17400_18070
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*CHI:	&=other . 19410_20000
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	clap again &=laughs . 19470_21570
+*CHI:	&=other . 21440_22050
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	clap, this is +... 21900_23700
+*MOT:	++ one finger . 25010_27060
+*MOT:	okay come [/] come [/] come [/] come . 27200_28870
+*MOT:	this is +... 28980_30450
+*CHI:	&=coughs &=hums .  30180_31460
+*MOT:	answer, this is +... 30900_32730
+*CHI:	two . 32690_33210
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	two finger, bravo, give me five . 33300_37170
+*CHI:	&=other . 36670_37480
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	<this is> [/] this is  +...  37420_40210
+*CHI:	three . 40000_40830
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	three finger &=claps oh . 40780_43930
+*CHI:	&=other . 43670_44540
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	this is +... 44460_45420
+*CHI:	four . 46120_46730
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	four bravo . 46750_49440
+*CHI:	&=other . 49260_50030
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	<this is> [/] this is  +...   49640_52300
+*CHI:	&=other . 50790_51280
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*CHI:	xxx . 52550_53350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	this is how many finger ? 53440_54760
+*CHI:	&=other . 55680_56520
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*CHI:	&=hums . 56320_56990
+*MOT:	okay do you want to give me five ? 57450_59220
+*CHI:	&=other . 58240_58860
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	this is +... 60570_61520
+*MOT:	this is +... 62780_63490
+*MOT:	six finger . 64370_66010
+*MOT:	say six finger . 66860_68670
+*CHI:	&=coughs . 69500_70650
+*MOT:	CHILDNAME, six finger . 70540_73020
+*MOT:	good+job . 74320_75300
+*CHI:	&=coughs . 75280_76810
+*MOT:	oh you have a cold, this is seven . 76230_78550
+*MOT:	this is +... 78800_79700
+*MOT:	this is +... 80960_81610
+*CHI:	eight . 81910_82700
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	<this is> [/] this is  +...  82590_84310
+*CHI:	ten . 84290_85020
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	good+job give me five . 84880_88190
+*CHI:	&=other . 88000_88620
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	oh this is ten finger . 88270_90760
+*CHI:	&=other . 89890_90470
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*MOT:	give me ten . 90810_92010
+*MOT:	give me ten, okay . 92150_94650
+*CHI:	&=other . 92900_93700
+%xgco:	Child gives mom a high five .
+%xIS:	CHI-Gesture-I
+*CHI:	&=hums . 93290_94420
+*MOT:	show me, CHILDNAME show me your hand, where is your hand ? 94750_98810
+*MOT:	show me your hand . 99060_100270
+*CHI:	give me dinosaur . 100350_101970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I get the dinosaur ? 102160_104220
+*MOT:	oh xxx dinosaur . 104320_107100
+*CHI:	xxx . 105040_106700
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay show me your eyes, where is your eyes . 107410_109880
+*MOT:	&=hums good+job, you should, show xxx . 109990_113120
+*MOT:	tell me your mouth . 113910_115260
+*MOT:	where is your mouth ? 115270_116090
+*CHI:	mouth . 116400_117220
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	yes where is your mouth, show me your mouth . 117190_119240
+*MOT:	show me . 120400_121260
+*CHI:	&=coughs . 122480_123530
+*MOT:	okay show me your eyes . 123020_125180
+*MOT:	okay show me your ear . 126480_128000
+*MOT:	show me your nose . 128760_129950
+*MOT:	show me your &+fa, mouth . 131290_133060
+*MOT:	show me your teeth [/] teeth . 133440_136220
+*MOT:	that [/] that  is the head . 136380_138050
+*MOT:	show me your face . 138440_139790
+*MOT:	where is your face ? 140130_141260
+*MOT:	where is the, this is the face . 143090_145330
+*MOT:	&=hums this is the &+fa, show me your head . 145800_148420
+*MOT:	okay show me your stomach . 149670_151170
+*CHI:	&=grunts . 151730_152470
+*MOT:	where is the stomach ? 152270_153450
+*CHI:	&=hums . 153480_154400
+*MOT:	na, the this is the stomach, show me your hand . 154660_158000
+*CHI:	goti eh uh . 158000_159320
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	come [/] come [/] come , come on sit . 159320_162170
+*MOT:	xxx want to see your face . 162270_165110
+*MOT:	lookie look [/] look [/] look  &=laughs .  165180_170220
+*MOT:	okay [/] okay  let's do the funny thing . 170620_173930
+*MOT:	okay let's clap . 174070_175650
+*MOT:	okay . 175820_176690
+*MOT:	<baby finger> [/] baby finger  where are you &=sings ? 178090_182600
+*MOT:	where are you &=sings ? 184910_186800
+*MOT:	<I am here> [/] I am here  what do you do &=sings ? 187580_193100
+*MOT:	<Mother finger> [/] Mother finger  where are you &=sings ? 193480_198260
+*MOT:	<here I am> [/] here I am  what do you do &=sings ? 198500_203760
+*MOT:	<brother finger> [/] brother finger  where &=sings +/. 204330_207590
+*CHI:	where . 207370_208150
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	ah ? 208470_209350
+*MOT:	okay let's do, maybe you don't like that song, okay let's do Baby_Shark . 210780_215060
+*MOT:	Baby_Shark ? 215260_216310
+*CHI:	&=groans . 216190_217670
+*MOT:	baby, allez@s:fra . 217330_219990
+*MOT:	<Baby_Shark dododododo> [/] Baby_Shark dododododo  Baby_Shark &=sings . 220260_227310
+*CHI:	esha . 222140_223460
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	uh . 224300_225190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums . 225320_227270
+*MOT:	<Mommy_Shark dododododo> [/] Mommy_Shark dododododo  &=laughs Mommy_Shark &=sings . 227790_237320
+*MOT:	Sister_Shark dododododo baby sister shark dododododo Sister_Shark &=sings &=laughs . 237920_245490
+*MOT:	oh that, oh move . 245630_249240
+*MOT:	you are tired okay . 249250_250370
+*MOT:	back up, oh look at it, look there . 250410_253830
+*MOT:	look who is there . 253870_255840
+*CHI:	eh &=hums . 255350_257020
+%xDN:	CHI-Speech-ND
+*MOT:	&=hums . 256470_257240
+*MOT:	look up xxx . 257340_259140
+*MOT:	no [/] no [/] no  <it's okay> [/] <it's okay> [/] it's okay  CHILDNAME . 260260_263490
+*CHI:	&=groans . 260710_261610
+*MOT:	<it's okay> [/] it's okay  what do you want to do ? 263730_266110
+*CHI:	&=grunts . 265620_266420
+*MOT:	&=hums . 266540_267360
+*MOT:	what do you want to do, you want to eating ? 267730_270120
+*MOT:	are you hungry ? 270370_271880
+*MOT:	you want to eat the bread ? 272530_274020
+*MOT:	what do you want to do ? 274950_276140
+*CHI:	&=coughs .  277200_281020
+*MOT:	heh ? 277850_278540
+*MOT:	oh no CHILDNAME has a cold . 281050_284670
+*MOT:	sorry Mama@g . 285720_287110
+*MOT:	okay [/] okay . 287310_289160
+*MOT:	sit down . 289260_290180
+*MOT:	come [/] come [/] come [/] come . 290360_293350
+*MOT:	what do you want ? 293710_295080
+*MOT:	this is, what is this one ? 295380_297330
+*CHI:	star . 297400_297940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	it's star . 298030_300010
+*MOT:	okay [/] okay  this is the star . 300350_304110
+*MOT:	what is this one ? 304350_305740
+*MOT:	what is this one ? 308470_309680
+*CHI:	square . 310070_311030
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	square good+job . 311050_313510
+*MOT:	what is this one ? 314330_315910
+*CHI:	a triangle . 318760_319970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	triangle . 320010_321950
+@End

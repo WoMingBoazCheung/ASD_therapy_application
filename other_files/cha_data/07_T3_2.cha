@@ -1,0 +1,100 @@
+@UTF8
+@PID:	11312/a-00082290-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, FAT Father, AAC Media, COD Media
+@ID:	eng|AAC|CHI|6;09.|male|||Target_Child|||
+@ID:	eng|AAC|FAT|||||Father|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	07_T3_2, video
+*COD:	C . 10_59800
+*CHI:	&=yells &=mumbles . 6300_8890
+*FAT:	let's reset it . 10120_11820
+*AAC:	CATCH . 13140_15090
+%xPS:	CHI-AAC-S
+*FAT:	catch . 14680_15580
+*FAT:	xxx . 22730_24340
+*FAT:	switching positions, reset . 25310_27250
+*AAC:	CATCH . 29290_30880
+%xPS:	CHI-AAC-S
+*FAT:	catch . 29830_31290
+*FAT:	good+job Skyler . 32200_33770
+*FAT:	oh no, reset now . 39990_42900
+*FAT:	no because we're the presenter . 44170_45980
+%xPCO:	parent speaking to sibling .
+*AAC:	CATCH . 46530_48070
+%xPS:	CHI-AAC-S
+*FAT:	catch . 47320_48680
+*FAT:	xxx . 55010_56080
+*COD:	U . 59810_73160
+*COD:	C . 73180_124760
+*CHI:	&=giving . 74490_76280
+%xgco:	Target child gives cup to parent
+%xIS:	CHI-Gesture-S
+*FAT:	this is a dirty cup Sky . 75510_77810
+*CHI:	&=reaching . 77370_78330
+%xgco:	Target child reaches out to hit ball
+%xIS:	CHI-Gesture-S
+*FAT:	ask for it . 82990_83590
+*AAC:	CATCH . 83950_84960
+%xPS:	CHI-AAC-P
+*FAT:	catch Skyler . 85150_87280
+*FAT:	get ready . 88900_89860
+*FAT:	okay here you throw, here pass to Sky .  94990_99420
+%xPCO:	parent responds to sibling .
+*FAT:	xxx . 103720_105580
+*FAT:	reset it . 105850_106750
+*FAT:	www . 113710_115680
+%xPCO:	parent speaks to other child .
+*FAT:	alright Sky . 118070_119620
+*AAC:	CATCH . 119630_121870
+%xPS:	CHI-AAC-P
+*FAT:	catch . 121180_122100
+*FAT:	good pass it to him . 122140_123740
+%xPCO:	parent instructing sibling .
+*COD:	U . 124770_195100
+*COD:	C . 195110_328510
+*AAC:	DRINK . 197050_198350
+%xPS:	CHI-AAC-P
+*FAT:	drink . 197360_198600
+*CHI:	bubu &=hums . 197560_201660
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*FAT:	xxx . 208210_209510
+*FAT:	look Skylar . 212640_213930
+*FAT:	sit there xxx fingers inside the cup . 220460_223030
+*CHI:	&=giving . 227400_229620
+%xgco:	Target child gives cup to parent
+%xIS:	CHI-Gesture-S
+*FAT:	thanks . 229420_230250
+*FAT:	so xxx . 230690_231640
+*AAC:	COMB . 232640_234680
+%xPS:	CHI-AAC-P
+*FAT:	comb, just gonna, gonna pick the comb . 236260_240600
+*FAT:	see this is the one you want, drink . 243620_246150
+*FAT:	okay . 248770_249450
+*FAT:	reset it &=sighs . 252110_254210
+*AAC:	DRINK . 255780_258510
+%xPS:	CHI-AAC-S
+*FAT:	drink . 257230_258270
+*FAT:	good+job Skylar . 258390_260250
+*FAT:	www . 268610_273550
+%xPCO:	parent speaking to sibling .
+*FAT:	reset . 278920_280600
+*FAT:	oh Sky you're gonna get your fingers all sticky . 284390_287630
+*FAT:	www . 295970_297080
+%xPCO:	parent speaks to other child .
+*FAT:	do you want another drink Skylar ? 303350_305720
+*FAT:	www . 306510_307410
+%xPCO:	parent speaking to sibling .
+*FAT:	do you want another drink ? 310530_312030
+*CHI:	&=giving . 312890_317000
+%xgco:	Target child gives cup to parent
+%xIS:	CHI-Gesture-S
+*FAT:	xxx . 317310_317500
+*AAC:	DRINK . 318130_320070
+%xPS:	CHI-AAC-P
+*FAT:	drink good+job . 319520_321870
+*FAT:	excellent . 322710_324060
+@End

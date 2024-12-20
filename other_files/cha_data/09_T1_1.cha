@@ -1,0 +1,234 @@
+@UTF8
+@PID:	11312/a-00082293-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI||male|5;10.||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	09_T1_1, video
+*COD:	C . 1_156000
+*AAC:	No AAC use , no AAC device present . 30_1030
+*MOT:	xxx . 250_1290
+*MOT:	let's see do you know any of these dinosaurs ? 2210_5100
+*CHI:	xxx . 5070_5480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yes ? 5790_6480
+*MOT:	what do we see let's look I don't recognize most of these names but let's see (un)til we recognize a name . 7820_12460
+*CHI:	gigantosaurus . 13260_15200
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	gigantosaurus that's right . 15440_17600
+*MOT:	and who's this ? 20390_21520
+*MOT:	jurassic giant killers . 21540_23930
+*CHI:	Jurassic_World . 25340_27000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	Jurassic_World yeah hey who's this ? 27590_30190
+*MOT:	what's that one ? 30600_31610
+*MOT:	this is a +... 32650_33780
+*CHI:	artemis allosaur . 34080_35630
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	artemis+allosaur . 35810_37590
+*MOT:	that's an allosaurus . 39150_40950
+*MOT:	were you gonna read that book from school ? 41790_43900
+*CHI:	&=hums . 46210_46770
+*MOT:	do you wanna read that book from school ? 46760_48670
+*CHI:	yes . 48700_49230
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	(o)kay can you read it to me ? 49390_50740
+*MOT:	you're so good at reading would you read that book to me ? 51590_53430
+*MOT:	would you read it to Mommy please ? 54900_56270
+*MOT:	okay you read it to Mommy . 58040_59530
+*MOT:	okay let's <go from> [/] go from  the start . 64500_65980
+*MOT:	what's it called ? 65980_66890
+*CHI:	Hide_And_Seek . 67840_69070
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=hums . 69060_69630
+*MOT:	okay where does it go read it . 73300_75220
+*CHI:	where can I hide ? [+ bkr] 80010_82670
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading a book .
+*CHI:	I hide behind a chair .  [+ bkr] 84460_87990
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading a book .
+*MOT:	&=hums . 88320_89290
+*MOT:	go ahead . 91860_92700
+*MOT:	do you wanna keep reading ? 94050_95640
+*MOT:	don't touch &~mo, no [/] no  don't touch no [/] no [/] no  don't touch Mommy's computer please . 96880_99930
+*CHI:	McGill . 99860_101030
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah McGill that's right . 101650_103300
+*MOT:	(o)kay . 104070_104830
+*CHI:	xxx . 104490_105880
+%xDN:	CHI-Speech-ND
+*CHI:	er wahim . 106830_108100
+%xDN:	CHI-Speech-ND
+*MOT:	we can play on Mommy's computer after . 109560_111230
+*CHI:	huh . 110150_110720
+%xDN:	CHI-Speech-ND
+*MOT:	do you wanna read this book or no ? 112580_114010
+*CHI:	↫km↫Mommy's computer . 113310_115670
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	Mommy's computer later we'll play on Mommy's computer later . 115560_118150
+*MOT:	here why don't you keep reading ? 119320_120740
+*CHI:	uh . 119820_120440
+%xDN:	CHI-Speech-ND
+*CHI:	yeah hide . 121050_121730
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I can hide behind my hair .  [+ bkr] 122020_123050
+%xPCO:	parent is reading a book .
+*CHI:	I can hide tru .  [+ bkr] 123900_126590
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading a book .
+*MOT:	yes . 126770_127470
+*CHI:	I can hide in the .  [+ bkr] 130410_132080
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading a book .
+*MOT:	I can hide in the mess .  [+ bkr] 132540_133770
+%xPCO:	parent is reading a book .
+*CHI:	I can hide under the rug .  [+ bkr] 134560_138170
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading a book .
+*MOT:	&=hums . 138410_139270
+*CHI:	I can hide a hug .  [+ bkr] 140720_142390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is reading a book .
+*MOT:	I can hide in a hug &=kisses good+job . 142430_145660
+%xPCO:	parent is reading a book .
+*MOT:	hey don't touch Mommy's computer what are we gonna do now ? 146670_149160
+*CHI:	&=hums . 147220_147880
+*MOT:	what should we do next &=gasps  ↫d↫do you wanna look at your big space book and look at all the planets ? 149650_153590
+*CHI:	yes . 150530_151270
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums . 153840_154570
+*MOT:	we love the planets right ? 154940_156390
+*COD:	U . 156000_196000
+*COD:	C . 196000_327910
+*MOT:	cool [/] cool  race+car . 196060_197290
+*MOT:	(o)kay let me get more pieces for you . 198910_200600
+*CHI:	&=hums . 207140_209130
+*MOT:	here . 210510_210910
+*MOT:	which colour would you like ? 211340_212560
+*MOT:	what colour would you like ? 213590_214390
+*CHI:	yes . 214360_215090
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	tell Mommy what colour . 214990_216340
+*CHI:	yes . 216700_217080
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I want +...  217210_218010
+*MOT:	I want +... 219650_220600
+*CHI:	yes . 221670_222310
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=pointing . 222920_224260
+%xIS:	CHI-Gesture-S
+*MOT:	do you want yellow blue ? 222920_224610
+*CHI:	blue . 225070_225730
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	(o)kay which blue light blue or dark blue ? 225930_228100
+*CHI:	dark blue . 229230_230070
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	great here you go . 230050_231260
+*CHI:	blue's cool . 233530_234610
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	blue's cool . 234630_235550
+*MOT:	(o)kay what colour do you want now ? 235990_237220
+*MOT:	tell Mommy what colour would you like again . 238010_239900
+*MOT:	no tell Mommy . 239930_241250
+*MOT:	I want +... 241650_242630
+*CHI:	se . 242400_242910
+%xDN:	CHI-Speech-ND
+*MOT:	I want +... 244420_245030
+*MOT:	what colour is that ? 246750_247940
+*CHI:	that . 248150_248790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	you want that . 249190_250120
+*CHI:	red . 250140_250800
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	red good .  250830_252490
+*CHI:	ra . 251340_251970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	&=hums . 252990_253970
+*MOT:	awesome oh that's a cool front of your car . 255610_258100
+*CHI:	xxx . 257370_259000
+%xDN:	CHI-Speech-ND
+*MOT:	orange . 258740_259970
+*MOT:	okay what else ? 260200_260720
+*CHI:	green . 260720_261080
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	green . 261030_261920
+*CHI:	&=hums . 263900_264430
+*MOT:	yellow . 265740_266550
+*CHI:	yellow . 267250_268430
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	(o)kay now <you pick> [/] you pick  what's next . 270030_272100
+*MOT:	what's that ? 276490_277220
+*MOT:	this is the colour +... 279580_280670
+*CHI:	violet . 283870_284900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	violet very nice . 285070_286960
+*CHI:	purple . 286930_287720
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	purple . 287820_288840
+*CHI:	purple . 290370_291220
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	I like your cool [/] cool  car . 291860_293770
+*CHI:	&=hums . 292680_294160
+*CHI:	&=hums . 294620_296430
+*MOT:	cool [/] cool  race+car . 294720_295930
+*CHI:	&=hums . 299260_300300
+*MOT:	hey where'd you put your chomp ? 300940_302430
+*CHI:	&=hums . 301210_303020
+*MOT:	can you put your chomp back on please ? 303750_305430
+*CHI:	&=hums yes . 305160_306450
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	(o)kay good boy thank+you . 306920_308600
+*CHI:	&=hums thank . 308250_309370
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	let's see if we have a friend to put on our car, oh we do . 311280_314670
+*MOT:	can we put our friend in our car ? 314750_316280
+*CHI:	oh yeah . 316590_317590
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	wow &=laughs . 317980_319580
+*CHI:	&=hums . 319380_320050
+*MOT:	can she go in the car yes or no ? 320230_323120
+*CHI:	wow . 320880_322040
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	yes . 324040_324730
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	can you put her on ? 324710_325660
+@End

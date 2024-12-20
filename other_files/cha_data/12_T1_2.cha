@@ -1,0 +1,287 @@
+@UTF8
+@PID:	11312/a-00082309-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|4;09.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	12_T1_2, video
+*COD:	C . 1_361680
+*AAC:	No CHI-ACC Observed . 1_361680
+*MOT:	knees here CHILDNAME and +... 1470_2960
+*MOT:	<get up> [/] <get up> [/] <get up> [/] get up . 3030_5860
+*CHI:	&=other . 3150_3430
+%xgco:	Target child gestures to head while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-S
+*MOT:	okay CHILDNAME let's do this . 5910_8080
+*MOT:	head shoulders knees and toes &=sings . 8200_14220
+*CHI:	&=other . 9060_9600
+%xgco:	Target child gestures to head while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*CHI:	&=other . 10260_11000
+%xgco:	Target child gestures to shoulders while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*CHI:	&=other . 11900_12590
+%xgco:	Target child gestures to knees while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*CHI:	&=other . 12790_13390
+%xgco:	Target child gestures to toes while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*CHI:	&=other . 14230_15100
+%xgco:	Target child gestures to head while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*MOT:	head@si . 14300_15330
+*MOT:	<what is this> [/] what is this  &=pointing ? 16630_18420
+*CHI:	&=other . 16870_17860
+%xgco:	Target child gestures to shoulders while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*CHI:	shu . 18500_19010
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child approximates shoulders .
+*MOT:	shoulders knees toes okay let's do it . 19070_22590
+*CHI:	&=other . 21650_22580
+%xgco:	Target child gestures to body part while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*MOT:	okay head shoulders <knees and toes> [/] knees and toes  &=sings . 23070_27520
+*CHI:	&=other . 24390_25290
+%xgco:	Target child gestures to head while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*CHI:	&=other . 26110_27260
+%xgco:	Target child gestures to body part while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*MOT:	head shoulders knees toes &=sings . 27990_32350
+*CHI:	&=other . 28420_29310
+%xgco:	Target child gestures to head while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*CHI:	&=other . 30430_31240
+%xgco:	Target child gestures to shoulders while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*CHI:	&=other . 32400_33410
+%xgco:	Target child gestures to body part while singing "Head, Shoulders, Knees, and Toes" with mom
+%xIS:	CHI-Gesture-I
+*MOT:	CHILDNAME what is this ? 33140_34600
+*CHI:	&=other . 34270_35000
+%xgco:	Target child gestures to head
+%xIS:	CHI-Gesture-I
+*CHI:	xxx . 34920_35950
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	head +... 35990_36880
+*MOT:	what is this ? 37880_38810
+*MOT:	let's do this . 40990_42410
+*MOT:	CHILDNAME what is this ? 43050_44930
+*CHI:	inlooliu . 45230_46490
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what is this, tell me what is this . 46090_48190
+*MOT:	is it was ? 49210_50600
+*MOT:	look CHILDNAME what is this ? 50780_52500
+*MOT:	this is a, what is it ? 53970_55510
+*MOT:	tell me what is this . 55590_56900
+*CHI:	xxx . 57380_58420
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	fish, this is fish . 58690_60790
+*CHI:	&=mumbles . 61240_62410
+*MOT:	is this fish ? 61870_63340
+*CHI:	fish . 63250_63890
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	fish yes good+job . 64040_65900
+*MOT:	good let's xxx . 66110_67950
+*MOT:	xxx . 68190_69620
+*MOT:	come over CHILDNAME look [/] look . 71630_74020
+*MOT:	come CHILDNAME . 82750_84190
+*MOT:	what is this ? 89290_90350
+*CHI:	cookies . 90690_91880
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching . 91530_93040
+%xgco:	Child reaches out for object
+%xIS:	CHI-Gesture-S
+*MOT:	this ? 92200_93140
+*CHI:	jij . 93210_94070
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	pig . 93770_94690
+*CHI:	pig . 95250_96120
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	pig . 96490_97700
+*MOT:	cow [/] cow .  100490_103910
+*MOT:	the pig . 104480_105300
+*MOT:	xxx . 108420_109220
+*MOT:	what is this ? 109770_110630
+*CHI:	dog . 111920_112690
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	dog good+job . 112880_115700
+*MOT:	this ? 118220_118970
+*CHI:	cat &=pointing . 119160_119790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	cat [/] cat . 119940_121530
+*MOT:	cat . 122660_123470
+*MOT:	that is cat . 124360_125370
+*MOT:	what is this ? 126470_127730
+*CHI:	jib &=pointing . 128500_129240
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh it a, it's a horse good+job . 129210_131740
+*CHI:	xxx &=pointing . 135880_137030
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	rat, that is rat &=laughs . 136910_139940
+*MOT:	okay . 140810_141470
+*MOT:	lion [/] lion .  142740_146040
+*MOT:	CHILDNAME . 149300_149990
+*MOT:	what is this ? 151980_153190
+*MOT:	ox [/] ox , that's a ox . 156330_159180
+*MOT:	what is this ? 163880_164800
+*CHI:	xxx &=pointing . 165300_166000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	pig [/] pig  that's a pig . 166140_168790
+*MOT:	okay . 169480_170290
+*MOT:	xxx . 172400_173880
+*MOT:	okay . 177210_178040
+*MOT:	CHILDNAME look [/] look  what is this ? 183460_185530
+*CHI:	z@l . 187620_188680
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	z@l . 189040_189890
+*CHI:	x@l . 191760_192410
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	x@l . 192560_193190
+*CHI:	a@l [/] a@l . 196860_198980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	a@l . 197630_198500
+*CHI:	v@l . 201420_202210
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	v@l . 202180_203140
+*MOT:	what is this ? 207590_208580
+*CHI:	&=mumbles . 210210_211130
+*MOT:	yogurt [/] yogurt . 211030_213680
+*MOT:	that is yogurt, y@l for yogurt . 217910_220910
+*MOT:	okay what is this ? 222430_224180
+*MOT:	t@l . 225270_226070
+*CHI:	t@l . 225990_226800
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	t@l for +... 226910_228010
+*CHI:	t@l . 227670_228690
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	turtles . 228640_229880
+*MOT:	g@l [/] g@l . 233050_235400
+*CHI:	g@l &=pointing . 233790_234630
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	what is this ? 238340_239670
+*CHI:	d@l &=pointing . 239500_240110
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	d@l . 240210_241210
+*MOT:	d@l for duck . 241770_243070
+*MOT:	what is this ? 246240_247360
+*CHI:	yuwiw . 247940_249300
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	this CHILDNAME ? 249460_250690
+*MOT:	CHILDNAME, okay let's pick another one . 251830_254830
+*MOT:	what is this ? 255120_255890
+*CHI:	queen &=pointing . 256750_257400
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	queen, q@l for queen . 257150_259240
+*MOT:	good+job, clap yourself . 259560_261930
+*MOT:	what is this ? 262750_263900
+*CHI:	xxx . 264250_265020
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	look . 265460_266370
+*MOT:	this ? 267610_268350
+*CHI:	z@l . 268170_268790
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	z@l, z@l for what ? 268870_270670
+*MOT:	zebra [/] zebra [/] zebra [/] zebra  look CHILDNAME look .    271650_279000
+*MOT:	z@l for what ? 279730_281520
+*CHI:	&=other . 281920_282870
+%xgco:	Child sticks finger out on one hand then uses finger on other hand to tap the first hand
+%xIS:	CHI-Gesture-S
+*MOT:	zebra . 282450_283310
+*MOT:	okay xxx good+job . 283370_285840
+*MOT:	okay what is this ? 286820_288280
+*CHI:	ee m@l &=pointing . 288890_290350
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	m@l letter m@l . 290640_292010
+*MOT:	m@l for +... 292820_293940
+*CHI:	xxx &=pointing . 295100_295950
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	what ? 296280_297240
+*MOT:	&=laughs what is this [/] this ?  299250_302650
+*MOT:	f@l . 303490_304710
+*MOT:	f@l . 306080_306920
+*CHI:	f@l &=pointing . 306540_307390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	<f@l for what> [/] f@l for what ?  307460_310290
+*MOT:	f@l for fish [/] fish .  310890_313560
+*MOT:	okay CHILDNAME what is this ? 314840_317330
+*CHI:	ae . 319680_320810
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child approximates f@l
+*MOT:	f@l . 320800_321820
+*CHI:	f@l . 321620_322380
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	okay f@l for frog . 322240_323360
+*MOT:	okay what is this ? 324750_326470
+*CHI:	u@l [/] u@l  &=pointing .  327750_329910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	u@l [/] u@l . 328570_330850
+*MOT:	CHILDNAME, this ? 331440_332530
+*CHI:	o@l &=pointing . 332650_333630
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	o@l . 333960_334900
+*CHI:	m@l &=pointing . 336570_337700
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	r@l, r@l for rabbit . 337900_340610
+*CHI:	r@l [/] r@l .  338530_340850
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	what is this ? 341840_343400
+*CHI:	m@l &=pointing . 343660_344550
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	alright . 344260_345330
+*MOT:	what is this ? 345760_346780
+*CHI:	queen &=pointing . 347110_348060
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	queen . 347970_349310
+*MOT:	q@l, q@l for queen . 350380_352580
+*MOT:	what is this ? 353090_354080
+*MOT:	h@l . 355440_356700
+*CHI:	h@l . 356800_357820
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	what is this ? 357970_358900
+*CHI:	j@l [/] j@l .  358970_361290
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	j@l . 359960_360880
+@End

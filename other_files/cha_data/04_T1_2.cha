@@ -1,0 +1,86 @@
+@UTF8
+@PID:	11312/a-00082274-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|6;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	04_T1_2, video
+*COD:	C . 20_83340
+*CHI:	&=whimpers . 4550_5537
+*MOT:	let's play, huh ? 5740_6960
+*AAC:	xxx . 7220_9230
+%xPS:	P
+*CHI:	&=moans . 10087_10712
+*MOT:	thank+you CHILDNAME . 11970_13330
+*MOT:	okay . 25820_26110
+*CHI:	&=hums . 27400_27912
+*MOT:	purple . 28560_29990
+*MOT:	good+job CHILDNAME . 32950_34040
+*MOT:	green . 34350_35360
+*MOT:	yellow . 37960_39080
+*MOT:	and then ? 39990_41170
+*MOT:	what do you think, blue or green ? 41800_44040
+*MOT:	do you want orange ? 44130_45480
+*MOT:	and then ? 46960_47840
+*CHI:	&=groans . 47912_49462
+*MOT:	blue . 50260_52090
+*MOT:	finish all done . 52340_55220
+*MOT:	yes . 56190_57710
+*MOT:	let's play again . 58510_61160
+*MOT:	come . 61640_62520
+*MOT:	you can pick something else . 63270_65150
+*MOT:	let's see, what do you want ? 65880_67650
+*AAC:	xxx . 66700_69080
+%xPS:	P
+*MOT:	same one ? 68190_69420
+*MOT:	thank+you CHILDNAME . 71620_73130
+*MOT:	okay let's play it again . 74350_76370
+*MOT:	oops . 78980_79970
+*MOT:	let's do it faster . 80350_82440
+*MOT:	it's all done ? 83080_84740
+*COD:	U . 83360_95550
+*COD:	C . 95560_120920
+*CHI:	&=whines . 95925_101462
+*MOT:	purple . 98080_99730
+*MOT:	green, come . 104400_106600
+*CHI:	&=moans . 106362_107175
+*MOT:	and between these two ? 109320_110700
+*CHI:	&=moans . 109375_110175
+*MOT:	you prefer orange ? 110800_111940
+*MOT:	use the other hand to keep . 113870_116170
+*MOT:	yes thank+you CHILDNAME . 117260_120660
+*COD:	U . 120920_140730
+*MOT:	okay please choose what do you want to play ? 140310_144320
+*COD:	C . 140740_163610
+*CHI:	&=hums . 142837_144387
+*MOT:	you want to push the carousel ? 148690_150230
+*AAC:	CAROUSEL . 150410_152630
+%xPS:	P
+*MOT:	yes . 152360_155310
+*MOT:	this is for one time tap . 155510_158340
+*MOT:	&=laughs good+job CHILDNAME . 160820_164520
+*COD:	U . 163620_183860
+*COD:	C . 183880_218160
+*MOT:	<have a seat> [/] have a seat  let's continue the game, what do you want to play now ? 184950_189362
+*CHI:	&=squeals . 189350_192537
+*MOT:	have a look . 190962_192025
+*MOT:	PLACEHOLDER . 193300_193990
+*MOT:	yes, do you want the puzzle or the, the, the construction game . 194100_195175
+*CHI:	&=hums &=huffs . 194775_198500
+*MOT:	PLACEHOLDER . 195440_198180
+*MOT:	PLACEHOLDER . 198790_199330
+*MOT:	PLACEHOLDER . 199510_200080
+*MOT:	do you want the puzzle or the construction game, what do you want ? 200275_201437
+*CHI:	&=groans . 201337_202750
+*MOT:	show me . 203390_204400
+*CHI:	&=moans . 204137_205925
+*MOT:	hmm ? 207087_207700
+*MOT:	let's choose between these two . 210112_211487
+*MOT:	what do you like, a kiss &=kisses ? 211500_213050
+*MOT:	okay, a big kiss &=kisses . 213962_216837
+*MOT:	can I choose for you ? 217100_218525
+*COD:	U . 218170_329560
+@End

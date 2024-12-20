@@ -1,0 +1,140 @@
+@UTF8
+@PID:	11312/a-00082273-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media, FAT Father
+@ID:	eng|AAC|CHI|6;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@ID:	eng|AAC|FAT|||||Father|||
+@Media:	04_T1_1, video
+*COD:	C . 1_309480
+*AAC:	No CHI-ACC observed . 1_1000
+*CHI:	uh a . 1800_3000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	<you wanna help me> [/] you wanna help me ?  5200_7940
+*MOT:	huh ? 8250_8710
+*MOT:	<take some> [/] take some  take [/] take [/] take [/] take [/] take . 8820_12350
+*MOT:	take, here . 12700_14700
+*MOT:	xxx take . 15350_16810
+*MOT:	take more . 17040_18010
+*MOT:	take more CHILDNAME, take more here . 18740_21270
+*MOT:	put it on the table . 21320_22360
+*CHI:	&=hums . 22280_24540
+*MOT:	you wanna put it on the table, huh ? 22430_24400
+*MOT:	you wanna put it on the table ? 24440_26070
+*MOT:	put here . 26120_27010
+*FAT:	www . 27090_30210
+%xpar:	parent 2 talking to parent 1.
+*MOT:	wait, here okay let's start . 30150_32210
+*MOT:	xxx start with t@l . 32310_35070
+*MOT:	give me this . 35870_36820
+*MOT:	thank+you . 36920_37490
+*MOT:	start with t@l, t@l is for tree . 37760_40250
+*FAT:	good looking . 43840_44990
+*MOT:	hey . 47140_47810
+*MOT:	you wanna put it on the board ? 48680_50120
+*MOT:	where is it, xxx +/. 50230_51430
+*FAT:	oh good+job CHILDNAME . 51250_53190
+*MOT:	okay next one . 53700_54770
+*MOT:	s@l . 55750_56460
+*MOT:	s@l is for swan . 56570_58110
+*MOT:	the bird . 59240_60190
+*MOT:	that's it bravo [/] bravo . 60380_62960
+*FAT:	good+job CHILDNAME . 62670_64030
+*MOT:	high+five [/] high+five ? 64740_66720
+*MOT:	r@l, r@l is for rooster . 68980_71420
+*MOT:	doodoodoo@o . 72430_73850
+%xPCO:	parent imitates rooster crow .
+*MOT:	excellent, bravo . 74590_76560
+*MOT:	next . 76900_77680
+*MOT:	v@l . 78600_79370
+*MOT:	v@l is for, huh ? 80360_81620
+*MOT:	not v@l . 81680_82530
+*MOT:	u@l . 83370_84120
+*MOT:	u@l is for umbrella . 84210_85670
+*CHI:	&=hums . 85540_86570
+*MOT:	grab it, aye that's the umbrella yes . 86660_90250
+*FAT:	good+job mommy . 90060_91400
+*MOT:	v@l, v@l is for vase . 91420_93860
+*MOT:	or victory . 94420_95910
+*MOT:	okay take [/] take , take a good look . 104020_106340
+*MOT:	where is it ? 107930_109000
+*MOT:	it's easy . 110690_111680
+*MOT:	it's the easiest one . 112650_114260
+*FAT:	good+job you saw the colour green, yes it's green [/] green . 117510_122690
+*MOT:	xxx . 122000_124030
+*FAT:	and look, let's do it together . 122910_126500
+*MOT:	oh . 127350_127940
+*FAT:	good+job CHILDNAME . 127780_129180
+*FAT:	I like that you tried to match them by the colour . 129580_132810
+*MOT:	xxx . 129690_132140
+*MOT:	w@l, w@l is for worth . 132270_134650
+*MOT:	xxx . 135170_136410
+*MOT:	and x@l, x@l is for xylophone . 137270_140430
+*MOT:	eh ? 141920_142930
+*MOT:	good, this, what colour is it ? 143900_146510
+*MOT:	it's purple . 146810_147850
+*MOT:	and that w@l it's +... 148010_149520
+*MOT:	yellow [/] yellow . 149830_152800
+*MOT:	start from the board xxx, pick another letter . 154010_157160
+*MOT:	pick another letter you have a bunch here . 157250_159500
+*MOT:	I have a lot here . 161170_162840
+*MOT:	look <pick another one> [/] pick another one . 163330_166340
+*MOT:	yay . 167060_167670
+*MOT:	k@l is for key . 167750_170010
+*MOT:	and it's purple . 175800_177590
+*MOT:	colour is purple . 177980_179590
+*MOT:	letter k@l . 181310_182760
+*MOT:	want to find it together, huh you want to find it together ? 189000_192640
+*MOT:	no [/] no . 192670_194310
+*CHI:	&=hums . 195700_196580
+*MOT:	good . 196470_197050
+*MOT:	okay, wanna find it together ? 197330_199420
+*MOT:	what do you think, it's that one ? 199800_202020
+*MOT:	yay . 202080_203750
+*MOT:	w@l . 205160_205940
+*FAT:	you like a lot of w@l . 206100_208040
+*MOT:	that's the letter of the day . 208800_210680
+*MOT:	it's for week . 211190_212780
+*MOT:	okay . 212960_213860
+*MOT:	you wanna take another letter ? 215680_217890
+*CHI:	&=moans . 217090_218800
+*MOT:	&=hums . 218520_219310
+*MOT:	pick another letter . 220160_221220
+*MOT:	h@l . 222290_223450
+*MOT:	h@l is for horse . 223610_225370
+*MOT:	meh@o [/] meh@o . 225430_228130
+%xPCO:	parent imitates horse .
+*CHI:	&=hums . 225940_227920
+*MOT:	it's easy . 232040_232960
+*MOT:	&=laughs . 234490_235460
+*MOT:	xxx . 236040_237490
+*MOT:	it's here, the horse . 239320_241110
+*FAT:	yes it looks like the m@l a little bit . 248120_250460
+*MOT:	h@l . 251030_251770
+*MOT:	hmm, h@l is there . 253190_254530
+*CHI:	&=hums . 253350_255650
+*MOT:	there . 256460_257070
+*FAT:	they're almost similar CHILDNAME, look . 256720_259700
+*FAT:	there . 261660_262450
+*MOT:	&=hums you wanna put h@l on the board ? 262800_266280
+*MOT:	let's put this on the board first . 268710_271300
+*MOT:	xxx . 272480_273100
+*MOT:	xxx . 273760_274870
+*MOT:	it's <the other way> [/] the other way , turn . 280100_283030
+*MOT:	turn [/] turn  xxx turn and put it like this . 284050_288020
+*MOT:	that's m@l . 288080_289350
+*FAT:	yes it's like w@l .  290020_292460
+*MOT:	it looks like w@l . 290720_292460
+*FAT:	<good+job> [/] good+job . 292730_293820
+*MOT:	looks like w@l but it's upside down . 293410_296200
+*FAT:	exactly like w@l CHILDNAME . 296080_298110
+*FAT:	good+job CHILDNAME . 298230_300260
+*MOT:	xxx . 298620_299940
+*FAT:	are you still want to play with this ? 301030_303480
+*MOT:	xxx . 301560_302980
+*CHI:	&=hums . 302260_303450
+@End

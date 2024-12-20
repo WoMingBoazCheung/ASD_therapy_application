@@ -1,0 +1,197 @@
+@UTF8
+@PID:	11312/a-00082266-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media, SIB Sibling
+@ID:	eng|AAC|CHI|9;10.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@ID:	eng|AAC|SIB|||||Sibling|||
+@Media:	02_T3_1, video
+*COD:	C . 20_342240
+*MOT:	(o)kay CHILDNAME . 740_2310
+*CHI:	&=sighs . 4240_4890
+%xVCO:	child sighs while selecting picture from AAC device .
+*AAC:	READ BOOK . 4400_9090
+%xPS:	S
+*MOT:	what's that ? 5610_6650
+*MOT:	can I see ? 8160_8730
+*MOT:	oh . 8810_9350
+*MOT:	read book . 11560_12330
+*MOT:	there you go so who's going to read the book ? 12400_15450
+*MOT:	who's going to read the book ? 16910_18380
+*AAC:	CHILDNAME . 21290_25620
+%xPS:	P
+*MOT:	oh CHILDNAME's going to read the book . 26420_28250
+*CHI:	+" this is George . [+ bkr] 28340_29510
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" he has a good little monkey and always very curious . [+ bkr] 29550_35020
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	today George and his friend ma man with the yellow hat were at the wibrary .  [+ bkr] 35620_42250
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" George had never between mm to &~ba &=burps &~befu a library before . [+ bkr] 42440_51200
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" he had never seen so many books before either . [+ bkr] 51400_58440
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	okay so it's SIBNAMEs turn to +... 58500_62560
+*MOT:	let's see, read, CHILDNAME look SIBNAME's turn . 62650_68510
+*MOT:	give the book to SIBNAME . 68550_70090
+*SIB:	+" everywhere he looked people were reading . [+ bkr] 72290_75740
+*SIB:	+" some people read quietly to themselves . [+ bkr] 75820_79070
+*SIB:	+" but the, but in the children's room the librarian was reading out loud . [+ bkr] 79070_84950
+*SIB:	+" it was a story hour . [+ bkr] 85050_87500
+*SIB:	+" George loved stories . [+ bkr] 87550_88880
+*SIB:	+" he sat down with a group of children to listen . [+ bkr] 88960_92690
+*MOT:	okay whose turn now ? 93800_94780
+*SIB:	CHILDNAME's . 94590_95370
+*MOT:	who's going to read next ? 95410_97010
+*SIB:	CHILDNAME . 98380_98960
+*CHI:	CHILDNAME . 99290_100200
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*AAC:	CHILDNAME . 106000_107280
+%xPS:	P
+*MOT:	(o)kay CHILDNAME it's turn to read . 107600_108950
+*CHI:	+" was reading out loud . [+ bkr] 110020_111440
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" it was sowi hour . [+ bkr] 111660_114400
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" George loves stories . [+ bkr] 114470_116600
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" he sat down with a ↫g↫group of children to listen . [+ bkr] 116740_122600
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	(o)kay SIBNAME's turn to read . 128460_129600
+*MOT:	SIBNAME's turn . 130190_131050
+*SIB:	+" the librarian was reading a book about the bunny . [+ bkr] 131000_134550
+*SIB:	+" George liked bunnies . [+ bkr] 134660_136290
+*SIB:	+" behind the librarian was a book about a dinosaur . [+ bkr] 136400_140460
+*SIB:	+" George liked dinosaurs even more . [+ bkr] 140620_143060
+*SIB:	+" he hoped he would read it next . [+ bkr] 143130_145100
+*SIB:	+" but the librarian um read a book about a tree . [+ bkr] 145180_148990
+*SIB:	+" George ti ↫g↫George tired to sit quietly and wait for the dinosaur book to be read . [+ bkr] 149130_159220
+*SIB:	+" but sometimes it was hard for a monkey to be patient . [+ bkr] 159310_162680
+*MOT:	now it's, whose turn next ? 167970_169830
+*MOT:	whose turn ? 171190_172180
+*AAC:	CHILDNAME . 173420_175800
+%xPS:	P
+*MOT:	(o)kay it's CHILDNAME's turn to read . 175520_177920
+*CHI:	+" when the wibrary start his story about jungle anino George could not wait any wonger . [+ bkr] 177950_188180
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" he had to see the dinosaur book . [+ bkr] 188400_191680
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" he tiptoed closer . [+ bkr] 191900_193460
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" look a monkey . 193830_195780
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	shout a girl +". 195880_197480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" the librarian put the finger to her wips . [+ bkr] 197550_202140
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" we must be quiet so everyone can hear . 202350_208120
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	she said nicely +". 208380_210170
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" but it's the monkey . 210240_211930
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	said the boy +". 212020_212940
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" the library nod and smell . [+ bkr] 213000_214990
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" mm mm . 215280_216240
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	she agreed +". 216420_217280
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	(o)kay whose turn next ? 217420_219030
+*CHI:	&=hums . 219160_223250
+%xVCO:	child hums while deciding which picture to choose from device .
+*MOT:	whose turn ? 220160_221540
+*SIB:	I just finished reading the jungle's xxx . 220160_223250
+*AAC:	SIBNAME . 222840_225900
+%xPS:	P
+*MOT:	oh it's SIBNAME's turn . 222950_224790
+*SIB:	+" when she finished reading the jungle story the librarian reached for the dinosaur book . [+ bkr] 224690_230790
+*SIB:	+" where did it go and where was George ? 230860_232690
+*SIB:	+" George was re George was all ready to take the dinosaur book home and read it with his friend when another book caught his eye . [+ bkr] 234510_245120
+*SIB:	+" the book was about trucks . [+ bkr] 246980_248670
+*SIB:	+" George wanted to take it home too . [+ bkr] 248760_251270
+*MOT:	okay who's the next reader CHILDNAME ? 253470_256380
+*MOT:	CHILDNAME . 256610_257490
+*MOT:	you need to choose who will read next . 257680_260560
+*AAC:	CHILDNAME . 260740_263340
+%xPS:	P
+*MOT:	(o)kay CHILDNAME's turn . 262930_264490
+*CHI:	+" and here was the book about elephants . [+ bkr] 269140_272830
+%xDN:	CHI-Speech-ND
+%xPS:	CHI-Speech-S
+*CHI:	+" George loved elephants . [+ bkr] 273000_275180
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" he added to a his piles . [+ bkr] 275310_278540
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" George found so many good books . [+ bkr] 278690_280950
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" he saw uh more uh could carry . [+ bkr] 281060_285530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" he wuun ↫ag↫against a shelf to rest . [+ bkr] 285600_291900
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" squeak went the shelf . [+ bkr] 291970_294310
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" sh . 294390_294980
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	said a man +". 295080_296210
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" squeak xxx again . [+ bkr] 296290_299010
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" and it moved . [+ bkr] 299080_300380
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" xxx after all . [+ bkr] 300440_303620
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" George had found a special cart for carry books . [+ bkr] 304990_310560
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	+" xxx now George could carry all the books he wanted . [+ bkr] 312590_319260
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	(o)kay that's good . 321080_322520
+*MOT:	so we're done reading books . 322580_324850
+*MOT:	what do you want to do next ? 325490_327140
+*MOT:	we're done reading books . 328020_329420
+*SIB:	don't rip it apart . 333240_334960
+*AAC:	SIBNAME . 334570_339570
+%xPS:	P
+*MOT:	oh you want to do, SIBNAME to read ? 335960_339740
+*MOT:	okay . 339880_340550
+@End

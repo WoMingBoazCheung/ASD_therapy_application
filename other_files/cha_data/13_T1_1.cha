@@ -1,0 +1,113 @@
+@UTF8
+@PID:	11312/a-00082311-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|3;01.|female|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	13_T1_1, video
+*COD:	C . 1_324720
+*AAC:	No AAC use , no AAC system . 10_1230
+*MOT:	e@l f@l g@l h@l i@l j@l k@l l@l m@l n@l o@l p@l &=sings . 320_13620
+%xPCO:	parent is singing the alphabet song while touching piano keys .
+*MOT:	try it . 13770_14530
+*MOT:	&=gasps ding@o . 16020_17510
+%xPCO:	parent is imitating a bell .
+*MOT:	that's right CHILDNAME . 20670_22320
+*MOT:	look at you good+job . 27310_29850
+*MOT:	would you like to play with your puzzle ? 35110_38520
+*MOT:	come here CHILDNAME . 38610_40380
+*MOT:	xxx <come here> [/] come here . 42130_44380
+*MOT:	<come play with me> [/] come play with me  please . 44790_48380
+*MOT:	good+job . 51490_52770
+*MOT:	good+job . 55480_56740
+*MOT:	which one do you wanna put away first ? 57290_59310
+*MOT:	the green one the blue, &=taps blue goes here red goes there that's right . 61000_67010
+%xPCO:	parent taps on the puzzle .
+*MOT:	<that's right> [/] that's right . 68010_70400
+*MOT:	&=taps blue goes here [/] here . 70810_73290
+%xPCO:	parent taps on the puzzle .
+*MOT:	no [/] no  look . 74750_76000
+*MOT:	look <green goes here> [/] <green goes here> [/] green goes here .  77310_83170
+*MOT:	&=taps blue goes here . 84940_86180
+*MOT:	&=taps blue goes here . 88050_89220
+*MOT:	yeah you got red . 89750_90880
+*CHI:	&=grunts . 90600_91760
+*MOT:	yeah you did it don't worry . 91450_93100
+*MOT:	you're doing good come back . 93280_94950
+*MOT:	look CHILDNAME . 95470_97300
+*MOT:	&=taps <green goes here> [/] green goes here . 100720_103850
+*MOT:	green goes +... 104440_105890
+*MOT:	yeah good+job . 106610_107990
+*MOT:	purple goes there . 108400_110170
+*MOT:	good+job . 110920_112240
+*MOT:	&=taps blue goes here . 113350_115460
+*MOT:	good+job . 121520_123510
+*CHI:	&=hums . 123370_124560
+*MOT:	oh don't pull on my hair to stand . 125250_127370
+*CHI:	&=groans no . 125670_127650
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=laughs . 127970_129360
+*MOT:	where are you going ? 130950_132470
+*CHI:	&=moving . 131090_133160
+%xgco:	Child leads parent to food but then walks away before taking any, so function is put as OTHER
+%xIS:	CHI-Gesture-S
+*MOT:	to eat ? 132960_133700
+*MOT:	are you grounding ? 142920_144660
+*MOT:	are you grounding ? 147590_148910
+*CHI:	&=hums . 148450_149740
+*MOT:	what are you playing over there ? 149700_151400
+*CHI:	&=hums oh . 150310_153960
+%xDN:	CHI-Speech-ND
+*MOT:	are you playing, I don't know xxx . 152930_157060
+*CHI:	xxx . 155670_156550
+%xDN:	CHI-Speech-ND
+*CHI:	&=grunts . 157720_158360
+*MOT:	come here . 158970_160000
+*CHI:	&=grunts . 160320_161060
+*MOT:	xxx . 160470_161650
+*CHI:	&=hums . 164860_167480
+*MOT:	&=laughs CHILDNAME . 165000_168180
+*CHI:	ooye . 168670_169700
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	www . 170510_179550
+%xPCO:	parent speaks to other parent .
+*MOT:	come here kiddo &=taps . 182040_184390
+*MOT:	CHILDNAME come here, woah careful . 186290_188130
+*CHI:	ah eh . 190640_192020
+%xDN:	CHI-Speech-ND
+*MOT:	<your daddy has> [/] your daddy has  a thing for you, look what I have . 191740_198100
+*CHI:	ah . 193820_196630
+%xDN:	CHI-Speech-ND
+*CHI:	&=laughs . 200630_201430
+*MOT:	look what I have . 201280_202790
+*MOT:	CHILDNAME . 205510_206570
+*CHI:	uh . 207710_208550
+%xDN:	CHI-Speech-ND
+*MOT:	look what I have . 209690_210780
+*MOT:	du . 214360_215370
+*MOT:	wow . 215930_216990
+*MOT:	woah &=laughs . 219610_221140
+*MOT:	you wanna use the hammer ? 224500_226090
+*MOT:	good+job though . 227370_229100
+*MOT:	&=gasps . 236150_236740
+*MOT:	that's right . 237590_238660
+*MOT:	you push them all down you get them all . 240330_242680
+*MOT:	&=laughs . 243860_245530
+*MOT:	you want the hammer ? 251110_252540
+*MOT:	no ? 254470_255190
+*MOT:	get (th)em . 269100_270150
+*MOT:	push [/] push [/] push .  271940_277040
+*MOT:	wow . 278510_279580
+*MOT:	push [/] push [/] push [/] push . 279800_284750
+*MOT:	good point though . 289840_291170
+*MOT:	push [/] push  that one you got it . 294070_296290
+*MOT:	you push . 297200_298450
+*MOT:	you push you got (th)em . 300110_302050
+*MOT:	www . 320000_323640
+%xPCO:	parent speaks to other parent .
+@End

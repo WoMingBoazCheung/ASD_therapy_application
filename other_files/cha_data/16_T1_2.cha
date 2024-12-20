@@ -1,0 +1,176 @@
+@UTF8
+@PID:	11312/a-00082327-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|8;03.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	16_T1_2, video
+*COD:	C . 1_185000
+*AAC:	No AAC use , no AAC system present . 20_1050
+*CHI:	ati . 240_1620
+%xDN:	CHI-Speech-ND
+*CHI:	wee [/] wee . 2120_3650
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME . 3280_4210
+*MOT:	&=gasps what's your name ? 4460_6280
+*CHI:	what sis nay ? 6400_7610
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+%xVCO:	child is approximating name .
+*MOT:	&=hums . 7810_8500
+*MOT:	CHILDNAME what's your name ? 8660_10060
+*MOT:	xxx . 10550_12030
+*CHI:	ei . 10710_11590
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	hey . 11920_13040
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	hey . 12610_13330
+*MOT:	what's your name ? 13580_14480
+*CHI:	what . 16850_17380
+%xDN:	CHI-Speech-ND
+*MOT:	come on change it now, I don't like it . 17560_19720
+*CHI:	&=gasps oh . 20290_22060
+%xDN:	CHI-Speech-ND
+*MOT:	no I don't like it . 21540_23210
+*MOT:	show me . 31710_33100
+*MOT:	let me see the name . 37100_38550
+*MOT:	let me see it . 40040_41130
+*MOT:	CHILDNAME poo Peppa_Pig . 49320_51800
+*CHI:	&=hums . 52430_53190
+*MOT:	yes Peppa_Pig . 53920_55280
+*MOT:	&=gasps xxx ? 56090_57870
+*CHI:	heh . 58610_59420
+%xDN:	CHI-Speech-ND
+*MOT:	xxx ? 60420_61280
+*CHI:	xxx ge unowndis . 61260_63360
+%xDN:	CHI-Speech-ND
+*MOT:	what's that ? 65010_66010
+*CHI:	what's that . 66260_67270
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	um buyu booy . 68170_70660
+%xDN:	CHI-Speech-ND
+*CHI:	&=breathes noomooch . 77760_79710
+%xDN:	CHI-Speech-ND
+*MOT:	Peppa ? 79340_80100
+*MOT:	Storybots ? 81380_82580
+*CHI:	&=hums .  82990_85080
+*CHI:	ei . 86550_87380
+%xDN:	CHI-Speech-ND
+*MOT:	hey, what are you watching ? 87440_90170
+*MOT:	that's too fast CHILDNAME . 92910_95010
+*CHI:	no . 97660_98770
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME xxx Peppa_Pig ? 98850_100470
+*CHI:	ut . 101900_102910
+%xDN:	CHI-Speech-ND
+*MOT:	CHILDNAME come on . 103070_104930
+*MOT:	Storybots . 104970_106350
+*CHI:	eh &=hums .  107020_109160
+%xDN:	CHI-Speech-ND
+*CHI:	wee weet . 112030_113100
+%xDN:	CHI-Speech-ND
+*MOT:	what do you want to watch ? 114020_115490
+*CHI:	eh ? 116300_117080
+%xDN:	CHI-Speech-ND
+*CHI:	look . 121750_122730
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	&=hums . 123390_124270
+*MOT:	Storybots ? 126550_127580
+*CHI:	&=hums . 127790_128590
+*MOT:	no ? 128620_129180
+*MOT:	Peppa_Pig ? 130130_131200
+*CHI:	wow [/] wow .  131190_133330
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	wow . 133180_134100
+*MOT:	look . 134720_135370
+*CHI:	look che is joo . 135640_139080
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	lae lie mew . 139220_140460
+%xDN:	CHI-Speech-ND
+*MOT:	I don't like it . 140500_141580
+*CHI:	woohoo &=gasps oo &=groans woa &=gasps oh no it's ruined . 141700_151790
+%xDN:	CHI-Speech-ND
+*MOT:	I don't like it . 151850_153270
+*CHI:	&=gasps the what . 153370_156240
+%xDN:	CHI-Speech-ND
+*MOT:	the what xxx . 157010_159300
+*CHI:	no . 161880_163690
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	ama ? 164060_164940
+*CHI:	nuhuh I want the xxx . 165060_170770
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	take it . 170210_170990
+*CHI:	I do . 171380_172500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	can I hema ? 174710_177490
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I want to have one, tell it . 177100_179500
+*CHI:	heiwo hi how ei atati . 179170_184310
+%xDN:	CHI-Speech-X
+*COD:	U . 185000_240000
+*COD:	C . 240000_313880
+*MOT:	thank+you . 240660_242150
+*CHI:	wahungu . 242640_244650
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 244780_246320
+%xDN:	CHI-Speech-ND
+*MOT:	&=gasps CHILDNAME what's your name ? 246450_248520
+*CHI:	what's your name . 248630_250100
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	look . 251330_252400
+%xDN:	CHI-Speech-ND
+*CHI:	oh no mi . 252740_254220
+%xDN:	CHI-Speech-ND
+*CHI:	uh oh aichu .  255230_257530
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	sound gone . 258370_260500
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	I don't like . 260360_261460
+*CHI:	&=gasps I don't know how do yet week .  261530_266080
+%xDN:	CHI-Speech-ND
+*CHI:	dang it . 267190_268720
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	xxx . 268990_270850
+*CHI:	&=groans . 275440_276950
+*MOT:	CHILDNAME want StoryBots . 277050_280510
+*CHI:	nahahe . 280650_281960
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME Peppa_Pig ? 284310_285780
+*CHI:	no . 285760_287110
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	no ? 287450_288200
+*CHI:	nahew . 288240_289970
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yes . 290010_291150
+*CHI:	no wanawe &=gasps . 290040_292730
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	xxx . 292830_296910
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what's going on ? 295040_297000
+*CHI:	but really xxx . 303600_305570
+%xDN:	CHI-Speech-ND
+*CHI:	erm &=squeals . 305930_310020
+%xDN:	CHI-Speech-ND
+@End

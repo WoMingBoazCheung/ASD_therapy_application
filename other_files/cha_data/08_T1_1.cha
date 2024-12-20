@@ -1,0 +1,126 @@
+@UTF8
+@PID:	11312/a-00082291-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|7;08.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	08_T1_1, video
+*COD:	C . 2000_331840
+*AAC:	No observed child AAC use . 2000_5010
+*MOT:	hey CHILDNAME . 7350_9250
+*MOT:	are you playing rocket ? 13450_15390
+*MOT:	get . 20310_21450
+*MOT:	&=hums . 21510_22550
+*CHI:	&=reaching . 23050_23820
+%xIS:	CHI-Gesture-S
+*MOT:	who is it ? 24210_25370
+*CHI:	lilo . 25310_26640
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching .
+%xIS:	CHI-Gesture-S
+*MOT:	oh yeah here you go . 26730_28900
+*CHI:	&=reaching . 27090_27590
+%xIS:	CHI-Gesture-S
+*CHI:	&=breathes . 34450_36010
+*MOT:	it's uh it's like how he's walking . 36970_40740
+*CHI:	xxx . 38330_39350
+%xDN:	CHI-Speech-ND
+*CHI:	e nege [/] nege [/] nege [/] nege [/] neinu . 39930_44330
+%xDN:	CHI-Speech-ND
+*MOT:	you made him walk . 41770_43220
+*CHI:	a@si nanananananana@si . 45090_47580
+%xDN:	CHI-Speech-ND
+*MOT:	is he gonna sit in the rocket ? 51620_53550
+*MOT:	who's this ? 65800_67020
+*MOT:	who's that ? 67100_68130
+*CHI:	hei . 67860_68850
+%xDN:	CHI-Speech-ND
+*MOT:	who is it ? 68810_69700
+*MOT:	going up [/] up . 73260_75320
+*MOT:	and sit down . 78790_80470
+*MOT:	sit down . 81510_83020
+*CHI:	&=reaching . 99860_101890
+%xIS:	CHI-Gesture-S
+*CHI:	&=reaching . 102740_103630
+%xIS:	CHI-Gesture-S
+*CHI:	June . 107490_108450
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=reaching .
+%xIS:	CHI-Gesture-S
+*MOT:	June okay .  108160_109980
+*CHI:	xxx no oh no [/] no .  109590_114260
+%xDN:	CHI-Speech-ND
+*MOT:	you could say give me June . 110180_112440
+*CHI:	eme eme no no . 114290_117370
+%xDN:	CHI-Speech-ND
+*MOT:	www .  118010_121330
+%xPCO:	parent speaks to person behind the camera
+*CHI:	xxx . 118200_119350
+%xDN:	CHI-Speech-ND
+*CHI:	xxx . 120610_123980
+%xDN:	CHI-Speech-ND
+*MOT:	is this her helmet ? 122710_123960
+*CHI:	&=hums naninananani xxx .  124090_129760
+%xDN:	CHI-Speech-ND
+*MOT:	up [/] up . 128510_131400
+*MOT:	there's tape . 132420_133670
+*MOT:	oh you gotta draw her lips on . 139000_141000
+*CHI:	&=hums . 139630_141760
+*MOT:	&=gasps she sat down . 147090_149400
+*CHI:	&=hums . 155960_157490
+*MOT:	well cut the tape . 157600_159120
+*MOT:	www . 190460_194000
+%xPCO:	parent speaks to person behind the camera .
+*MOT:	www . 195370_214020
+%xPCO:	muffled speaking off screen .
+*CHI:	&=hums . 195970_199040
+*CHI:	we need to leave xxx . 199430_204290
+%xDN:	CHI-Speech-ND
+*CHI:	we need to leave xxx . 207080_210250
+%xDN:	CHI-Speech-ND
+*CHI:	oh get . 211060_212350
+%xDN:	CHI-Speech-ND
+*MOT:	wow CHILDNAME xxx eat some xxx . 215010_220680
+*CHI:	we need to leave some fantastic . 216990_220310
+%xDN:	CHI-Speech-ND
+*MOT:	you got everyone in the rocket . 222680_224680
+*CHI:	xxx . 223700_225390
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	what xxx bought . 228250_230520
+*MOT:	what are you looking for ? 252670_254050
+*CHI:	ru . 255570_257080
+%xDN:	CHI-Speech-ND
+*MOT:	you're gonna cut the tape . 260000_262050
+*MOT:	tape . 263970_264790
+*MOT:	oh watch scissors are sharp . 266700_269230
+*MOT:	you've gotta be careful . 269690_271250
+*MOT:	oh June needs more tape . 277810_279920
+*MOT:	she needs more tape . 281310_283380
+*CHI:	xxx . 282120_283410
+%xDN:	CHI-Speech-ND
+*MOT:	&=hums . 284210_285630
+*CHI:	we doing something . 286940_289000
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	think you're at the end of the roll . 291370_293210
+*MOT:	look [/] look . 293280_295120
+*MOT:	almost all gone . 297860_300370
+*MOT:	oh I have tape . 303000_304980
+*MOT:	I have a little piece . 305770_307700
+*CHI:	&=reaching . 306170_307680
+%xIS:	CHI-Gesture-S
+*CHI:	&=reaching . 315730_317090
+%xIS:	CHI-Gesture-S
+*CHI:	mom tape . 316640_318190
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	sure that was good asking . 318340_321270
+*CHI:	&=reaching . 318370_319160
+%xIS:	CHI-Gesture-S
+@End

@@ -1,0 +1,122 @@
+@UTF8
+@PID:	11312/a-00082314-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|3;01.|female|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	13_T3_1, video
+*COD:	C . 1_110000
+*MOT:	Daddy_Pig Mommy_Pig . 3300_7400
+*CHI:	&=moving . 5410_7430
+%xIS:	CHI-Gesture-S
+*CHI:	&=reaching . 8460_9890
+%xIS:	CHI-Gesture-S
+*CHI:	ba [/] ba [/] ba . 9780_11010
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you want some Cheerios, let's do that one then (o)kay . 10460_14300
+*MOT:	cereal .  14390_15720
+*MOT:	you want cereal ? 17550_19350
+*MOT:	go on then . 20160_21010
+*AAC:	CEREAL . 22830_23910
+%xPS:	CHI-AAC-P
+*CHI:	ni . 23410_24250
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	www . 34960_39570
+%xPCO:	parent and person off camera speak to each other .
+*MOT:	Andy_Cat . 39680_41160
+*MOT:	Mommy_Cat . 41530_42960
+*MOT:	yes Daddy_Pig . 45000_47380
+*CHI:	&=moving . 46140_48710
+%xIS:	CHI-Gesture-S
+*MOT:	Mommy_Pig . 48720_50100
+*MOT:	George . 50700_52010
+*MOT:	Peppa_Pig &=snorts . 52770_55030
+%xPCO:	parent is imitating a pig .
+*CHI:	&=pointing . 55430_56540
+%xIS:	CHI-Gesture-I
+*MOT:	red xxx . 56610_58370
+*MOT:	you wanna label with Mommy ? 70750_72190
+*MOT:	want Mommy to say ? 72680_74270
+*MOT:	would you like Mommy to say ? 76430_78370
+*CHI:	&=coughs . 76700_77640
+*MOT:	Mommy to say red car . 79920_82740
+*CHI:	&=moving . 84890_85710
+%xIS:	CHI-Gesture-S
+*MOT:	red car . 85320_86310
+*CHI:	&=moving . 86381_87190
+%xIS:	CHI-Gesture-S
+*MOT:	Peppa_Pig George Mommy_Pig Daddy_Pig . 87190_90890
+*CHI:	&=moving . 87680_88460
+%xIS:	CHI-Gesture-S
+*CHI:	&=moving . 88510_89250
+%xIS:	CHI-Gesture-S
+*CHI:	&=moving . 89550_90460
+%xIS:	CHI-Gesture-S
+*MOT:	there . 93730_94770
+*MOT:	want me to say ? 101830_103590
+*MOT:	no okay &=hums . 104920_107520
+*MOT:	come here xxx . 109180_110680
+*COD:	U . 110000_161000
+*COD:	C . 161000_232000
+*MOT:	xxx . 161260_162470
+*MOT:	gimme, give, gimme [/] gimme [/] gimme [/] gimme .   168020_173630
+*CHI:	xxx . 168210_170650
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	&=hums . 171410_172550
+*MOT:	If you want xxx . 175490_177520
+*MOT:	gilly [/] gilly . 178400_179530
+*MOT:	what's the matter bug, are you okay ? 184110_186330
+*MOT:	don't scratch your eye xxx . 186860_190640
+*MOT:	xxx . 191330_192260
+*CHI:	ah uh . 191470_192550
+%xDN:	CHI-Speech-ND
+*CHI:	ah . 193610_195250
+%xDN:	CHI-Speech-ND
+*MOT:	you want tickles ? 196950_198550
+*CHI:	&=hums . 197480_199120
+*CHI:	ama . 200130_201030
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	do you want anything ? 200580_202400
+*MOT:	tell me . 204050_204960
+*MOT:	gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly . 205510_207410
+*CHI:	&=hums . 206140_207300
+*MOT:	gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly . 207780_210290
+*MOT:	that's right gilly, five four three two one gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly [/] gilly . 210550_219170
+*MOT:	gilly [/] gilly [/] gilly [/] gilly [/] gilly . 220030_222020
+*CHI:	&=hums ah . 221810_223720
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*CHI:	ah . 224550_225950
+%xDN:	CHI-Speech-ND
+*CHI:	ah . 226830_228550
+%xDN:	CHI-Speech-ND
+*COD:	U . 232000_242000
+*MOT:	++ happy about ? 241980_243110
+*COD:	C . 242000_253000
+*MOT:	you want gilly ? 247090_248480
+*CHI:	yeah myee . 248640_250780
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	CHILDNAME . 249320_250340
+*MOT:	gilly . 251100_252320
+*CHI:	&=hums . 252310_253370
+*COD:	U . 253000_297000
+*MOT:	maraca . 296990_298130
+*COD:	C . 297000_317760
+*CHI:	&=reaching . 297020_297650
+%xIS:	CHI-Gesture-S
+*MOT:	that's right . 298620_300570
+*CHI:	&=reaching . 300090_301010
+%xIS:	CHI-Gesture-S
+*MOT:	shake . 304820_305950
+*MOT:	do you like that ? 306230_307540
+*MOT:	shake . 308800_310410
+*MOT:	come here . 313980_315630
+@End

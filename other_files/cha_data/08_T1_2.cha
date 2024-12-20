@@ -1,0 +1,158 @@
+@UTF8
+@PID:	11312/a-00082292-0
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, MOT Mother, AAC Media, COD Media
+@ID:	eng|AAC|CHI|7;08.|male|||Target_Child|||
+@ID:	eng|AAC|MOT|||||Mother|||
+@ID:	eng|AAC|AAC|||||Media|||
+@ID:	eng|AAC|COD|||||Media|||
+@Media:	08_T1_2, video
+*COD:	C . 1_300000
+*AAC:	No child AAC use observed . 40_2010
+*MOT:	let's see . 3290_4040
+*MOT:	come sit . 4550_5270
+*MOT:	&=laughs . 5910_6740
+*MOT:	www .   10730_17200
+%xPCO:	parent  is talking to themselves/the TV .
+*CHI:	xxx . 20930_22110
+%xDN:	CHI-Speech-ND
+*MOT:	www .  22730_28550
+%xPCO:	parent speaks to the person behind the camera .
+*CHI:	ee . 22770_23740
+%xDN:	CHI-Speech-ND
+*CHI:	eh . 27750_29050
+%xDN:	CHI-Speech-ND
+*CHI:	eh &=hums . 31050_32320
+%xDN:	CHI-Speech-ND
+*MOT:	oh CHILDNAME ? 32740_33860
+*CHI:	&=groans . 34990_36110
+*MOT:	you're so excited, look let's come and do the cube puzzle (o)kay ? 36790_41900
+*MOT:	come sit . 43830_44570
+*MOT:	we can still put this here . 47980_49280
+*CHI:	hum . 50370_51090
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	oh yeah flip them over . 50940_52380
+*MOT:	good+job, oh no &=laughs . 53690_56860
+*MOT:	we gotta do the puzzle, do you need to see the picture ? 57470_60220
+*MOT:	are you gonna do the mountains ? 60690_62360
+*CHI:	koowa [/] koowa  &=hums . 61340_66000
+%xDN:	CHI-Speech-ND
+*MOT:	hey uh CHILDNAME what do you want to do, which one, you can say mountains . 65910_71290
+*CHI:	&=other . 70820_71770
+%xgco:	Child pushes his moms arm away from in front of him .
+%xIS:	CHI-Gesture-S
+*CHI:	mountain .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*CHI:	shoowa . 74870_76180
+%xDN:	CHI-Speech-ND
+*MOT:	I'm gonna plug your tablet in . 78390_80170
+*MOT:	let's charge the tablet . 82040_83590
+*CHI:	daiwa . 83270_85250
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	charge it . 85020_86060
+*CHI:	eeyu . 85870_87630
+%xDN:	CHI-Speech-ND
+*CHI:	&=hums . 89020_90220
+*MOT:	wow, here's the picture okay ? 90990_93710
+*CHI:	&=hums . 91920_93720
+*MOT:	so good, here we turn the light on . 95220_97940
+*MOT:	amazing . 101600_102800
+*MOT:	I see the trees and the mountains . 104210_107960
+*CHI:	&=coughs . 110620_112560
+*CHI:	&=yawns . 116810_119660
+*CHI:	xxx there . 123490_127150
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	you're so good I'd be looking at the picture trying to figure it out . 135600_139300
+*MOT:	look at you . 140690_141560
+*MOT:	yeah [/] yeah  that was right, look . 143690_146880
+*MOT:	you're right . 147190_148720
+*MOT:	yeah, good looking at the picture . 150430_152740
+*MOT:	what ? 157850_158880
+*MOT:	did you finish it ? 160200_161650
+*MOT:	here you can say +... 162000_163240
+*MOT:	give me box . 164810_166050
+*CHI:	mom give me box . 166190_167930
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	sure let's put it in the box . 168030_170930
+*MOT:	here let's see . 171170_172240
+*MOT:	let's see if we can do some of these . 172760_174850
+*MOT:	look oh here's a hot+air+balloon . 175980_178020
+*MOT:	<hold on> [/] hold on  buddy . 180560_182510
+*MOT:	let's see . 182920_183780
+*MOT:	&=gasps look . 183940_185180
+*MOT:	here's some things that fly . 185510_188220
+*MOT:	what can fly ? 189110_190390
+*CHI:	airplane . 190900_191890
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	yeah let's put them together . 192000_193800
+*MOT:	do the puzzle . 194800_195830
+*MOT:	airplane, what's this one ? 196730_198780
+*CHI:	helicopter . 198860_200230
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	good, what's this ? 200020_201380
+*MOT:	hot+air +... 201970_203010
+*CHI:	&=other . 202550_203460
+%xgco:	Child pushes his moms hand away from in front of him .
+%xIS:	CHI-Gesture-S
+*CHI:	hot air . 203610_204660
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	balloon . 204770_205990
+*MOT:	hot+air+balloon . 206150_207750
+*MOT:	okay . 210300_211590
+*MOT:	<let's see> [/] let's see  things that go in the water . 213000_216310
+*MOT:	what goes in the water ? 216900_218340
+*MOT:	what's that ? 219810_220730
+*CHI:	wan . 221370_222340
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+%xVCO:	child is approximating 'water' .
+*MOT:	what goes in the water, boats . 222550_224710
+*MOT:	boats go in the water . 224910_226500
+*MOT:	amazing these are things that fly . 238870_242080
+*MOT:	look it CHILDNAME . 242760_243960
+*CHI:	I fly . 243470_244480
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	hold on look, I just wanna show you something . 244460_246870
+*MOT:	the boats go in the +... 247220_249080
+*CHI:	&=hums . 249330_251310
+*MOT:	where do boats go, in the +... 250560_252930
+*CHI:	++ water . 253000_254010
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	in the water, good+job . 253790_256220
+*MOT:	&=gasps oh I see a fish . 256360_260000
+*MOT:	&=gasps what else goes, what, what other animals are in the water ? 260330_265840
+*MOT:	fish lives in the water, &=gasps what animal ? 266910_271090
+*CHI:	&=other . 272960_274470
+%xgco:	Child pushes his moms arm away so that he can grab the puzzle piece from underneath her .
+%xIS:	CHI-Gesture-S
+*CHI:	shark .
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	shark lives in the water . 273680_275920
+*CHI:	&=breathes . 276790_277720
+*MOT:	what animal ? 278810_280310
+*CHI:	dolphin . 280540_281520
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	good, what's this ? 281630_282800
+*CHI:	fish . 282980_283470
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-S
+*MOT:	amazing . 283800_285660
+*MOT:	the dolphin the fish and the shark they live in the +... 286520_291140
+*CHI:	water . 292420_293430
+%xDN:	CHI-Speech-D
+%xPS:	CHI-Speech-P
+*MOT:	they, they live in the water, you're so right . 292640_296290
+@End
