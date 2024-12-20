@@ -40,7 +40,7 @@
 - Fixed bugs with CUDA memory
 
 ## Running the tests
-In order to run the diarization tests, head to test/diarization. There are two files of importance for testing, diarization_runner.py and diarization_stats_generator.py. In other to test the models on one file, run diarization_runner.py with the audio file, and its ground truth (a csv which represents the diarizations or cha file which represents the transcription).
+In order to run the diarization tests, head to test/diarization. There are two files of importance for testing, diarization_runner.py and diarization_stats_generator.py. In other to test the models on one file, run diarization_runner.py with the audio file and its ground truth (a csv which represents the diarizations or cha file which represents the transcription).
 - note: format of csv must be (start_time, end_time, speaker), where speaker is "child", "adult" or "overlap"
 Running diarization_runner.py will print out the measures the models were tested on, and their accuracy with respect to the ground truth.
 
