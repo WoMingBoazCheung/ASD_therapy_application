@@ -31,13 +31,10 @@ if __name__ == "__main__":
         prog='cdf_grapher',
         description="A Script that graphs a cdf function from data"
     )
-    parser.add_argument('-d', '--data', required=False)
     parser.add_argument('-f', '--figure_export_name', required=False)
     parser.add_argument('-m', '--measure', type=str, required=True, help='What stat we are using for comparing files')
 
-
     args = vars(parser.parse_args())
-    data = args['data']
     figure_export_name = args['figure_export_name']
     measure = args['measure']
 
@@ -64,25 +61,16 @@ if __name__ == "__main__":
     for i in possible_measures:
         data_wrapper.append([])
 
-    if data is None:
-        # Loading in the data from all the csv files
-        paths = list(Path('.').glob('../../../other_files/diarization_results/*.csv'))
-        for path in paths:
-            with open(path, "r") as file:
-                reader = csv.reader(file)
-                next(reader, None)
-                for row in reader:
-                    if row[1] in possible_measures:
-                        data_wrapper[possible_measures[row[1]]].append(float(row[0]))
-    else:
-        # Loading in the data for one csv file
-        file_name = data.split('/')[-1]
-        file_name = file_name.replace(".csv","")
-        with open(data, "r") as file:
+    # Loading in the data from all the csv files
+    paths = list(Path('.').glob('../../../other_files/diarization_results/*.csv'))
+    for path in paths:
+        with open(path, "r") as file:
             reader = csv.reader(file)
             next(reader, None)
             for row in reader:
-                data_wrapper[possible_measures[row[1]]].append(float(row[0]))
+                if row[1] in possible_measures:
+                    data_wrapper[possible_measures[row[1]]].append(float(row[0]))
+
 
     boxplot_data = [[],[],[]]
     for i in range(len(data_wrapper[0])):
@@ -104,8 +92,6 @@ if __name__ == "__main__":
     plot = seaborn.boxplot(data=df, showfliers=False)
     plot.set(ylabel="Percent difference")
     plt.grid(True, axis='y')
-
-
 
     if figure_export_name is not None:
         fig = plot.get_figure()

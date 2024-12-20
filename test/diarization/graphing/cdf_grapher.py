@@ -31,9 +31,10 @@ if __name__ == "__main__":
         prog='cdf_grapher',
         description="A Script that graphs a cdf function from data"
     )
-    parser.add_argument('-d', '--data', required=False)
+    parser.add_argument('-d', '--data', required=False, help='Usually left empty. The csv file to graph. '
+                                                             'Uses all csv files in other_files/diarization_results if left empty.')
     parser.add_argument('-f', '--figure_export_name', required=False)
-    parser.add_argument('-his', '--histogram', action='store_true')
+    parser.add_argument('-his', '--histogram', action='store_true', help='Flag to make a histogram instead')
     parser.add_argument('-m', '--measure', type=str, required=True, help='What stat we are using for comparing files')
     parser.add_argument('-t', '--type', type=str, required=True, help='What models we are comparing')
 

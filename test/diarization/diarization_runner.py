@@ -362,8 +362,7 @@ def get_diarization_percentages(audio, csv_file, cha_file):
     # Assume that we have 2 speakers.
     if len(speakers) != 2:
         print(f"Found invalid speaker count in file {audio}")
-        with open("Error.txt") as errorFile:
-            errorFile.write()
+        exit(1)
     speaker1 = speakers.pop()
     speaker2 = speakers.pop()
 

@@ -1,18 +1,17 @@
-import argparse
 import csv
 from pathlib import Path
 from diarization_runner import get_diarization_percentages
 import datetime
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description='Perform diarization on a set of files and record the results')
-
-    args = parser.parse_args()
-
+    """
+    Perform diarization on a set of files and record the results
+    """
     possible_measures = {0:'normal',1:'normal_without_silence',2:'simplified', 3:'simplified_without_silence', 4:'diarization_error', 5:'normal_without_silence_2', 6:'silence_percent'}
 
     paths = list(Path('.').glob('../../other_files/audio/*.mp3'))
 
+    Path("../../other_files/diarization_results").mkdir(parents=True, exist_ok=True)
     for path in paths:
         # Print the current time diarization starts
         now = datetime.datetime.now()

@@ -59,3 +59,5 @@ The box plot graphing scripts compares the three models together, given a specif
 Note that the graphing scripts must be run in their folder, otherwise their relative links will fail. 
 
 Run report_graphers.py to generate all diagrams used in the diarization report.
+
+The report can be viewed at the following [link](https://www.overleaf.com/read/cxvwnqypwmxm#3620a7).
