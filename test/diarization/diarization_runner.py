@@ -167,7 +167,7 @@ def make_no_overlap(data):
             working_set.remove(interval_person)
     return disjoint_intervals
 
-def get_percent_overlap_2(disjoint_real_data, disjoint_predicted_data, only_real_total=False):
+def get_percent_overlap(disjoint_real_data, disjoint_predicted_data, only_real_total=False):
     """
     Gets the percent overlap of two lists assuming that each of the lists only contain disjoint intervals
     :param disjoint_real_data:
@@ -298,7 +298,7 @@ def get_silence_percent(disjoint_real_data, disjoint_predicted_data):
             total_predictions_counter += interval_end - interval_start
     return correct_predictions_counter/total_predictions_counter
 
-def get_percent_overlap(real_data, predicted_data, count_empty=False):
+def get_percent_overlap_deprecated(real_data, predicted_data, count_empty=False):
     """
     This function gets the percent overlap between the intervals of real_data and predicted_data.
     The algorithm is very basic, and thus very slow.
@@ -396,21 +396,21 @@ def get_diarization_percentages(audio, csv_file, cha_file):
     lst_rec3 = sorted(lst_rec3, key=lambda x:int(x[0]))
 
     # Getting diarization accuracies for the different techniques of getting accuracies
-    base_diarization_1 = [get_percent_overlap_2(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v1)), get_percent_overlap_2(normal_csv,lst_rec1v1,only_real_total=True),
-                          get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec1v1)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec1v1),only_real_total=True),
-                          get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v1)), get_percent_overlap_2(normal_csv,lst_rec1v1),
+    base_diarization_1 = [get_percent_overlap(add_silences_to_intervals(normal_csv), add_silences_to_intervals(lst_rec1v1)), get_percent_overlap(normal_csv, lst_rec1v1, only_real_total=True),
+                          get_percent_overlap(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec1v1)), get_percent_overlap(normal_csv, get_simpler_diarization_list(lst_rec1v1), only_real_total=True),
+                          get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v1)), get_percent_overlap(normal_csv, lst_rec1v1),
                           get_silence_percent(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v1))]
-    base_diarization_2 = [get_percent_overlap_2(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v2)), get_percent_overlap_2(normal_csv,lst_rec1v2,only_real_total=True),
-                          get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec1v2)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec1v2),only_real_total=True),
-                          get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v2)), get_percent_overlap_2(normal_csv,lst_rec1v2),
+    base_diarization_2 = [get_percent_overlap(add_silences_to_intervals(normal_csv), add_silences_to_intervals(lst_rec1v2)), get_percent_overlap(normal_csv, lst_rec1v2, only_real_total=True),
+                          get_percent_overlap(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec1v2)), get_percent_overlap(normal_csv, get_simpler_diarization_list(lst_rec1v2), only_real_total=True),
+                          get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v2)), get_percent_overlap(normal_csv, lst_rec1v2),
                           get_silence_percent(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec1v2))]
-    improved_diarization = [get_percent_overlap_2(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec2)), get_percent_overlap_2(normal_csv,lst_rec2,only_real_total=True),
-                            get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec2)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec2),only_real_total=True),
-                            get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec2)), get_percent_overlap_2(normal_csv,lst_rec2),
+    improved_diarization = [get_percent_overlap(add_silences_to_intervals(normal_csv), add_silences_to_intervals(lst_rec2)), get_percent_overlap(normal_csv, lst_rec2, only_real_total=True),
+                            get_percent_overlap(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec2)), get_percent_overlap(normal_csv, get_simpler_diarization_list(lst_rec2), only_real_total=True),
+                            get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec2)), get_percent_overlap(normal_csv, lst_rec2),
                             get_silence_percent(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec2))]
-    improved_diarization_2 = [get_percent_overlap_2(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec3)), get_percent_overlap_2(normal_csv,lst_rec3,only_real_total=True),
-                              get_percent_overlap_2(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec3)), get_percent_overlap_2(normal_csv, get_simpler_diarization_list(lst_rec3),only_real_total=True),
-                              get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec3)), get_percent_overlap_2(normal_csv,lst_rec3),
+    improved_diarization_2 = [get_percent_overlap(add_silences_to_intervals(normal_csv), add_silences_to_intervals(lst_rec3)), get_percent_overlap(normal_csv, lst_rec3, only_real_total=True),
+                              get_percent_overlap(add_silences_to_intervals(normal_csv), get_simpler_diarization_list(lst_rec3)), get_percent_overlap(normal_csv, get_simpler_diarization_list(lst_rec3), only_real_total=True),
+                              get_diarization_error_rate(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec3)), get_percent_overlap(normal_csv, lst_rec3),
                               get_silence_percent(add_silences_to_intervals(normal_csv),add_silences_to_intervals(lst_rec3))]
     # Getting the correct diarization list for dir_rec as one of them is correct
     if base_diarization_1[1] > base_diarization_2[1]:

@@ -43,7 +43,7 @@ if __name__ == "__main__":
     figure_export_name = args['figure_export_name']
     histogram = args['histogram']
     measure = args['measure']
-    type = args['type']
+    types_string = args['type']
     # Categories of data
     measures = measure.split(",")
     possible_measures = {'normal':0,'normal_without_silence':1,'simplified':2, 'simplified_without_silence':3, 'diarization_error':4, 'normal_without_silence_2':5, 'silence_percent':6}
@@ -59,14 +59,14 @@ if __name__ == "__main__":
     counter = 0
 
     possible_types = {'base':'Pyannote model', 'improved':'Paper model', 'improved_custom':'Custom model'}
-    types = type.split(",")
+    types_of_models = types_string.split(",")
     # Assigning each measure an index in the data wrapper
-    for ty in types:
-        if ty not in possible_types:
+    for model_type in types_of_models:
+        if model_type not in possible_types:
             print("Type not valid")
             exit(1)
         for measure in measures:
-            possible_measures[f'{ty}_{measure}'] = counter
+            possible_measures[f'{model_type}_{measure}'] = counter
             counter += 1
 
     # Filling the data wrapper with empty lists
@@ -106,7 +106,7 @@ if __name__ == "__main__":
                 temp_type = type_list[0]
             df = pd.DataFrame({f'{possible_types[temp_type]}': data_wrapper[possible_measures[i]]})
         else:
-            if types[0] == "improved":
+            if types_of_models[0] == "improved":
                 df = pd.DataFrame({f'{translation_dict_improved_multi_measure[i]}:': data_wrapper[possible_measures[i]]})
             else:
                 df = pd.DataFrame({f'{i}:': data_wrapper[possible_measures[i]]})
