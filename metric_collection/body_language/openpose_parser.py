@@ -100,18 +100,15 @@ class OpenPoseParser:
         if not directory.exists():
             raise FileNotFoundError(f"Directory not found: {directory_path}")
         
-        # Find all JSON files matching the pattern
         json_files = list(directory.glob(file_pattern))
         
         if not json_files:
             raise FileNotFoundError(f"No JSON files found in {directory_path} matching pattern {file_pattern}")
         
-        # Sort files to ensure proper frame order
         json_files.sort()
         
         print(f"Found {len(json_files)} JSON files in {directory_path}")
         
-        # Use session_id from directory name if not provided
         if session_id is None:
             session_id = directory.name
         
@@ -153,7 +150,6 @@ class OpenPoseParser:
     def _extract_frame_number(self, filename: str, default: int) -> int:
         """Extract frame number from filename"""
         try:
-            # Common patterns: frame_000001.json, 000001_keypoints.json
             path = Path(filename)
             stem = path.stem
             
@@ -265,47 +261,7 @@ class SessionDataProcessor:
             
             # Update the main dataframe
             df_interpolated.loc[person_mask] = person_data
-        
-    def load_multiple_sessions(self, base_directory: str,
-                             session_pattern: str = "*",
-                             file_pattern: str = "*.json") -> pd.DataFrame:
-        """Load multiple therapy sessions from different directories"""
-        base_path = Path(base_directory)
-        
-        if not base_path.exists():
-            raise FileNotFoundError(f"Base directory not found: {base_directory}")
-        
-        # Find all session directories matching the pattern
-        session_dirs = [d for d in base_path.glob(session_pattern) if d.is_dir()]
-        
-        if not session_dirs:
-            raise FileNotFoundError(f"No session directories found in {base_directory}")
-        
-        session_dirs.sort()
-        print(f"Found {len(session_dirs)} session directories")
-        
-        all_sessions_data = []
-        
-        for session_dir in session_dirs:
-            try:
-                print(f"\nProcessing session: {session_dir.name}")
-                session_df = self.load_session_from_directory(
-                    str(session_dir), 
-                    session_id=session_dir.name,
-                    file_pattern=file_pattern
-                )
-                all_sessions_data.append(session_df)
-                
-            except Exception as e:
-                print(f"Error processing session {session_dir.name}: {e}")
-                continue
-        
-        if all_sessions_data:
-            combined_df = pd.concat(all_sessions_data, ignore_index=True)
-            print(f"\nTotal combined data: {len(combined_df)} pose detections across {len(all_sessions_data)} sessions")
-            return combined_df
-        else:
-            return pd.DataFrame()
+
         
 
 # Example usage and testing
@@ -316,9 +272,8 @@ def example_usage():
     parser = OpenPoseParser(min_confidence=0.3)
     
     try:
-        all_sessions_df = parser.load_multiple_sessions(
-            base_directory="./dr_20564_D1_000_y/",
-            session_pattern="*"
+        all_sessions_df = parser.load_session_from_directory(
+            directory_path="sample_data/drumming_dr/dr_20564_D1_000_y/",
         )
         
         if not all_sessions_df.empty:
