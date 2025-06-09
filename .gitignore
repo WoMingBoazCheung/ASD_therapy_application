@@ -1,5 +1,6 @@
 **/__pycache__/
 temp
+sample_data
 
 # for the python built-in 'shelve' module database files
 *.db
