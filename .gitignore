@@ -1,6 +1,8 @@
 **/__pycache__/
 temp
 sample_data
+venv
 
+.DS_Store
 # for the python built-in 'shelve' module database files
 *.db
