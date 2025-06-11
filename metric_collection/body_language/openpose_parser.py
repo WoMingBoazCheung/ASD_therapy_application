@@ -3,8 +3,9 @@ import pandas as pd
 import numpy as np
 from typing import Dict, List
 from pathlib import Path
-from metric_collection.body_language.movement_metrics_processer import calculate_movement_metrics
-from metric_collection.body_language.repetitive_metrics_processor import calculate_repetitive_behavior_metrics
+from metric_collection.body_language.gesture_metrics_processor import find_gesture_metrics
+from metric_collection.body_language.movement_metrics_processer import find_movement_metrics
+from metric_collection.body_language.repetitive_metrics_processor import find_repetitive_behavior_metrics
 from model.person_pose import PersonPose, KeyPoint
 
 class OpenPoseParser:
@@ -18,6 +19,8 @@ class OpenPoseParser:
         'REye', 'LEye', 'REar', 'LEar', 'LBigToe',
         'LSmallToe', 'LHeel', 'RBigToe', 'RSmallToe', 'RHeel'
     ]
+
+    FRAME_RATE = 25
     
     def __init__(self, min_confidence: float = 0.3):
         self.min_confidence = min_confidence
@@ -44,7 +47,7 @@ class OpenPoseParser:
                    timestamp: float = None) -> List[PersonPose]:
         """Parse a single frame's OpenPose data"""
         if timestamp is None:
-            timestamp = frame_number / 25
+            timestamp = frame_number / self.FRAME_RATE
         
         people_poses = []
         
@@ -177,12 +180,10 @@ def example_usage():
             print(f"\nLoaded {all_sessions_df['session_id'].nunique()} sessions")
             print(f"Total frames: {all_sessions_df['frame_number'].nunique()}")
             print(f"Sessions: {all_sessions_df['session_id'].unique()}")
-        
-        for col in all_sessions_df.columns:
-            print(col)
     
-        # metrics = calculate_movement_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
-        metrics = calculate_repetitive_behavior_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
+        # metrics = find_movement_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
+        # metrics = find_repetitive_behavior_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
+        metrics = find_gesture_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
         print(metrics)
             
     except FileNotFoundError as e:

@@ -97,7 +97,6 @@ def compute_log_dimensionless_jerk(derivatives: Dict[str, np.ndarray], duration:
 def compute_base_metrics_attributes(df: pd.DataFrame, person_id: int, session_id: str) -> Dict[str, any]:
     """Compute attributes for BaseMetrics (timestamp, duration, etc.)."""
     timestamps = df['timestamp'].values
-    first_timestamp = timestamps[0] if len(timestamps) > 0 else 0.0
     duration = (timestamps[-1] - timestamps[0]) if len(timestamps) > 1 else 0.0
     return {
         'session_id': session_id,
@@ -106,8 +105,8 @@ def compute_base_metrics_attributes(df: pd.DataFrame, person_id: int, session_id
     }
 
 
-def calculate_movement_metrics(df: pd.DataFrame, person_id: int, session_id: str) -> MovementMetrics:
-    """Calculate all movement metrics for a specific person in a session."""
+def find_movement_metrics(df: pd.DataFrame, person_id: int, session_id: str) -> MovementMetrics:
+    """Find all the movement metrics for a specific person in a session."""
     # Prepare data
     person_df = prepare_person_data(df, person_id, session_id)
     timestamps = person_df['timestamp'].values

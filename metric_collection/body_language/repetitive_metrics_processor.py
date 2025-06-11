@@ -96,8 +96,8 @@ def compute_repetitive_metrics(angles: Dict[str, List[float]], timestamps: np.nd
     }
 
 
-def calculate_repetitive_behavior_metrics(df: pd.DataFrame, person_id: int, session_id: str) -> RepetitiveBehaviorMetrics:
-    """Calculate repetitive behavior metrics for a specific person in a session."""
+def find_repetitive_behavior_metrics(df: pd.DataFrame, person_id: int, session_id: str) -> RepetitiveBehaviorMetrics:
+    """Find the repetitive behavior metrics for a specific person in a session."""
     # Prepare data
     person_df = prepare_person_data(df, person_id, session_id)
     timestamps = person_df['timestamp'].values
