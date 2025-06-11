@@ -4,6 +4,7 @@ import numpy as np
 from typing import Dict, List
 from pathlib import Path
 from metric_collection.body_language.movement_metrics_processer import calculate_movement_metrics
+from metric_collection.body_language.repetitive_metrics_processor import calculate_repetitive_behavior_metrics
 from model.person_pose import PersonPose, KeyPoint
 
 class OpenPoseParser:
@@ -160,90 +161,10 @@ class OpenPoseParser:
         
         return row_data
 
-class SessionDataProcessor:
-    """Process parsed session data for analysis"""
-    
-    def __init__(self, df: pd.DataFrame):
-        self.df = df
-        
-    def get_session_stats(self) -> Dict:
-        """Get basic statistics about the session"""
-        return {
-            'total_frames': self.df['frame_number'].nunique(),
-            'total_people_detected': self.df['person_id'].nunique(),
-            'avg_people_per_frame': self.df.groupby('frame_number')['person_id'].nunique().mean(),
-            'session_duration': self.df['timestamp'].max() - self.df['timestamp'].min(),
-            'fps': len(self.df['frame_number'].unique()) / (self.df['timestamp'].max() - self.df['timestamp'].min()),
-            'keypoint_detection_rates': self._calculate_detection_rates()
-        }
-    
-    def _calculate_detection_rates(self) -> Dict[str, float]:
-        """Calculate detection rates for each keypoint"""
-        detection_rates = {}
-        keypoint_columns = [col for col in self.df.columns if col.endswith('_valid')]
-        
-        for col in keypoint_columns:
-            kp_name = col.replace('_valid', '')
-            detection_rates[kp_name] = self.df[col].mean()
-            
-        return detection_rates
-    
-    def filter_reliable_detections(self, min_detection_rate: float = 0.5) -> pd.DataFrame:
-        """Filter out unreliable keypoint detections"""
-        detection_rates = self._calculate_detection_rates()
-        
-        # Keep only keypoints with good detection rates
-        reliable_keypoints = [kp for kp, rate in detection_rates.items() 
-                            if rate >= min_detection_rate]
-        
-        # Select relevant columns
-        base_columns = ['session_id', 'frame_number', 'timestamp', 'person_id']
-        keypoint_columns = []
-        
-        for kp_name in reliable_keypoints:
-            keypoint_columns.extend([
-                f'{kp_name}_x', f'{kp_name}_y', 
-                f'{kp_name}_conf', f'{kp_name}_valid'
-            ])
-        
-        return self.df[base_columns + keypoint_columns].copy()
-    
-    def interpolate_missing_keypoints(self, method: str = 'linear') -> pd.DataFrame:
-        """Interpolate missing keypoint data"""
-        df_interpolated = self.df.copy()
-        
-        # Group by person_id to interpolate each person's trajectory separately
-        for person_id in df_interpolated['person_id'].unique():
-            person_mask = df_interpolated['person_id'] == person_id
-            person_data = df_interpolated[person_mask].copy()
-            
-            # Sort by frame number for proper interpolation
-            person_data = person_data.sort_values('frame_number')
-            
-            # Interpolate x, y coordinates for each keypoint
-            coordinate_columns = [col for col in person_data.columns 
-                                if col.endswith('_x') or col.endswith('_y')]
-            
-            for col in coordinate_columns:
-                # Only interpolate if confidence is above threshold
-                conf_col = col.replace('_x', '_conf').replace('_y', '_conf')
-                if conf_col in person_data.columns:
-                    # Set low confidence values to NaN for interpolation
-                    low_conf_mask = person_data[conf_col] < self.min_confidence
-                    person_data.loc[low_conf_mask, col] = np.nan
-                
-                # Interpolate missing values
-                person_data[col] = person_data[col].interpolate(method=method)
-            
-            # Update the main dataframe
-            df_interpolated.loc[person_mask] = person_data
-
-        
 
 # Example usage and testing
 def example_usage():
     """Example of how to use the OpenPose parser with directories"""
-    
     # Initialize parser
     parser = OpenPoseParser(min_confidence=0.3)
     
@@ -257,10 +178,11 @@ def example_usage():
             print(f"Total frames: {all_sessions_df['frame_number'].nunique()}")
             print(f"Sessions: {all_sessions_df['session_id'].unique()}")
         
-        print(all_sessions_df)
+        for col in all_sessions_df.columns:
+            print(col)
     
-        metrics = calculate_movement_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
-
+        # metrics = calculate_movement_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
+        metrics = calculate_repetitive_behavior_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
         print(metrics)
             
     except FileNotFoundError as e:
