@@ -3,6 +3,7 @@ import pandas as pd
 import numpy as np
 from typing import Dict, List
 from pathlib import Path
+from metric_collection.body_language.metrics_processer import calculate_movement_metrics
 from model.person_pose import PersonPose, KeyPoint
 
 class OpenPoseParser:
@@ -43,7 +44,7 @@ class OpenPoseParser:
                    timestamp: float = None) -> List[PersonPose]:
         """Parse a single frame's OpenPose data"""
         if timestamp is None:
-            timestamp = frame_number / 30.0  # Assume 30 FPS if not provided
+            timestamp = frame_number / 20
             
         people_poses = []
         
@@ -249,13 +250,19 @@ def example_usage():
     
     try:
         all_sessions_df = parser.load_session_from_directory(
-            directory_path="sample_data/drumming_dr/dr_20564_D1_000_y/",
+            directory_path="sample_data/arm_swing_as/as_20583_D1_002_i",
         )
         
         if not all_sessions_df.empty:
             print(f"\nLoaded {all_sessions_df['session_id'].nunique()} sessions")
             print(f"Total frames: {all_sessions_df['frame_number'].nunique()}")
             print(f"Sessions: {all_sessions_df['session_id'].unique()}")
+        
+        print(all_sessions_df)
+    
+        metrics = calculate_movement_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
+
+        print(metrics)
             
     except FileNotFoundError as e:
         print(f"Multiple sessions example failed: {e}")
