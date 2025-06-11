@@ -3,7 +3,7 @@ import pandas as pd
 import numpy as np
 from typing import Dict, List
 from pathlib import Path
-from metric_collection.body_language.metrics_processer import calculate_movement_metrics
+from metric_collection.body_language.movement_metrics_processer import calculate_movement_metrics
 from model.person_pose import PersonPose, KeyPoint
 
 class OpenPoseParser:
@@ -25,8 +25,7 @@ class OpenPoseParser:
     def parse_keypoints_2d(self, keypoints_array: List[float]) -> Dict[str, KeyPoint]:
         """Parse 2D keypoints array into structured keypoint dictionary"""
         keypoints = {}
-        
-        # OpenPose format: [x1, y1, conf1, x2, y2, conf2, ...]
+
         for i in range(0, len(keypoints_array), 3):
             if i + 2 < len(keypoints_array):
                 kp_index = i // 3
@@ -44,8 +43,8 @@ class OpenPoseParser:
                    timestamp: float = None) -> List[PersonPose]:
         """Parse a single frame's OpenPose data"""
         if timestamp is None:
-            timestamp = frame_number / 20
-            
+            timestamp = frame_number / 25
+        
         people_poses = []
         
         for person_idx, person_data in enumerate(frame_data.get('people', [])):

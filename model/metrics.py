@@ -6,7 +6,6 @@ import numpy as np
 @dataclass
 class BaseMetrics:
     """Base class for all metric measurements"""
-    timestamp: datetime
     session_id: str
     participant_id: str
     duration_seconds: float

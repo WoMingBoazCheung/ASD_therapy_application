@@ -8,13 +8,11 @@ from typing import Dict, List, Tuple, Optional
 @dataclass
 class BaseMetrics:
     """Base class for all metric measurements"""
-    timestamp: datetime
     session_id: str
     participant_id: str
     duration_seconds: float
 
 
-# Movement metrics class inheriting from BaseMetrics
 @dataclass
 class MovementMetrics(BaseMetrics):
     # Joint Angular Velocity - Speed of joint rotation (degrees/second)
@@ -198,13 +196,8 @@ def compute_base_metrics_attributes(df: pd.DataFrame, person_id: int, session_id
     """Compute attributes for BaseMetrics (timestamp, duration, etc.)."""
     timestamps = df['timestamp'].values
     first_timestamp = timestamps[0] if len(timestamps) > 0 else 0.0
-    # Convert float timestamp to datetime (assuming it's seconds since a reference point)
-    # Using a base date (e.g., Unix epoch or a custom base) plus seconds
-    base_date = datetime(1970, 1, 1)  # Placeholder base date (Unix epoch)
-    computed_timestamp = base_date + timedelta(seconds=first_timestamp)
     duration = (timestamps[-1] - timestamps[0]) if len(timestamps) > 1 else 0.0
     return {
-        'timestamp': computed_timestamp,
         'session_id': session_id,
         'participant_id': str(person_id),  # Assuming person_id maps to participant_id
         'duration_seconds': float(duration)
@@ -254,7 +247,6 @@ def calculate_movement_metrics(df: pd.DataFrame, person_id: int, session_id: str
     log_dimensionless_jerk = compute_log_dimensionless_jerk(derivatives, duration, jerk_metrics['mean_jerk'])
     
     return MovementMetrics(
-        timestamp=base_attrs['timestamp'],
         session_id=base_attrs['session_id'],
         participant_id=base_attrs['participant_id'],
         duration_seconds=base_attrs['duration_seconds'],
