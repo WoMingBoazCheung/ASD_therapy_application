@@ -3,6 +3,7 @@ File containing the class for the form widget for creating / editing a session.
 """
 
 from datetime import date
+from typing import List, Tuple
 from PyQt6.QtWidgets import (
     QFormLayout, QDateEdit, QPushButton, QHBoxLayout, QLabel,
     QFileDialog, QCheckBox,
@@ -143,32 +144,18 @@ class SessionFormLayout(QFormLayout):
         else:
             pass  # fail, do nothing
 
-    def validate_fields(self) -> (bool, [str]):
+    def validate_fields(self) -> Tuple[bool, List[str]]:
         """
         Validates form fields.
         Returns a tuple containing a bool value signifying whether inputs are
         valid, and a list of error messages.
         """
-        valid = True
+        valid = False
         error_messages = []
 
-        if not len(self.current_file_path) > 0:
-            valid = False
-            error_messages.append("Please provide a valid video recording.")
-
-        if not len(self.current_diff_angle_path) > 0:
-            valid = False
-            error_messages.append(
-                "Please provide a video recording from a different angle."
-            )
-
-        if not len(self.current_therapist_input_path) > 0:
-            valid = False
-            error_messages.append(
-                (
-                    "Please provide a therapist input file, "
-                    "as this is required for the algorithm."
-                )
-            )
+        if any([self.current_file_path, self.current_diff_angle_path, self.current_therapist_input_path]):
+            valid = True
+        else:
+            error_messages.append('Please provide a valid video or audio recording.')
 
         return (valid, error_messages)

@@ -6,20 +6,12 @@ from pathlib import Path
 from metric_collection.body_language.gesture_metrics_processor import find_gesture_metrics
 from metric_collection.body_language.movement_metrics_processer import find_movement_metrics
 from metric_collection.body_language.repetitive_metrics_processor import find_repetitive_behavior_metrics
+from metric_collection.body_language.utils import KEYPOINT_NAMES
 from model.person_pose import PersonPose, KeyPoint
 
 class OpenPoseParser:
     """Parser for OpenPose JSON output files"""
     
-    # OpenPose BODY_25 keypoint mapping
-    KEYPOINT_NAMES = [
-        'Nose', 'Neck', 'RShoulder', 'RElbow', 'RWrist',
-        'LShoulder', 'LElbow', 'LWrist', 'MidHip', 'RHip',
-        'RKnee', 'RAnkle', 'LHip', 'LKnee', 'LAnkle',
-        'REye', 'LEye', 'REar', 'LEar', 'LBigToe',
-        'LSmallToe', 'LHeel', 'RBigToe', 'RSmallToe', 'RHeel'
-    ]
-
     FRAME_RATE = 25
     
     def __init__(self, min_confidence: float = 0.3):
@@ -33,8 +25,8 @@ class OpenPoseParser:
         for i in range(0, len(keypoints_array), 3):
             if i + 2 < len(keypoints_array):
                 kp_index = i // 3
-                if kp_index < len(self.KEYPOINT_NAMES):
-                    name = self.KEYPOINT_NAMES[kp_index]
+                if kp_index < len(KEYPOINT_NAMES):
+                    name = KEYPOINT_NAMES[kp_index]
                     keypoints[name] = KeyPoint(
                         x=keypoints_array[i],
                         y=keypoints_array[i + 1],
@@ -183,8 +175,10 @@ def example_usage():
     
         # metrics = find_movement_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
         # metrics = find_repetitive_behavior_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
-        metrics = find_gesture_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
-        print(metrics)
+        # metrics = find_gesture_metrics(all_sessions_df, person_id=1, session_id='as_20583_D1_002_i')
+    
+        for col in all_sessions_df.columns:
+            print(col)
             
     except FileNotFoundError as e:
         print(f"Multiple sessions example failed: {e}")
