@@ -14,9 +14,13 @@ class OpenPoseParser:
     
     FRAME_RATE = 25
     
-    def __init__(self, min_confidence: float = 0.3):
+    def __init__(self, min_confidence: float = 0.3, tracking_threshold: float = 30.0):
         self.min_confidence = min_confidence
+        self.tracking_threshold = tracking_threshold
         self.session_data = []
+
+        self.next_person_id = 0
+        self.previous_poses = []
         
     def parse_keypoints_2d(self, keypoints_array: List[float]) -> Dict[str, KeyPoint]:
         """Parse 2D keypoints array into structured keypoint dictionary"""
@@ -35,34 +39,71 @@ class OpenPoseParser:
         
         return keypoints
     
+
+    def pose_distance(self, pose1: PersonPose, pose2: PersonPose) -> float:
+        total_dist = 0
+        count = 0
+
+        for name in KEYPOINT_NAMES:
+            kp1 = pose1.keypoints.get(name)
+            kp2 = pose2.keypoints.get(name)
+
+            if kp1 and kp2 and kp1.is_valid(self.min_confidence) and kp2.is_valid(self.min_confidence):
+                dx = kp1.x - kp2.x
+                dy = kp1.y - kp2.y
+                total_dist += np.sqrt(dx * dx + dy * dy)
+                count += 1
+
+        return total_dist / count if count > 0 else float("inf")
+    
+
+    def assign_tracked_ids(self, current_poses: List[PersonPose]):
+        for current_pose in current_poses:
+            best_match = None
+            best_distance = float("inf")
+
+            for prev_pose in self.previous_poses:
+                dist = self.pose_distance(current_pose, prev_pose)
+                if dist < best_distance:
+                    best_distance = dist
+                    best_match = prev_pose
+
+            if best_distance < self.tracking_threshold:
+                current_pose.person_id = best_match.person_id
+            else:
+                current_pose.person_id = self.next_person_id
+                self.next_person_id += 1
+    
     def parse_frame(self, frame_data: Dict, frame_number: int, 
                    timestamp: float = None) -> List[PersonPose]:
         """Parse a single frame's OpenPose data"""
         if timestamp is None:
             timestamp = frame_number / self.FRAME_RATE
         
-        people_poses = []
+        current_poses = []
         
-        for person_idx, person_data in enumerate(frame_data.get('people', [])):
-            # Parse 2D pose keypoints
+        for _, person_data in enumerate(frame_data.get('people', [])):
             keypoints_2d = person_data.get('pose_keypoints_2d', [])
             if not keypoints_2d:
                 continue
-                
+
             keypoints = self.parse_keypoints_2d(keypoints_2d)
-            
-            # Create PersonPose object
-            person_pose = PersonPose(
-                person_id=person_idx,  # Will be refined later with tracking
+            pose = PersonPose(
+                person_id=None,  # we'll assign this below
                 keypoints=keypoints,
                 frame_number=frame_number,
                 timestamp=timestamp
             )
-            
-            people_poses.append(person_pose)
+            current_poses.append(pose)
+
+        # Assign tracked IDs
+        self.assign_tracked_ids(current_poses)
+
+        # Save for next frame tracking
+        self.previous_poses = current_poses
+
+        return current_poses
         
-        return people_poses
-    
     def load_session_from_directory(self, directory_path: str, 
                                    session_id: str = None,
                                    file_pattern: str = "*.json") -> pd.DataFrame:
@@ -165,7 +206,7 @@ def example_usage():
     
     try:
         all_sessions_df = parser.load_session_from_directory(
-            directory_path="sample_data/arm_swing_as/as_20583_D1_002_i",
+            directory_path="sample_data/drumming_dr/dr_20564_D1_000_y",
         )
         
         if not all_sessions_df.empty:
