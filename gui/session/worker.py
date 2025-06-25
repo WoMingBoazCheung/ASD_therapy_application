@@ -88,51 +88,57 @@ class Worker(QRunnable):
             self.signals.work_started.emit()
             self.signals.progress_update.emit(0, 'Converting Input Files.')
 
-            # Process Audio:
-            # Note: The reason that we're doing file conversion here is because
-            # for now the frontend only supports the case with one therapist &
-            # one patient, which might change later.
-            with tempfile.TemporaryDirectory() as tempdir_name:
-                audio_file = Path(tempdir_name) / 'temp_vtoa.wav'
-                therapist_input = Path(tempdir_name) / 'temp_therapist.wav'
+            audio_res = None
+            v_meta = v_meta_2 = None
+            video_res = video_res_2 = None
 
-                ffmpeg = (
-                    FFmpeg()
-                    .option('y')
-                    .input(self.file_path)
-                    .output(audio_file)
+            print(f"Session file path: {self.file_path}")
+
+            # Process Audio if both main file and therapist input are provided
+            if self.file_path and self.therapist_input_path:
+                with tempfile.TemporaryDirectory() as tempdir_name:
+                    audio_file = Path(tempdir_name) / 'temp_vtoa.wav'
+                    therapist_input = Path(tempdir_name) / 'temp_therapist.wav'
+
+                    ffmpeg = (
+                        FFmpeg()
+                        .option('y')
+                        .input(self.file_path)
+                        .output(audio_file)
+                    )
+                    ffmpeg.execute()
+
+                    ffmpeg2 = (
+                        FFmpeg()
+                        .option('y')
+                        .input(self.therapist_input_path)
+                        .output(therapist_input)
+                    )
+                    ffmpeg2.execute()
+
+                    self.signals.progress_update.emit(20, 'Processing Audio.')
+
+                    audio_res = lpp.preprocess_recording(
+                        str(audio_file),
+                        [str(therapist_input)],
+                        2  # "hyperparameter" because of the frontend at this stage
+                    )
+            else:
+                self.signals.progress_update.emit(20, 'Skipping Audio Processing.')
+
+            # Process Video if main file is provided
+            if self.file_path:
+                self.signals.progress_update.emit(50, 'Processing Video.')
+                v_meta, video_res = bpp.preprocess_video(
+                    self.file_path,
+                    self.use_alt_algo,
                 )
-                ffmpeg.execute()
+            else:
+                self.signals.progress_update.emit(50, 'Skipping Video Processing.')
 
-                ffmpeg2 = (
-                    FFmpeg()
-                    .option('y')
-                    .input(self.therapist_input_path)
-                    .output(therapist_input)
-                )
-                ffmpeg2.execute()
-
-                self.signals.progress_update.emit(20, 'Processing Audio.')
-
-                audio_res = lpp.preprocess_recording(
-                    str(audio_file),
-                    [str(therapist_input)],
-                    2  # "hyperparameter" because of the frontend at this stage
-                )
-
-            self.signals.progress_update.emit(50, 'Processing Video.')
-
-            # Process Video:
-            v_meta, video_res = bpp.preprocess_video(
-                self.file_path,
-                self.use_alt_algo,
-            )
-
-            self.signals.progress_update.emit(80, 'Processing Second Video.')
-
-            # Process Video from different angle: (if applicable, i.e. if
-            # different files are given to process):
-            if self.file_path != self.file_path_2:
+            # Process Video from different angle if provided and different from main file
+            if self.file_path_2 and self.file_path_2 != self.file_path:
+                self.signals.progress_update.emit(80, 'Processing Second Video.')
                 v_meta_2, video_res_2 = bpp.preprocess_video(
                     self.file_path_2,
                     self.use_alt_algo,
@@ -140,6 +146,7 @@ class Worker(QRunnable):
             else:
                 v_meta_2 = v_meta
                 video_res_2 = video_res
+                self.signals.progress_update.emit(80, 'Skipping Second Video Processing.')
 
             self.signals.progress_update.emit(90, 'Storing Data.')
 
@@ -151,21 +158,42 @@ class Worker(QRunnable):
                     if patient.uuid != self.patient_uuid:
                         continue
 
-                    # Code below only runs if patient.uuid == self.patient_uuid
+                    # Fill in values or defaults for Session fields
+                    session_duration = timedelta(seconds=v_meta['running_time_sec']) if v_meta else timedelta(0)
+                    audio_data = audio_res if audio_res else {}
+                    lang_metrics = [fn(audio_res) if audio_res else None for fn in L_METRICS]
+                    lang_complexity = lang_metrics[0] if lang_metrics[0] is not None else 0
+                    response_latencies = lang_metrics[1] if lang_metrics[1] is not None else []
+                    response_frequency = lang_metrics[2] if lang_metrics[2] is not None else 0
+                    response_rate = lang_metrics[3] if lang_metrics[3] is not None else 0.0
+                    response_duration = lang_metrics[4] if lang_metrics[4] is not None else 0.0
+                    response_duration_per_hour = lang_metrics[5] if lang_metrics[5] is not None else 0.0
+
+                    behav_metrics = [
+                        fn(v_meta, v_meta_2, video_res, video_res_2)
+                        if v_meta and v_meta_2 and video_res and video_res_2 else None
+                        for fn in B_METRICS
+                    ]
+                    mutual_attention_span = behav_metrics[0] if behav_metrics[0] is not None else 0.0
+                    mutual_attention_rate = behav_metrics[1] if behav_metrics[1] is not None else 0.0
+                    joint_attention_span = behav_metrics[2] if behav_metrics[2] is not None else 0.0
+                    joint_attention_rate = behav_metrics[3] if behav_metrics[3] is not None else 0.0
+
                     patients[i].sessions.append(
                         Session(
                             self.session_date,
-                            timedelta(seconds=v_meta['running_time_sec']),
-                            audio_res,  # preprocessing data for audio
-
-                            # Run all language metrics & unwrap iterable:
-                            *[fn(audio_res) for fn in L_METRICS],
-
-                            # Run all behavioral metrics & unwrap iterable:
-                            *[
-                                fn(v_meta, v_meta_2, video_res, video_res_2)
-                                for fn in B_METRICS
-                            ],
+                            session_duration,
+                            audio_data,
+                            lang_complexity,
+                            response_latencies,
+                            response_frequency,
+                            response_rate,
+                            response_duration,
+                            response_duration_per_hour,
+                            mutual_attention_span,
+                            mutual_attention_rate,
+                            joint_attention_span,
+                            joint_attention_rate,
                         )
                     )
                     break
