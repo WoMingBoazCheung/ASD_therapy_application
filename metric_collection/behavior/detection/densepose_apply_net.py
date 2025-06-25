@@ -66,6 +66,8 @@ def densepose_apply_net(input_path: str) -> list[dict]:
     logger.info(f"Loading model from {model_path}")
     predictor = DefaultPredictor(cfg)
 
+    logger.info(f"CUDA available: {torch.cuda.is_available()}")
+
     # Loading input data (may contain multiple image files btw):
     logger.info(f"Loading data from {input_path}")
     file_list = get_input_file_list(input_path)

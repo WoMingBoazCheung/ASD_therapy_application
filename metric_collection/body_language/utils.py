@@ -2,6 +2,14 @@ import numpy as np
 import pandas as pd
 from typing import Dict, List, Tuple, Optional
 
+KEYPOINT_NAMES = [
+        'Nose', 'Neck', 'RShoulder', 'RElbow', 'RWrist',
+        'LShoulder', 'LElbow', 'LWrist', 'MidHip', 'RHip',
+        'RKnee', 'RAnkle', 'LHip', 'LKnee', 'LAnkle',
+        'REye', 'LEye', 'REar', 'LEar', 'LBigToe',
+        'LSmallToe', 'LHeel', 'RBigToe', 'RSmallToe', 'RHeel'
+    ]
+
 
 def compute_angle(p1: Tuple[float, float], p2: Tuple[float, float], p3: Tuple[float, float]) -> float:
     """Compute angle at p2 using points p1-p2-p3."""
