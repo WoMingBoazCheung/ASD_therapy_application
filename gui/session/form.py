@@ -8,19 +8,20 @@ from PyQt6.QtWidgets import (
     QFormLayout, QDateEdit, QPushButton, QHBoxLayout, QLabel,
     QFileDialog, QCheckBox,
 )
+from PyQt6.QtWidgets import QDialogButtonBox as BBox
 from PyQt6.QtCore import QDir, QFileInfo
 
 
 class SessionFormLayout(QFormLayout):
     """
     Form layout for a session.
-    Currently only supports input of 1 therapist input file, subject to
-    expansion later.
+    Dynamically shows input fields based on selected metrics.
     """
 
-    def __init__(self, parent=None):
+    def __init__(self, parent=None, selected_metrics=None):
         super().__init__(parent)
         self.parent_widget = parent  # for use in defining modals
+        self.selected_metrics = selected_metrics or []
 
         self.session_date_field = QDateEdit()
         self.session_date_field.setDisplayFormat('yyyy-MM-dd')
@@ -31,6 +32,7 @@ class SessionFormLayout(QFormLayout):
         self.current_diff_angle_path = ''  # camera from different angle
         self.current_therapist_input_path = ''
 
+        # Initialize UI components but don't add them to layout yet
         self.browse_button = QPushButton('Browse')
         self.browse_button.clicked.connect(self.file_dialog)
 
@@ -52,26 +54,63 @@ class SessionFormLayout(QFormLayout):
         # Button for selecting the video processing algorithm:
         self.algo_choice_tickbox = QCheckBox()
 
-        browse_layout = QHBoxLayout()
-        browse_layout.addWidget(self.browse_button)
-        browse_layout.addWidget(self.file_label)
+        # Create layouts for file selection
+        self.browse_layout = QHBoxLayout()
+        self.browse_layout.addWidget(self.browse_button)
+        self.browse_layout.addWidget(self.file_label)
 
-        diff_angle_browse_layout = QHBoxLayout()
-        diff_angle_browse_layout.addWidget(self.diff_angle_browse_button)
-        diff_angle_browse_layout.addWidget(self.diff_angle_file_label)
+        self.diff_angle_browse_layout = QHBoxLayout()
+        self.diff_angle_browse_layout.addWidget(self.diff_angle_browse_button)
+        self.diff_angle_browse_layout.addWidget(self.diff_angle_file_label)
 
-        therapist_browse_layout = QHBoxLayout()
-        therapist_browse_layout.addWidget(self.therapist_input_browse_button)
-        therapist_browse_layout.addWidget(self.therapist_file_label)
+        self.therapist_browse_layout = QHBoxLayout()
+        self.therapist_browse_layout.addWidget(self.therapist_input_browse_button)
+        self.therapist_browse_layout.addWidget(self.therapist_file_label)
 
+        # Always add session date
         self.addRow("Session Date:", self.session_date_field)
-        self.addRow("Session Recording:", browse_layout)
-        self.addRow("Recording from Another Angle:", diff_angle_browse_layout)
-        self.addRow("Therapist Voice Input:", therapist_browse_layout)
-        self.addRow(
-            "Use Alternative Video Processing Algorithm:",
-            self.algo_choice_tickbox
-        )
+        
+        # Dynamically add fields based on selected metrics
+        self._setup_dynamic_fields()
+    
+    def _setup_dynamic_fields(self):
+        """Setup form fields based on selected metrics."""
+        # Determine which fields are needed based on selected metrics
+        needs_session_recording = any(metric in self.selected_metrics 
+                                    for metric in ['body_language', 'eye_contact', 'speech'])
+        needs_diff_angle = 'eye_contact' in self.selected_metrics
+        needs_therapist_input = 'speech' in self.selected_metrics
+        
+        # Add session recording field if needed by any metric
+        if needs_session_recording:
+            self.addRow("Session Recording:", self.browse_layout)
+            
+        # Add different angle recording field if needed for eye contact
+        if needs_diff_angle:
+            self.addRow("Recording from Another Angle:", self.diff_angle_browse_layout)
+            
+        # Add therapist input field if needed for speech analysis
+        if needs_therapist_input:
+            self.addRow("Therapist Voice Input:", self.therapist_browse_layout)
+            
+        # Add algorithm choice specifically for eye contact analysis
+        if 'eye_contact' in self.selected_metrics:
+            self.addRow(
+                "Use GazeNet Algorithm (Eye Contact):",
+                self.algo_choice_tickbox
+            )
+
+        # Add submit button
+        self.submit_button = QPushButton("Submit")
+        self.submit_button.clicked.connect(self._on_submit)
+        self.addRow("", self.submit_button)
+
+        
+
+    def _on_submit(self):
+        """Handles submit button click."""
+        if hasattr(self.parent_widget, 'create_session'):
+            self.parent_widget.create_session()
 
     def get_session_date(self) -> date:
         return self.session_date_field.date().toPyDate()
@@ -146,16 +185,40 @@ class SessionFormLayout(QFormLayout):
 
     def validate_fields(self) -> Tuple[bool, List[str]]:
         """
-        Validates form fields.
+        Validates form fields based on selected metrics.
         Returns a tuple containing a bool value signifying whether inputs are
         valid, and a list of error messages.
         """
-        valid = False
+        valid = True
         error_messages = []
-
-        if any([self.current_file_path, self.current_diff_angle_path, self.current_therapist_input_path]):
-            valid = True
-        else:
-            error_messages.append('Please provide a valid video or audio recording.')
+        
+        # Check requirements based on selected metrics
+        for metric in self.selected_metrics:
+            if metric == 'body_language':
+                if not self.current_file_path:
+                    valid = False
+                    error_messages.append('Body Language analysis requires a session recording (video).')
+                    
+            elif metric == 'eye_contact':
+                if not self.current_file_path:
+                    valid = False
+                    error_messages.append('Eye Contact analysis requires a session recording (video).')
+                if not self.current_diff_angle_path:
+                    valid = False
+                    error_messages.append('Eye Contact analysis requires a recording from another angle (video).')
+                    
+            elif metric == 'speech':
+                if not self.current_file_path:
+                    valid = False
+                    error_messages.append('Speech analysis requires a session recording (video).')
+                if not self.current_therapist_input_path:
+                    valid = False
+                    error_messages.append('Speech analysis requires therapist voice input (audio/video).')
+        
+        # If no metrics selected (shouldn't happen), require at least one file
+        if not self.selected_metrics:
+            if not any([self.current_file_path, self.current_diff_angle_path, self.current_therapist_input_path]):
+                valid = False
+                error_messages.append('Please provide at least one recording file.')
 
         return (valid, error_messages)

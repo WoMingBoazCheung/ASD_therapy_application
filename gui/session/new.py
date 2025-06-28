@@ -2,7 +2,7 @@
 File containing classes for the window that allows for creating a new session.
 """
 
-from PyQt6.QtWidgets import QDialog, QDialogButtonBox, QVBoxLayout, QMessageBox, QPushButton
+from PyQt6.QtWidgets import QDialog, QDialogButtonBox, QVBoxLayout, QMessageBox, QPushButton, QLabel
 from PyQt6.QtWidgets import QDialogButtonBox as BBox
 from PyQt6.QtCore import QThreadPool
 
@@ -53,37 +53,6 @@ class NewSession(QDialog):
         
         # Create the session form with selected metrics
         self.session_form = SessionFormLayout(parent=self, selected_metrics=self.selected_metrics)
-        
-        # Buttons in the dialog:
-        buttons = (
-            BBox.StandardButton.Cancel
-        )
-        self.button_box = QDialogButtonBox(buttons)
-        
-        # Add custom Submit button
-        self.submit_button = QPushButton("Submit")
-        self.submit_button.clicked.connect(self.create_session)
-        self.submit_button.setDefault(True)
-        self.button_box.addButton(self.submit_button, QDialogButtonBox.ButtonRole.AcceptRole)
-        
-        self.button_box.rejected.connect(self.reject)
-        
-        # Create layout
-        layout = QVBoxLayout()
-        
-        # Add a header showing selected metrics
-        from PyQt6.QtWidgets import QLabel
-        metrics_text = ", ".join([
-            metric.replace('_', ' ').title() for metric in self.selected_metrics
-        ])
-        header_label = QLabel(f"Selected Metrics: {metrics_text}")
-        header_label.setStyleSheet("font-weight: bold; padding: 10px; background-color: #f0f0f0; border-radius: 5px;")
-        layout.addWidget(header_label)
-        
-        layout.addLayout(self.session_form)
-        layout.addWidget(self.button_box)
-        
-        self.setLayout(layout)
         
         # Show the dialog
         self.show()
