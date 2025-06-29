@@ -54,8 +54,6 @@ class NewSession(QDialog):
         # Create the session form with selected metrics
         self.session_form = SessionFormLayout(parent=self, selected_metrics=self.selected_metrics)
         
-        # Show the dialog
-        self.show()
 
     def create_session(self):
         # Custom function for saving the new patient into DB before exiting.

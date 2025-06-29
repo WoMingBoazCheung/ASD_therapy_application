@@ -6,7 +6,7 @@ for one session.
 from matplotlib.backends.backend_qt5agg import FigureCanvas
 from matplotlib.figure import Figure
 
-from metric_collection.behavior.preprocessing import preprocess_video
+from metric_collection.behavior.processing import preprocess_video
 from metric_collection.language.preprocessing import PResults
 
 

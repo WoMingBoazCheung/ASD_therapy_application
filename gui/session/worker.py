@@ -11,10 +11,12 @@ from ffmpeg import FFmpeg
 
 from PyQt6.QtCore import QObject, pyqtSignal, QRunnable, pyqtSlot
 
+from metric_collection.metric_preprocessing import preprocess_video
 from model.session import Session
 
 import metric_collection.language.preprocessing as langugae_preprocessing
-import metric_collection.behavior.preprocessing as eye_contact_preprocessing
+import metric_collection.behavior.processing as eye_contact_preprocessing
+import metric_collection.body_language.openpose_apply_net as body_language_preprocessing
 
 import metric_collection.language.metrics_one as lmetrics  # assuming 1-to-1
 import metric_collection.behavior.metrics_2 as bmetrics
@@ -126,21 +128,23 @@ class Worker(QRunnable):
             else:
                 self.signals.progress_update.emit(20, 'Skipping Audio Processing.')
             
-            if 'eye_contact' in self.selected_metrics:
+            if 'eye_contact' or 'body_language' in self.selected_metrics:
                 self.signals.progress_update.emit(50, 'Processing Video.')
-                v_meta, video_res = eye_contact_preprocessing.preprocess_video(
+                v_meta, video_res, body_langugage_metrics = preprocess_video(
                     self.file_path,
+                    self.selected_metrics,
                     self.use_alt_algo,
                 )
 
+            if 'eye_contact' in self.selected_metrics:
                 self.signals.progress_update.emit(80, 'Processing Second Video.')
-                v_meta_2, video_res_2 = eye_contact_preprocessing.preprocess_video(
+                v_meta_2, video_res_2, _ = preprocess_video(
                     self.file_path_2,
+                    self.selected_metrics,
                     self.use_alt_algo,
                 )
             else:
-                self.signals.progress_update.emit(80, 'Skipping eye contact Video Processing.')
-            
+                self.signals.progress_update.emit(80, 'Skipping eye contact Video Processing.')         
 
             self.signals.progress_update.emit(90, 'Storing Data.')
 
