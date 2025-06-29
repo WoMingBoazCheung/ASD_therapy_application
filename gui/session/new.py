@@ -79,6 +79,7 @@ class NewSession(QDialog):
             self.session_form.get_diff_angle_file_path(),
             self.session_form.get_therapist_file_path(),
             self.session_form.use_alternate_algo(),
+            self.selected_metrics,
         )
         worker.signals.work_started.connect(self.work_started_func)
         worker.signals.work_finished.connect(self.work_finished_func)
