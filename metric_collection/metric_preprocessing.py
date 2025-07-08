@@ -4,8 +4,12 @@ import json
 from ffmpeg import FFmpeg
 
 from metric_collection.behavior.processing import behavior_processing
-from metric_collection.body_language import openpose_apply_net
+from metric_collection.body_language.gesture_metrics_processor import find_gesture_metrics
+from metric_collection.body_language.movement_metrics_processer import find_movement_metrics
+from metric_collection.body_language.openpose_apply_net import openpose_apply_net
 from metric_collection.behavior.detection import densepose_apply_net
+from metric_collection.body_language.openpose_parser import OpenPoseParser
+from metric_collection.body_language.repetitive_metrics_processor import find_repetitive_behavior_metrics
 
 
 def preprocess_video(file_path: str, selected_metrics: list, use_body_position: bool):
@@ -45,12 +49,23 @@ def preprocess_video(file_path: str, selected_metrics: list, use_body_position: 
         # Step 2: Run DensePose's apply_net function on the directory
         # containing the frames.
         if 'body_language' in selected_metrics:
-            dp_raw_data = openpose_apply_net(tempdir_name)
-            print(dp_raw_data)
-            # body_langugage_metrics = body_langugage_processing()
+            print('starting openpose apply net')
+            openpose_frame_list = openpose_apply_net(tempdir_name)
+            parser = OpenPoseParser(min_confidence=0.3)
+            session_df = parser.load_session_data(openpose_frame_list, 'session_id_placeholder')
 
-            
+            movement_metrics = find_movement_metrics(session_df, person_id=1, session_id='session_id_placeholder')
+            behavior_metrics = find_repetitive_behavior_metrics(session_df, person_id=1, session_id='session_id_placeholder')
+            gesture_metrics = find_gesture_metrics(session_df, person_id=1, session_id='session_id_placeholder')
+
+            body_language_metrics = [movement_metrics, behavior_metrics, gesture_metrics]
+        else:
+            body_language_metrics = []
 
         if 'eye_contact' in selected_metrics:
             dp_raw_data = densepose_apply_net(tempdir_name)
             v_meta, video_res = behavior_processing(dp_raw_data, num_frames, num_frame_digits, file_path, use_body_position)
+        else:
+            v_meta, video_res = None, None
+
+    return v_meta, video_res, body_language_metrics
