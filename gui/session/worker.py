@@ -94,6 +94,7 @@ class Worker(QRunnable):
             audio_res = None
             v_meta = v_meta_2 = None
             video_res = video_res_2 = None
+            body_langugage_metrics = []
 
             print(f"Session file path: {self.file_path}")
 
@@ -128,7 +129,7 @@ class Worker(QRunnable):
             else:
                 self.signals.progress_update.emit(20, 'Skipping Audio Processing.')
             
-            if 'eye_contact' or 'body_language' in self.selected_metrics:
+            if 'eye_contact' in self.selected_metrics or 'body_language' in self.selected_metrics:
                 self.signals.progress_update.emit(50, 'Processing Video.')
                 v_meta, video_res, body_langugage_metrics = preprocess_video(
                     self.file_path,
@@ -177,6 +178,11 @@ class Worker(QRunnable):
                     joint_attention_span = behav_metrics[2] if behav_metrics[2] is not None else 0.0
                     joint_attention_rate = behav_metrics[3] if behav_metrics[3] is not None else 0.0
 
+                    if body_langugage_metrics:
+                        movement_metrics, repetitive_behavior_metrics, gesture_metrics = body_langugage_metrics
+                    else:
+                        movement_metrics, repetitive_behavior_metrics, gesture_metrics = None, None, None
+
                     patients[i].sessions.append(
                         Session(
                             self.session_date,
@@ -192,6 +198,9 @@ class Worker(QRunnable):
                             mutual_attention_rate,
                             joint_attention_span,
                             joint_attention_rate,
+                            movement_metrics,
+                            repetitive_behavior_metrics,
+                            gesture_metrics,
                         )
                     )
                     break

@@ -5,8 +5,10 @@ File containing the dataclass for recording a therapy session.
 from dataclasses import dataclass
 from datetime import date, timedelta
 import statistics
+from typing import Optional
 
 from metric_collection.language.preprocessing import PResults
+from model.metrics import GestureMetrics, MovementMetrics, RepetitiveBehaviorMetrics
 
 
 @dataclass
@@ -39,6 +41,11 @@ class Session:
 
     joint_attention_span: float  # (sec)
     joint_attention_rate: float  # joint attention span per hour
+
+    # Body Language Results:
+    movement_metrics: Optional[MovementMetrics]
+    repetitive_behavior_metrics: Optional[RepetitiveBehaviorMetrics]
+    gesture_metrics: Optional[GestureMetrics]
 
     def get_mean_response_latency(self):
         if len(self.response_latencies) == 0:
