@@ -184,6 +184,79 @@ class SessionViewWindow(QWidget):
 
         layout.setRowMinimumHeight(18, 20)
 
-        layout.addWidget(verbal_timeline_graph, 19, 0, 1, 2)
+        row = 19
+        if self.session.movement_metrics or self.session.repetitive_behavior_metrics or self.session.gesture_metrics:
+            body_language_label = QLabel("<b>Body Language Metrics</b>")
+            layout.addWidget(body_language_label, row, 0, 1, 2, Qt.AlignmentFlag.AlignCenter)
+            row += 1
+
+        if self.session.movement_metrics:
+            mean_angular_velocity_label = QLabel("Mean Angular Velocity (deg/s): ")
+            mean_angular_velocity_label.setAlignment(L_ALIGNMENT_FLAG)
+            mean_angular_velocity = QLabel(f"{round(self.session.movement_metrics.mean_angular_velocity, 2)}")
+            layout.addWidget(mean_angular_velocity_label, row, 0)
+            layout.addWidget(mean_angular_velocity, row, 1)
+            row += 1
+
+            movement_smoothness_label = QLabel("Movement Smoothness (log jerk): ")
+            movement_smoothness_label.setAlignment(L_ALIGNMENT_FLAG)
+            movement_smoothness = QLabel(f"{round(self.session.movement_metrics.log_dimensionless_jerk, 2)}")
+            layout.addWidget(movement_smoothness_label, row, 0)
+            layout.addWidget(movement_smoothness, row, 1)
+            row += 1
+            layout.setRowMinimumHeight(row, 10)
+            row+=1
+
+
+        if self.session.repetitive_behavior_metrics:
+            total_stimming_events_label = QLabel("Total Stimming Events: ")
+            total_stimming_events_label.setAlignment(L_ALIGNMENT_FLAG)
+            total_stimming_events = QLabel(f"{self.session.repetitive_behavior_metrics.total_stimming_events}")
+            layout.addWidget(total_stimming_events_label, row, 0)
+            layout.addWidget(total_stimming_events, row, 1)
+            row += 1
+
+            total_stimming_duration_label = QLabel("Total Stimming Duration (s): ")
+            total_stimming_duration_label.setAlignment(L_ALIGNMENT_FLAG)
+            total_stimming_duration = QLabel(f"{round(self.session.repetitive_behavior_metrics.total_stimming_duration, 2)}")
+            layout.addWidget(total_stimming_duration_label, row, 0)
+            layout.addWidget(total_stimming_duration, row, 1)
+            row += 1
+            layout.setRowMinimumHeight(row, 10)
+            row+=1
+
+        if self.session.gesture_metrics:
+            pointing_event_count_label = QLabel("Pointing Events: ")
+            pointing_event_count_label.setAlignment(L_ALIGNMENT_FLAG)
+            pointing_event_count = QLabel(f"{self.session.gesture_metrics.pointing_event_count}")
+            layout.addWidget(pointing_event_count_label, row, 0)
+            layout.addWidget(pointing_event_count, row, 1)
+            row += 1
+
+            wave_count_label = QLabel("Wave Count: ")
+            wave_count_label.setAlignment(L_ALIGNMENT_FLAG)
+            wave_count = QLabel(f"{self.session.gesture_metrics.wave_count}")
+            layout.addWidget(wave_count_label, row, 0)
+            layout.addWidget(wave_count, row, 1)
+            row += 1
+
+            total_head_gestures_label = QLabel("Total Head Gestures: ")
+            total_head_gestures_label.setAlignment(L_ALIGNMENT_FLAG)
+            total_head_gestures = QLabel(f"{self.session.gesture_metrics.total_head_gestures}")
+            layout.addWidget(total_head_gestures_label, row, 0)
+            layout.addWidget(total_head_gestures, row, 1)
+            row += 1
+
+            hand_raise_count_label = QLabel("Hand Raise Count: ")
+            hand_raise_count_label.setAlignment(L_ALIGNMENT_FLAG)
+            hand_raise_count = QLabel(f"{self.session.gesture_metrics.hand_raise_count}")
+            layout.addWidget(hand_raise_count_label, row, 0)
+            layout.addWidget(hand_raise_count, row, 1)
+            row += 1
+
+        layout.setRowMinimumHeight(row, 20)
+        row += 1
+
+        layout.addWidget(verbal_timeline_graph, row, 0, 1, 2)
 
         self.setLayout(layout)

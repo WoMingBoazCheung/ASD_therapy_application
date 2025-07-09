@@ -11,10 +11,12 @@ from ffmpeg import FFmpeg
 
 from PyQt6.QtCore import QObject, pyqtSignal, QRunnable, pyqtSlot
 
+from metric_collection.metric_preprocessing import preprocess_video
 from model.session import Session
 
-import metric_collection.language.preprocessing as lpp
-import metric_collection.behavior.preprocessing as bpp
+import metric_collection.language.preprocessing as langugae_preprocessing
+import metric_collection.behavior.processing as eye_contact_preprocessing
+import metric_collection.body_language.openpose_apply_net as body_language_preprocessing
 
 import metric_collection.language.metrics_one as lmetrics  # assuming 1-to-1
 import metric_collection.behavior.metrics_2 as bmetrics
@@ -66,7 +68,7 @@ class Worker(QRunnable):
 
     def __init__(self, patient_uuid: str, session_date: date,
                  file_path: str, file_path_2: str, therapist_input_path: str,
-                 use_alt_algo: bool):
+                 use_alt_algo: bool, selected_metrics: list):
         super().__init__()
 
         self.patient_uuid = patient_uuid
@@ -76,6 +78,7 @@ class Worker(QRunnable):
         self.file_path_2 = file_path_2  # recording from a different angle
         self.therapist_input_path = therapist_input_path
         self.use_alt_algo = use_alt_algo
+        self.selected_metrics = selected_metrics
 
         self.signals = WorkerSignals()
 
@@ -91,11 +94,11 @@ class Worker(QRunnable):
             audio_res = None
             v_meta = v_meta_2 = None
             video_res = video_res_2 = None
+            body_langugage_metrics = []
 
             print(f"Session file path: {self.file_path}")
 
-            # Process Audio if both main file and therapist input are provided
-            if self.file_path and self.therapist_input_path:
+            if 'speech' in self.selected_metrics:
                 with tempfile.TemporaryDirectory() as tempdir_name:
                     audio_file = Path(tempdir_name) / 'temp_vtoa.wav'
                     therapist_input = Path(tempdir_name) / 'temp_therapist.wav'
@@ -118,35 +121,31 @@ class Worker(QRunnable):
 
                     self.signals.progress_update.emit(20, 'Processing Audio.')
 
-                    audio_res = lpp.preprocess_recording(
+                    audio_res = langugae_preprocessing.preprocess_recording(
                         str(audio_file),
                         [str(therapist_input)],
                         2  # "hyperparameter" because of the frontend at this stage
                     )
             else:
                 self.signals.progress_update.emit(20, 'Skipping Audio Processing.')
-
-            # Process Video if main file is provided
-            if self.file_path:
+            
+            if 'eye_contact' in self.selected_metrics or 'body_language' in self.selected_metrics:
                 self.signals.progress_update.emit(50, 'Processing Video.')
-                v_meta, video_res = bpp.preprocess_video(
+                v_meta, video_res, body_langugage_metrics = preprocess_video(
                     self.file_path,
+                    self.selected_metrics,
                     self.use_alt_algo,
                 )
-            else:
-                self.signals.progress_update.emit(50, 'Skipping Video Processing.')
 
-            # Process Video from different angle if provided and different from main file
-            if self.file_path_2 and self.file_path_2 != self.file_path:
+            if 'eye_contact' in self.selected_metrics:
                 self.signals.progress_update.emit(80, 'Processing Second Video.')
-                v_meta_2, video_res_2 = bpp.preprocess_video(
+                v_meta_2, video_res_2, _ = preprocess_video(
                     self.file_path_2,
+                    self.selected_metrics,
                     self.use_alt_algo,
                 )
             else:
-                v_meta_2 = v_meta
-                video_res_2 = video_res
-                self.signals.progress_update.emit(80, 'Skipping Second Video Processing.')
+                self.signals.progress_update.emit(80, 'Skipping eye contact Video Processing.')         
 
             self.signals.progress_update.emit(90, 'Storing Data.')
 
@@ -179,6 +178,11 @@ class Worker(QRunnable):
                     joint_attention_span = behav_metrics[2] if behav_metrics[2] is not None else 0.0
                     joint_attention_rate = behav_metrics[3] if behav_metrics[3] is not None else 0.0
 
+                    if body_langugage_metrics:
+                        movement_metrics, repetitive_behavior_metrics, gesture_metrics = body_langugage_metrics
+                    else:
+                        movement_metrics, repetitive_behavior_metrics, gesture_metrics = None, None, None
+
                     patients[i].sessions.append(
                         Session(
                             self.session_date,
@@ -194,6 +198,9 @@ class Worker(QRunnable):
                             mutual_attention_rate,
                             joint_attention_span,
                             joint_attention_rate,
+                            movement_metrics,
+                            repetitive_behavior_metrics,
+                            gesture_metrics,
                         )
                     )
                     break

@@ -125,9 +125,9 @@ class OpenPoseParser:
         if session_id is None:
             session_id = directory.name
         
-        return self.load_session_data([str(f) for f in json_files], session_id)
+        return self.load_session_data_from_json([str(f) for f in json_files], session_id)
     
-    def load_session_data(self, json_files: List[str], 
+    def load_session_data_from_json(self, json_files: List[str],
                          session_id: str = None) -> pd.DataFrame:
         """Load and parse multiple JSON files into structured session data"""
         all_frames_data = []
@@ -159,6 +159,23 @@ class OpenPoseParser:
         
         print(f"Successfully processed {len(all_frames_data)} pose detections")
         return pd.DataFrame(all_frames_data)
+    
+    def load_session_data(self, openpose_frame_list: List[dict], session_id: str):
+        """Load a list of pose data into structured session data"""
+        all_frames_data = []
+        
+        for frame_number, openpose_frame in enumerate(openpose_frame_list):
+            people_poses = self.parse_frame(openpose_frame, frame_number)
+            
+            for person_pose in people_poses:
+                
+                # Convert to flat dictionary for DataFrame
+                row_data = self._person_pose_to_dict(person_pose, session_id)
+                all_frames_data.append(row_data)
+                
+        print(f"Successfully processed {len(all_frames_data)} pose detections")
+        return pd.DataFrame(all_frames_data)
+        
     
     def _extract_frame_number(self, filename: str, default: int) -> int:
         """Extract frame number from filename"""

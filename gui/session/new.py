@@ -2,13 +2,14 @@
 File containing classes for the window that allows for creating a new session.
 """
 
-from PyQt6.QtWidgets import QDialog, QDialogButtonBox, QVBoxLayout, QMessageBox
+from PyQt6.QtWidgets import QDialog, QDialogButtonBox, QVBoxLayout, QMessageBox, QPushButton, QLabel
 from PyQt6.QtWidgets import QDialogButtonBox as BBox
 from PyQt6.QtCore import QThreadPool
 
 from model.patient import Patient
 from gui.session.form import SessionFormLayout
 from gui.session.worker import Worker
+from gui.session.metric_selection import MetricSelectionDialog
 
 
 class NewSession(QDialog):
@@ -27,25 +28,32 @@ class NewSession(QDialog):
         self.work_finished_func = work_finished_callback
         self.progress_update_func = progress_update_callback
         self.error_occurred_func = error_occurred_callback
+        
+        # Store selected metrics from stage 1
+        self.selected_metrics = []
+        self.session_form = None
 
-        self.setWindowTitle('New Session')
+        # Start with metric selection (Stage 1)
+        self.show_metric_selection()
 
-        # Buttons in the dialog:
-        buttons = (
-            BBox.StandardButton.Save | BBox.StandardButton.Cancel
-        )
-        self.button_box = QDialogButtonBox(buttons)
-        self.button_box.accepted.connect(self.create_session)
-        self.button_box.rejected.connect(self.reject)
-
-        # The form in the dialog:
-        self.session_form = SessionFormLayout()
-
-        layout = QVBoxLayout()
-        layout.addLayout(self.session_form)
-        layout.addWidget(self.button_box)
-
-        self.setLayout(layout)
+    def show_metric_selection(self):
+        """Stage 1: Show metric selection dialog."""
+        metric_dialog = MetricSelectionDialog(self)
+        
+        if metric_dialog.exec() == QDialog.DialogCode.Accepted:
+            self.selected_metrics = metric_dialog.get_selected_metrics()
+            self.show_session_form()
+        else:
+            # User cancelled metric selection, close the dialog
+            self.reject()
+    
+    def show_session_form(self):
+        """Stage 2: Show the session form with fields based on selected metrics."""
+        self.setWindowTitle('New Session - Enter Recording Details')
+        
+        # Create the session form with selected metrics
+        self.session_form = SessionFormLayout(parent=self, selected_metrics=self.selected_metrics)
+        
 
     def create_session(self):
         # Custom function for saving the new patient into DB before exiting.
@@ -69,6 +77,7 @@ class NewSession(QDialog):
             self.session_form.get_diff_angle_file_path(),
             self.session_form.get_therapist_file_path(),
             self.session_form.use_alternate_algo(),
+            self.selected_metrics,
         )
         worker.signals.work_started.connect(self.work_started_func)
         worker.signals.work_finished.connect(self.work_finished_func)

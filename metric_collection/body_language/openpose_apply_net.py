@@ -1,18 +1,13 @@
 import os
 import json
-import cv2
+import cv2 as cv
 import numpy as np
 from pathlib import Path
 from typing import List, Dict, Union
 import logging
 
-# You'll need to install and import your OpenPose library
-# This example assumes you're using the python OpenPose bindings
-try:
-    import pyopenpose as op
-except ImportError:
-    print("OpenPose not installed. Please install OpenPose Python bindings.")
-    op = None
+import pyopenpose as op
+
 
 def setup_openpose_params(model_folder: str = None) -> Dict:
     """
@@ -25,11 +20,11 @@ def setup_openpose_params(model_folder: str = None) -> Dict:
     
     # Default model folder (adjust path as needed)
     if model_folder is None:
-        model_folder = "path/to/openpose/models"  # Update this path
+        model_folder = os.path.expanduser("~/openpose-with-caffe-for-MacM1/models")
     
     params["model_folder"] = model_folder
-    params["face"] = False  # Set to True if you want face keypoints
-    params["hand"] = False  # Set to True if you want hand keypoints
+    params["face"] = True
+    params["hand"] = True
     params["body"] = 1  # BODY_25 model
     params["number_people_max"] = -1  # No limit on number of people
     params["render_threshold"] = 0.05
@@ -155,7 +150,7 @@ def openpose_apply_net(input_path: str, model_folder: str = None) -> List[Dict]:
             logger.info(f"Processing image: {file_name}")
             
             # Read image
-            image = cv2.imread(file_name)
+            image = cv.imread(file_name)
             if image is None:
                 logger.warning(f"Could not read image: {file_name}")
                 continue
@@ -169,6 +164,7 @@ def openpose_apply_net(input_path: str, model_folder: str = None) -> List[Dict]:
             
             # Format output
             result = format_openpose_output(datum, file_name)
+            print(result)
             result["file_name"] = file_name  # Add file name to result
             results.append(result)
         
@@ -182,86 +178,3 @@ def openpose_apply_net(input_path: str, model_folder: str = None) -> List[Dict]:
         # Cleanup
         if 'opWrapper' in locals():
             opWrapper.stop()
-
-# Alternative implementation using OpenPose command line (if Python bindings not available)
-def openpose_apply_net_cli(input_path: str, openpose_dir: str = None) -> List[Dict]:
-    """
-    Alternative implementation using OpenPose command line interface
-    
-    @param input_path: path to the input file / directory
-    @param openpose_dir: path to OpenPose installation directory
-    @return: a list of openpose dict on the input, for all frames
-    """
-    import subprocess
-    import tempfile
-    
-    if openpose_dir is None:
-        openpose_dir = "path/to/openpose"  # Update this path
-    
-    # Setup logging
-    logging.basicConfig(level=logging.INFO)
-    logger = logging.getLogger(__name__)
-    
-    # Get input files
-    file_list = get_input_file_list(input_path)
-    if not file_list:
-        logger.warning(f"No input images found for {input_path}")
-        return []
-    
-    results = []
-    
-    with tempfile.TemporaryDirectory() as temp_dir:
-        for file_name in file_list:
-            logger.info(f"Processing image: {file_name}")
-            
-            # OpenPose command
-            cmd = [
-                os.path.join(openpose_dir, "bin", "OpenPoseDemo.exe"),
-                "--image_dir", os.path.dirname(file_name),
-                "--write_json", temp_dir,
-                "--display", "0",
-                "--render_pose", "0"
-            ]
-            
-            try:
-                # Run OpenPose
-                subprocess.run(cmd, check=True, capture_output=True)
-                
-                # Read JSON output
-                json_file = os.path.join(temp_dir, 
-                                       os.path.basename(file_name).split('.')[0] + "_keypoints.json")
-                
-                if os.path.exists(json_file):
-                    with open(json_file, 'r') as f:
-                        result = json.load(f)
-                        result["file_name"] = file_name
-                        results.append(result)
-                else:
-                    logger.warning(f"No JSON output found for {file_name}")
-                    
-            except subprocess.CalledProcessError as e:
-                logger.error(f"OpenPose failed for {file_name}: {e}")
-                continue
-    
-    return results
-
-# Example usage
-if __name__ == "__main__":
-    # Example usage
-    input_path = "path/to/your/images"
-    
-    # Using Python bindings (preferred)
-    try:
-        results = openpose_apply_net(input_path)
-        print(f"Processed {len(results)} images")
-        
-        # Print first result as example
-        if results:
-            print("First result:")
-            print(json.dumps(results[0], indent=2))
-            
-    except ImportError:
-        # Fallback to CLI version
-        print("Using CLI version...")
-        results = openpose_apply_net_cli(input_path)
-        print(f"Processed {len(results)} images")
