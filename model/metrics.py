@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 from datetime import datetime
 from typing import List, Optional
+import statistics
 
 @dataclass
 class BaseMetrics:
@@ -8,6 +9,36 @@ class BaseMetrics:
     session_id: str
     participant_id: str
     duration_seconds: float
+
+@dataclass
+class LanguageMetrics(BaseMetrics):
+    """Metrics related to language and speech patterns."""
+    language_complexity: int
+    response_latencies: List[int]
+    response_frequency: int
+    response_rate: float
+    response_duration: float
+    response_duration_per_hour: float
+
+    def get_mean_response_latency(self) -> Optional[float]:
+        """Calculate the mean response latency."""
+        if not self.response_latencies:
+            return None
+        return statistics.mean(self.response_latencies)
+
+    def get_median_response_latency(self) -> Optional[float]:
+        """Calculate the median response latency."""
+        if not self.response_latencies:
+            return None
+        return statistics.median(self.response_latencies)
+
+@dataclass
+class BehavioralMetrics(BaseMetrics):
+    """Metrics related to social and interactive behaviors."""
+    mutual_attention_span: float
+    mutual_attention_rate: float
+    joint_attention_span: float
+    joint_attention_rate: float
 
 @dataclass
 class MovementMetrics(BaseMetrics):
