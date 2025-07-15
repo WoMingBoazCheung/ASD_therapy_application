@@ -164,7 +164,6 @@ def openpose_apply_net(input_path: str, model_folder: str = None) -> List[Dict]:
             
             # Format output
             result = format_openpose_output(datum, file_name)
-            print(result)
             result["file_name"] = file_name  # Add file name to result
             results.append(result)
         

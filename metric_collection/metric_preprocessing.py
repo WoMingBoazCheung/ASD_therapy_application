@@ -59,8 +59,6 @@ def preprocess_video(file_path: str, selected_metrics: list, use_body_position: 
             gesture_metrics = find_gesture_metrics(session_df, person_id=1, session_id='session_id_placeholder')
 
             body_language_metrics = [movement_metrics, behavior_metrics, gesture_metrics]
-
-            print(body_language_metrics)
         else:
             body_language_metrics = []
 
@@ -70,4 +68,4 @@ def preprocess_video(file_path: str, selected_metrics: list, use_body_position: 
         else:
             v_meta, video_res = None, None
 
-    return v_meta, video_res, body_language_metrics
+    return v_meta, video_res, body_language_metrics, session_df

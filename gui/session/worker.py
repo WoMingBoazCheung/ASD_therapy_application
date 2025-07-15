@@ -12,6 +12,7 @@ from ffmpeg import FFmpeg
 from PyQt6.QtCore import QObject, pyqtSignal, QRunnable, pyqtSlot
 
 from metric_collection.metric_preprocessing import preprocess_video
+from model.metrics import BehavioralMetrics, LanguageMetrics
 from model.session import Session
 
 import metric_collection.language.preprocessing as langugae_preprocessing
@@ -131,7 +132,7 @@ class Worker(QRunnable):
             
             if 'eye_contact' in self.selected_metrics or 'body_language' in self.selected_metrics:
                 self.signals.progress_update.emit(50, 'Processing Video.')
-                v_meta, video_res, body_langugage_metrics = preprocess_video(
+                v_meta, video_res, body_langugage_metrics, session_df = preprocess_video(
                     self.file_path,
                     self.selected_metrics,
                     self.use_alt_algo,
@@ -139,7 +140,7 @@ class Worker(QRunnable):
 
             if 'eye_contact' in self.selected_metrics:
                 self.signals.progress_update.emit(80, 'Processing Second Video.')
-                v_meta_2, video_res_2, _ = preprocess_video(
+                v_meta_2, video_res_2, _, _ = preprocess_video(
                     self.file_path_2,
                     self.selected_metrics,
                     self.use_alt_algo,
@@ -161,46 +162,56 @@ class Worker(QRunnable):
                     session_duration = timedelta(seconds=v_meta['running_time_sec']) if v_meta else timedelta(0)
                     audio_data = audio_res if audio_res else {}
                     lang_metrics = [fn(audio_res) if audio_res else None for fn in L_METRICS]
-                    lang_complexity = lang_metrics[0] if lang_metrics[0] is not None else 0
-                    response_latencies = lang_metrics[1] if lang_metrics[1] is not None else []
-                    response_frequency = lang_metrics[2] if lang_metrics[2] is not None else 0
-                    response_rate = lang_metrics[3] if lang_metrics[3] is not None else 0.0
-                    response_duration = lang_metrics[4] if lang_metrics[4] is not None else 0.0
-                    response_duration_per_hour = lang_metrics[5] if lang_metrics[5] is not None else 0.0
 
                     behav_metrics = [
                         fn(v_meta, v_meta_2, video_res, video_res_2)
                         if v_meta and v_meta_2 and video_res and video_res_2 else None
                         for fn in B_METRICS
                     ]
-                    mutual_attention_span = behav_metrics[0] if behav_metrics[0] is not None else 0.0
-                    mutual_attention_rate = behav_metrics[1] if behav_metrics[1] is not None else 0.0
-                    joint_attention_span = behav_metrics[2] if behav_metrics[2] is not None else 0.0
-                    joint_attention_rate = behav_metrics[3] if behav_metrics[3] is not None else 0.0
+                    if any(metric is not None for metric in behav_metrics):
+                        behavioral_metrics = BehavioralMetrics(
+                            session_id=patient.uuid,
+                            participant_id=patient.uuid,  # Assuming patient is the participant
+                            duration_seconds=session_duration.total_seconds(),
+                            mutual_attention_span=behav_metrics[0] if behav_metrics[0] is not None else 0.0,
+                            mutual_attention_rate=behav_metrics[1] if behav_metrics[1] is not None else 0.0,
+                            joint_attention_span=behav_metrics[2] if behav_metrics[2] is not None else 0.0,
+                            joint_attention_rate=behav_metrics[3] if behav_metrics[3] is not None else 0.0,
+                        )
+                    else:
+                        behavioral_metrics = None
+
+                    if audio_res:
+                        lang_metrics = LanguageMetrics(
+                            session_id=patient.uuid,
+                            participant_id=patient.uuid,
+                            duration_seconds=session_duration.total_seconds(),
+                            language_complexity=lmetrics.m_language_complexity(audio_res),
+                            response_latencies=lmetrics.m_response_latencies(audio_res),
+                            response_frequency=lmetrics.m_response_frequency(audio_res),
+                            response_rate=lmetrics.m_response_rate(audio_res),
+                            response_duration=lmetrics.m_response_duration(audio_res),
+                            response_duration_per_hour=lmetrics.m_response_duration_per_hour(audio_res)
+                        )
+                    else:
+                        lang_metrics = None
 
                     if body_langugage_metrics:
                         movement_metrics, repetitive_behavior_metrics, gesture_metrics = body_langugage_metrics
                     else:
                         movement_metrics, repetitive_behavior_metrics, gesture_metrics = None, None, None
-
+                    print(session_df)
                     patients[i].sessions.append(
                         Session(
-                            self.session_date,
-                            session_duration,
-                            audio_data,
-                            lang_complexity,
-                            response_latencies,
-                            response_frequency,
-                            response_rate,
-                            response_duration,
-                            response_duration_per_hour,
-                            mutual_attention_span,
-                            mutual_attention_rate,
-                            joint_attention_span,
-                            joint_attention_rate,
-                            movement_metrics,
-                            repetitive_behavior_metrics,
-                            gesture_metrics,
+                            session_date=self.session_date,
+                            duration=session_duration,
+                            session_df=session_df,
+                            audio_preprocessing_data=audio_data,
+                            language_metrics=lang_metrics,
+                            behavioral_metrics=behavioral_metrics,
+                            movement_metrics=movement_metrics,
+                            repetitive_behavior_metrics=repetitive_behavior_metrics,
+                            gesture_metrics=gesture_metrics,
                         )
                     )
                     break

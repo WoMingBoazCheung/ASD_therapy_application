@@ -75,6 +75,10 @@ class PatientOverview(QWidget):
         self.edit_patient_button = QPushButton('Edit Patient Details')
         self.edit_patient_button.clicked.connect(self.edit_patient_clicked)
 
+        # Button to delete the patient:
+        self.delete_patient_button = QPushButton('Delete Patient')
+        self.delete_patient_button.clicked.connect(self.delete_patient_clicked)
+
         # External callback FUNCTION passed in later, to update sidebar and
         # to redisplay patient data (or return to no patient selected status):
         self.refresh_patient_sidebar_callback = None  # injected later
@@ -121,6 +125,7 @@ class PatientOverview(QWidget):
 
         button_layout = QHBoxLayout()
         button_layout.addWidget(self.edit_patient_button)
+        button_layout.addWidget(self.delete_patient_button)
         button_layout.addWidget(self.new_session_button)
         layout.addLayout(button_layout)
 
@@ -171,6 +176,30 @@ class PatientOverview(QWidget):
             self.refresh_patient_sidebar_callback(self.patient)
         else:
             pass  # canceled, no action
+
+    def delete_patient_clicked(self):
+        """
+        Callback upon clicking the delete patient button. Creates a confirmation
+        dialog and deletes the patient if confirmed.
+        """
+        if not self.patient:
+            return
+
+        reply = QMessageBox.question(
+            self,
+            'Delete Patient',
+            f'Are you sure you want to delete "{self.patient.alias}"?\nThis action cannot be undone.',
+            QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
+            QMessageBox.StandardButton.No
+        )
+
+        if reply == QMessageBox.StandardButton.Yes:
+            import shelve
+            with shelve.open('database') as db:
+                patients = db['patients']
+                patients = [p for p in patients if p.uuid != self.patient.uuid]
+                db['patients'] = patients
+            self.refresh_patient_sidebar_callback(None)  # Go back to initial screen
 
     def new_session_clicked(self):
         """

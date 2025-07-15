@@ -101,13 +101,20 @@ class Sidebar(QGroupBox):
         self.patients = self._load_patients()
         self._refresh_patient_list()
 
-        uuid = patient.uuid
-        for patient in self.patients:
-            if patient.uuid == uuid:
-                self.select_callback(patient)  # reselect patient
-                return
+        if patient:
+            uuid = patient.uuid
+            for p in self.patients:
+                if p.uuid == uuid:
+                    # Find the corresponding QListWidgetItem and set it as current
+                    for i in range(self.patient_list.count()):
+                        item = self.patient_list.item(i)
+                        if item.patient.uuid == uuid:
+                            self.patient_list.setCurrentItem(item)
+                            break
+                    self.select_callback(p)  # reselect patient
+                    return
 
-        self.select_callback(None)  # patient deleted, revert to init screen
+        self.select_callback(None)  # patient deleted or not found, revert to init screen
 
     def patient_changed(self):
         """
