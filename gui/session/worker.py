@@ -12,7 +12,7 @@ from ffmpeg import FFmpeg
 from PyQt6.QtCore import QObject, pyqtSignal, QRunnable, pyqtSlot
 
 from metric_collection.metric_preprocessing import preprocess_video
-from model.metrics import LanguageMetrics
+from model.metrics import BehavioralMetrics, LanguageMetrics
 from model.session import Session
 
 import metric_collection.language.preprocessing as langugae_preprocessing
@@ -132,7 +132,7 @@ class Worker(QRunnable):
             
             if 'eye_contact' in self.selected_metrics or 'body_language' in self.selected_metrics:
                 self.signals.progress_update.emit(50, 'Processing Video.')
-                v_meta, video_res, body_langugage_metrics = preprocess_video(
+                v_meta, video_res, body_langugage_metrics, session_df = preprocess_video(
                     self.file_path,
                     self.selected_metrics,
                     self.use_alt_algo,
@@ -140,7 +140,7 @@ class Worker(QRunnable):
 
             if 'eye_contact' in self.selected_metrics:
                 self.signals.progress_update.emit(80, 'Processing Second Video.')
-                v_meta_2, video_res_2, _ = preprocess_video(
+                v_meta_2, video_res_2, _, _ = preprocess_video(
                     self.file_path_2,
                     self.selected_metrics,
                     self.use_alt_algo,
@@ -200,11 +200,12 @@ class Worker(QRunnable):
                         movement_metrics, repetitive_behavior_metrics, gesture_metrics = body_langugage_metrics
                     else:
                         movement_metrics, repetitive_behavior_metrics, gesture_metrics = None, None, None
-
+                    print(session_df)
                     patients[i].sessions.append(
                         Session(
                             session_date=self.session_date,
                             duration=session_duration,
+                            session_df=session_df,
                             audio_preprocessing_data=audio_data,
                             language_metrics=lang_metrics,
                             behavioral_metrics=behavioral_metrics,

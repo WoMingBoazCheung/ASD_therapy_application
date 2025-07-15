@@ -68,4 +68,4 @@ def preprocess_video(file_path: str, selected_metrics: list, use_body_position: 
         else:
             v_meta, video_res = None, None
 
-    return v_meta, video_res, body_language_metrics
+    return v_meta, video_res, body_language_metrics, session_df

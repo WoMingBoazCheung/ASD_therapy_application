@@ -9,6 +9,7 @@ from PyQt6.QtCore import Qt
 from model.patient import Patient
 from model.session import Session
 from gui.session.graph import AudioTimelineFigure
+from gui.renderer.pose_renderder import PoseRenderer
 
 L_ALIGNMENT_FLAG = Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter
 
@@ -277,5 +278,10 @@ class SessionViewWindow(QWidget):
 
         if self.session.language_metrics:
             layout.addWidget(verbal_timeline_graph, row, 0, 1, 2)
+
+        if self.session.session_df is not None:
+            pose_renderer = PoseRenderer(self.session.session_df)
+            layout.addWidget(pose_renderer, row, 0, 1, 2)
+            row += 1
 
         self.setLayout(layout)

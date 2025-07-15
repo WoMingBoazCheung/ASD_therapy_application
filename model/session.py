@@ -5,9 +5,10 @@ File containing the dataclass for recording a therapy session.
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 from typing import Optional
+import pandas as pd
 
 from metric_collection.language.preprocessing import PResults
-from model.metrics import GestureMetrics, LanguageMetrics, MovementMetrics, RepetitiveBehaviorMetrics
+from model.metrics import BehavioralMetrics, GestureMetrics, LanguageMetrics, MovementMetrics, RepetitiveBehaviorMetrics
 
 @dataclass
 class Session:
@@ -18,9 +19,10 @@ class Session:
     # Metadata:
     session_date: date
     duration: timedelta
+    session_df: Optional[pd.DataFrame] = field(default=None)
 
     # Audio Preprocessing Raw Data: (needed for visualization)
-    audio_preprocessing_data: PResults
+    audio_preprocessing_data: Optional[PResults] = field(default=None)
 
     # Language Metrics:
     language_metrics: Optional[LanguageMetrics] = field(default=None)
