@@ -3,9 +3,13 @@ import os
 import shelve
 from datetime import datetime
 import pandas as pd
+import statistics
 
 from metric_collection.body_language.find_patient import patient_finder
 from model.session import Session
+from model.metrics import (
+    MovementMetrics, RepetitiveBehaviorMetrics, GestureMetrics, LanguageMetrics, BehavioralMetrics
+)
 
 from metric_collection.body_language.openpose_parser import OpenPoseParser
 from metric_collection.body_language.movement_metrics_processer import find_movement_metrics
@@ -26,7 +30,6 @@ def create_sessions_from_directory(patient_uuid: str, directory_paths: list[str]
         session_df = parser.load_session_from_directory(directory_path, session_id=session_id)
         if not session_df.empty:
             person_id = patient_finder(session_df)
-            print(person_id)
 
             movement_metrics = find_movement_metrics(session_df, person_id, session_id)
             repetitive_behavior_metrics = find_repetitive_behavior_metrics(session_df, person_id, session_id)
@@ -53,3 +56,109 @@ def create_sessions_from_directory(patient_uuid: str, directory_paths: list[str]
                         patients[i].sessions.append(new_session)
                         break
                 db['patients'] = patients
+
+from datetime import date, timedelta
+
+def _flatten_object_recursively(obj, prefix='') -> dict:
+    """Recursively flattens any object with a __dict__ attribute."""
+    flat_data = {}
+
+    # If the object is not something we can inspect, return empty
+    if not hasattr(obj, '__dict__'):
+        return flat_data
+
+    # Iterate over all attributes of the object
+    for key, value in obj.__dict__.items():
+        # Skip attributes that we don't want to export, like the raw DataFrame
+        if key in ['session_df', 'audio_preprocessing_data']:
+            continue
+
+        new_key = f'{prefix}_{key}' if prefix else key
+
+        if value is None:
+            continue
+        elif isinstance(value, (int, float, str, bool)):
+            flat_data[new_key] = value
+        elif isinstance(value, (date, timedelta)):
+            flat_data[new_key] = str(value) # Convert date/timedelta to string
+        elif isinstance(value, list):
+            flat_data[f'{new_key}_count'] = len(value)
+        elif isinstance(value, dict):
+            for sub_key, sub_value in value.items():
+                flat_data[f'{new_key}_{sub_key}'] = sub_value
+        # This is the recursive step for nested objects
+        elif hasattr(value, '__dict__'):
+            flat_data.update(_flatten_object_recursively(value, prefix=new_key))
+
+    return flat_data
+
+def create_csv_from_directory_of_sessions(root_directory_path: str, output_csv_path: str):
+    """
+    Processes a directory of session directories and generates a single CSV file
+    containing the metrics for each session.
+
+    Args:
+        root_directory_path (str): The path to the root directory containing session folders.
+        output_csv_path (str): The path to save the output CSV file.
+    """
+    parser = OpenPoseParser(min_confidence=0.3)
+    all_session_rows = []
+
+    for session_dir_name in os.listdir(root_directory_path):
+        session_dir_path = os.path.join(root_directory_path, session_dir_name)
+        if not os.path.isdir(session_dir_path):
+            continue
+
+        print(f"Processing session: {session_dir_name}...")
+        session_id = session_dir_name
+        try:
+            session_df = parser.load_session_from_directory(session_dir_path, session_id=session_id)
+            if session_df.empty:
+                print(f"  Skipping empty session: {session_dir_name}")
+                continue
+
+            patient_id = patient_finder(session_df)
+            if patient_id == -1:
+                print(f"  Could not identify patient in session: {session_dir_name}")
+                continue
+
+            # --- Calculate all available metrics and create a Session object ---
+            movement_metrics = find_movement_metrics(session_df, patient_id, session_id)
+            repetitive_behavior_metrics = find_repetitive_behavior_metrics(session_df, patient_id, session_id)
+            gesture_metrics = find_gesture_metrics(session_df, patient_id, session_id)
+
+            session_obj = Session(
+                session_date=datetime.now().date(),  # Using current date as placeholder
+                duration=pd.to_timedelta(session_df['timestamp'].max(), unit='s'),
+                session_df=session_df,
+                movement_metrics=movement_metrics,
+                repetitive_behavior_metrics=repetitive_behavior_metrics,
+                gesture_metrics=gesture_metrics,
+                language_metrics=None,
+                behavioral_metrics=None,
+                audio_preprocessing_data=None,
+            )
+
+            # --- Flatten the entire session object for the CSV row ---
+            session_row = _flatten_object_recursively(session_obj)
+            # Manually add session_id and patient_id to the front
+            session_row['session_id'] = session_id
+            session_row['patient_id'] = patient_id
+            all_session_rows.append(session_row)
+            print(f"  Successfully processed session: {session_dir_name}")
+
+        except Exception as e:
+            print(f"  Error processing session {session_dir_name}: {e}")
+            continue
+
+    if not all_session_rows:
+        print("No sessions were processed successfully. CSV not created.")
+        return
+
+    # Create DataFrame and save to CSV
+    metrics_df = pd.DataFrame.from_records(all_session_rows)
+    # Reorder columns to have session_id and patient_id first
+    cols = ['session_id', 'patient_id'] + [col for col in metrics_df.columns if col not in ['session_id', 'patient_id']]
+    metrics_df = metrics_df[cols]
+    metrics_df.to_csv(output_csv_path, index=False)
+    print(f"Successfully created metrics CSV at: {output_csv_path}")
