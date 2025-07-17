@@ -4,6 +4,7 @@ import shelve
 from datetime import datetime
 import pandas as pd
 
+from metric_collection.body_language.find_patient import patient_finder
 from model.session import Session
 
 from metric_collection.body_language.openpose_parser import OpenPoseParser
@@ -11,7 +12,7 @@ from metric_collection.body_language.movement_metrics_processer import find_move
 from metric_collection.body_language.repetitive_metrics_processor import find_repetitive_behavior_metrics
 from metric_collection.body_language.gesture_metrics_processor import find_gesture_metrics
 
-def load_sessions_from_directory(patient_uuid: str, directory_paths: list[str]):
+def create_sessions_from_directory(patient_uuid: str, directory_paths: list[str]):
     """
     Loads all session JSON files from a list of directories and adds them to the database.
 
@@ -24,8 +25,8 @@ def load_sessions_from_directory(patient_uuid: str, directory_paths: list[str]):
         session_id = os.path.basename(directory_path)
         session_df = parser.load_session_from_directory(directory_path, session_id=session_id)
         if not session_df.empty:
-            # Assuming person_id 1 is the patient
-            person_id = 1
+            person_id = patient_finder(session_df)
+            print(person_id)
 
             movement_metrics = find_movement_metrics(session_df, person_id, session_id)
             repetitive_behavior_metrics = find_repetitive_behavior_metrics(session_df, person_id, session_id)

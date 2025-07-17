@@ -4,6 +4,7 @@ import json
 from ffmpeg import FFmpeg
 
 from metric_collection.behavior.processing import behavior_processing
+from metric_collection.body_language.find_patient import patient_finder
 from metric_collection.body_language.gesture_metrics_processor import find_gesture_metrics
 from metric_collection.body_language.movement_metrics_processer import find_movement_metrics
 from metric_collection.body_language.openpose_apply_net import openpose_apply_net
@@ -12,7 +13,7 @@ from metric_collection.body_language.openpose_parser import OpenPoseParser
 from metric_collection.body_language.repetitive_metrics_processor import find_repetitive_behavior_metrics
 
 
-def preprocess_video(file_path: str, selected_metrics: list, use_body_position: bool):
+def preprocess_video(session_id: str, file_path: str, selected_metrics: list, use_body_position: bool):
     """
     Preprocesses a given video into gaze direction data (& more) for
     metric extrapolation.
@@ -52,11 +53,13 @@ def preprocess_video(file_path: str, selected_metrics: list, use_body_position: 
             print('starting openpose apply net')
             openpose_frame_list = openpose_apply_net(tempdir_name)
             parser = OpenPoseParser(min_confidence=0.3)
-            session_df = parser.load_session_data(openpose_frame_list, 'session_id_placeholder')
+            session_df = parser.load_session_data(openpose_frame_list, session_id)
 
-            movement_metrics = find_movement_metrics(session_df, person_id=1, session_id='session_id_placeholder')
-            behavior_metrics = find_repetitive_behavior_metrics(session_df, person_id=1, session_id='session_id_placeholder')
-            gesture_metrics = find_gesture_metrics(session_df, person_id=1, session_id='session_id_placeholder')
+            person_id = patient_finder(session_df)
+
+            movement_metrics = find_movement_metrics(session_df, person_id, session_id)
+            behavior_metrics = find_repetitive_behavior_metrics(session_df, person_id, session_id)
+            gesture_metrics = find_gesture_metrics(session_df, person_id, session_id)
 
             body_language_metrics = [movement_metrics, behavior_metrics, gesture_metrics]
         else:

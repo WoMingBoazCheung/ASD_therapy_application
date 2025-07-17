@@ -5,6 +5,7 @@ and its relevant signals to emit upon certain checkpoints.
 
 import shelve
 import tempfile
+import uuid
 from datetime import date, timedelta
 from pathlib import Path
 from ffmpeg import FFmpeg
@@ -80,6 +81,7 @@ class Worker(QRunnable):
         self.therapist_input_path = therapist_input_path
         self.use_alt_algo = use_alt_algo
         self.selected_metrics = selected_metrics
+        self.session_id = str(uuid.uuid4())
 
         self.signals = WorkerSignals()
 
@@ -131,8 +133,10 @@ class Worker(QRunnable):
                 self.signals.progress_update.emit(20, 'Skipping Audio Processing.')
             
             if 'eye_contact' in self.selected_metrics or 'body_language' in self.selected_metrics:
+
                 self.signals.progress_update.emit(50, 'Processing Video.')
                 v_meta, video_res, body_langugage_metrics, session_df = preprocess_video(
+                    self.session_id,
                     self.file_path,
                     self.selected_metrics,
                     self.use_alt_algo,
@@ -141,6 +145,7 @@ class Worker(QRunnable):
             if 'eye_contact' in self.selected_metrics:
                 self.signals.progress_update.emit(80, 'Processing Second Video.')
                 v_meta_2, video_res_2, _, _ = preprocess_video(
+                    self.session_id,
                     self.file_path_2,
                     self.selected_metrics,
                     self.use_alt_algo,
