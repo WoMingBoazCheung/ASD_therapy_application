@@ -40,6 +40,7 @@ class PoseDrawingWidget(QWidget):
 
         self.person_ids = df["person_id"].unique()
         self.color_map = generate_color_map(self.person_ids)
+        print("Color map for patient IDs:", {pid: self.color_map[pid].name() for pid in self.person_ids})
 
         self.frames, self.data_width, self.data_height = self.prepare_frames(df)
         self.frame_index = 0
