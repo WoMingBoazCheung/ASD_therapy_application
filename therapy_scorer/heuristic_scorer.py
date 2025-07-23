@@ -2,6 +2,7 @@ import numpy as np
 from typing import Dict, Tuple
 
 from model.pose_metrics import PoseMetrics
+import therapy_scorer.constants as constants
 
 class ASDHeuristicScorer:
     """
@@ -21,18 +22,8 @@ class ASDHeuristicScorer:
         self.age_factor = self._calculate_age_factor()
         
         # Research-based thresholds and weights
-        self.movement_weights = {
-            'velocity': 0.3,
-            'acceleration': 0.3,
-            'smoothness': 0.4
-        }
-        
-        self.behavior_weights = {
-            'movement': 0.25,
-            'repetitive': 0.30,
-            'interactive': 0.25,
-            'gestures': 0.20
-        }
+        self.movement_weights = constants.MOVEMENT_WEIGHTS
+        self.behavior_weights = constants.BEHAVIOR_WEIGHTS
         
     def _calculate_age_factor(self) -> float:
         """Calculate age normalization factor based on typical motor development"""
@@ -41,11 +32,10 @@ class ASDHeuristicScorer:
         
         # Normalize based on typical motor development curve (simplified model)
         # Younger children naturally have less smooth movements
-        baseline_age = 60  # 5 years as baseline
         if self.age_months < 36:  # Under 3 years
-            return 0.7  # Lower expectations for smoothness
+            return constants.AGE_NORMALIZATION_FACTORS["under_3_years"]
         elif self.age_months < 60:  # 3-5 years
-            return 0.8 + (self.age_months - 36) / 120  # Gradual increase
+            return constants.AGE_NORMALIZATION_FACTORS["3_to_5_years_base"] + (self.age_months - 36) / constants.AGE_NORMALIZATION_FACTORS["3_to_5_years_factor"]  # Gradual increase
         else:  # 5+ years
             return 1.0
             
@@ -60,20 +50,19 @@ class ASDHeuristicScorer:
         
         # Joint Angular Velocity Scoring (Cook et al. - higher velocity in autism)
         velocity_mean = np.mean(metrics.joint_angular_velocity)
-        velocity_std = np.std(metrics.joint_angular_velocity)
         # Normalize to 0-1 scale, higher values indicate more ASD-like patterns
-        velocity_score = min(1.0, velocity_mean / 180.0)  # 180 deg/s as upper threshold
+        velocity_score = min(1.0, velocity_mean / constants.VELOCITY_UPPER_THRESHOLD)
         scores['velocity'] = velocity_score
         
         # Joint Angular Acceleration Scoring (Cook et al. - higher acceleration in autism)
         accel_mean = np.mean(np.abs(metrics.joint_angular_acceleration))
-        accel_score = min(1.0, accel_mean / 360.0)  # 360 deg/s^2 as upper threshold
+        accel_score = min(1.0, accel_mean / constants.ACCELERATION_UPPER_THRESHOLD)
         scores['acceleration'] = accel_score
         
         # Movement Smoothness Scoring (Miller et al. - higher jerk in autism)
         jerk_mean = np.mean(metrics.movement_jerk)
         # Log dimensionless jerk typically ranges from -6 to 0, higher values = less smooth
-        jerk_normalized = (jerk_mean + 6) / 6  # Normalize to 0-1
+        jerk_normalized = (jerk_mean + constants.JERK_NORMALIZATION_ADDEND) / constants.JERK_NORMALIZATION_DIVISOR
         smoothness_score = max(0, min(1.0, jerk_normalized))
         scores['smoothness'] = smoothness_score
         
@@ -100,13 +89,13 @@ class ASDHeuristicScorer:
         # Stimming Pattern Count (frequency per minute)
         stimming_rate = metrics.stimming_pattern_count / session_minutes
         # Typical threshold: >2 repetitive patterns per minute may indicate ASD
-        stimming_count_score = min(1.0, stimming_rate / 5.0)  # Cap at 5 per minute
+        stimming_count_score = min(1.0, stimming_rate / constants.STIMMING_RATE_THRESHOLD)
         scores['stimming_count'] = stimming_count_score
         
         # Stimming Duration (percentage of session time)
         stimming_percentage = metrics.stimming_duration / metrics.session_duration
         # >20% of session time in repetitive behaviors is concerning
-        stimming_duration_score = min(1.0, stimming_percentage / 0.3)  # Cap at 30%
+        stimming_duration_score = min(1.0, stimming_percentage / constants.STIMMING_DURATION_THRESHOLD)
         scores['stimming_duration'] = stimming_duration_score
         
         # Inter-movement Interval Regularity
@@ -114,7 +103,7 @@ class ASDHeuristicScorer:
             # Higher regularity (lower coefficient of variation) indicates stereotyped behavior
             interval_cv = np.std(metrics.inter_movement_intervals) / np.mean(metrics.inter_movement_intervals)
             # Lower CV = more regular = higher ASD indication
-            regularity_score = max(0, 1.0 - (interval_cv / 2.0))  # Inverse relationship
+            regularity_score = max(0, 1.0 - (interval_cv / constants.REGULARITY_SCORE_DIVISOR))
         else:
             regularity_score = 0.0
         scores['regularity'] = regularity_score
@@ -138,27 +127,27 @@ class ASDHeuristicScorer:
             # Higher withdrawal ratio indicates social avoidance
             approach_withdraw_score = withdrawal_ratio
         else:
-            approach_withdraw_score = 0.5  # Neutral if no events
+            approach_withdraw_score = constants.APPROACH_WITHDRAW_NEUTRAL_SCORE
         scores['approach_withdraw'] = approach_withdraw_score
         
         # Personal Space Violations
         space_violation_percentage = metrics.personal_space_violations / metrics.session_duration
         # Unusual proximity patterns (either too much or too little) may indicate ASD
-        if space_violation_percentage < 0.05:  # Very little proximity
-            space_score = 0.7  # Moderate ASD indication
-        elif space_violation_percentage > 0.4:  # Excessive proximity
-            space_score = 0.8  # Higher ASD indication
+        if space_violation_percentage < constants.PERSONAL_SPACE_LITTLE_PROXIMITY_THRESHOLD:
+            space_score = constants.PERSONAL_SPACE_LITTLE_PROXIMITY_SCORE
+        elif space_violation_percentage > constants.PERSONAL_SPACE_EXCESSIVE_PROXIMITY_THRESHOLD:
+            space_score = constants.PERSONAL_SPACE_EXCESSIVE_PROXIMITY_SCORE
         else:
-            space_score = 0.2  # Typical proximity
+            space_score = constants.PERSONAL_SPACE_TYPICAL_PROXIMITY_SCORE
         scores['personal_space'] = space_score
         
         # Turn-taking Response Times
         if len(metrics.turn_taking_response_times) > 0:
             mean_response_time = np.mean(metrics.turn_taking_response_times)
             # Longer response times may indicate processing differences
-            response_score = min(1.0, mean_response_time / 5.0)  # 5 seconds as threshold
+            response_score = min(1.0, mean_response_time / constants.TURN_TAKING_RESPONSE_TIME_THRESHOLD)
         else:
-            response_score = 0.5  # Neutral if no data
+            response_score = constants.TURN_TAKING_NEUTRAL_SCORE
         scores['turn_taking'] = response_score
         
         # Overall interactive behavior score
@@ -176,26 +165,26 @@ class ASDHeuristicScorer:
         # Pointing Behavior (Wang et al. - reduced pointing in autism)
         pointing_rate = metrics.pointing_events / session_minutes
         # Typical children point frequently, reduced pointing indicates ASD
-        pointing_score = max(0, 1.0 - (pointing_rate / 3.0))  # Inverse: less pointing = higher score
+        pointing_score = max(0, 1.0 - (pointing_rate / constants.POINTING_RATE_THRESHOLD))
         scores['pointing'] = pointing_score
         
         # Wave Detection (social gestures)
         wave_rate = metrics.wave_count / session_minutes
         # Reduced social gestures in autism
-        wave_score = max(0, 1.0 - (wave_rate / 2.0))  # Inverse relationship
+        wave_score = max(0, 1.0 - (wave_rate / constants.WAVE_RATE_THRESHOLD))
         scores['waving'] = wave_score
         
         # Non-verbal Communication (head nods/shakes)
         total_head_gestures = metrics.head_nod_count + metrics.head_shake_count
         head_gesture_rate = total_head_gestures / session_minutes
         # Reduced non-verbal communication in autism
-        head_gesture_score = max(0, 1.0 - (head_gesture_rate / 4.0))  # Inverse relationship
+        head_gesture_score = max(0, 1.0 - (head_gesture_rate / constants.HEAD_GESTURE_RATE_THRESHOLD))
         scores['head_gestures'] = head_gesture_score
         
         # Attention-seeking (hand raises)
         hand_raise_rate = metrics.hand_raise_events / session_minutes
         # May be reduced in autism due to social communication differences
-        hand_raise_score = max(0, 1.0 - (hand_raise_rate / 1.5))  # Inverse relationship
+        hand_raise_score = max(0, 1.0 - (hand_raise_rate / constants.HAND_RAISE_RATE_THRESHOLD))
         scores['hand_raises'] = hand_raise_score
         
         # Overall gesture score
