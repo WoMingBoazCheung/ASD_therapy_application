@@ -2,8 +2,10 @@ import numpy as np
 from dataclasses import dataclass
 
 @dataclass
-class PoseMetrics:
+class SessionPoseMetrics:
     """Data structure to hold pose estimation metrics for a session"""
+    session_duration: float
+
     # Movement metrics
     joint_angular_velocity: np.ndarray  # degrees/second for each joint
     joint_angular_acceleration: np.ndarray  # degrees/second^2 for each joint
