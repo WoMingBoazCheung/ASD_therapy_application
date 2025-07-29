@@ -136,9 +136,7 @@ def create_csv_from_directory_of_sessions(root_directory_path: str, output_csv_p
 
             # --- Flatten the entire session object for the CSV row ---
             session_row = _flatten_object_recursively(session_obj)
-            # Manually add session_id and patient_id to the front
             session_row['session_id'] = session_id
-            session_row['patient_id'] = patient_id
             all_session_rows.append(session_row)
             print(f"  Successfully processed session: {session_dir_name}")
 
@@ -152,8 +150,6 @@ def create_csv_from_directory_of_sessions(root_directory_path: str, output_csv_p
 
     # Create DataFrame and save to CSV
     metrics_df = pd.DataFrame.from_records(all_session_rows)
-    # Reorder columns to have session_id and patient_id first
-    cols = ['session_id', 'patient_id'] + [col for col in metrics_df.columns if col not in ['session_id', 'patient_id']]
-    metrics_df = metrics_df[cols]
+
     metrics_df.to_csv(output_csv_path, index=False)
     print(f"Successfully created metrics CSV at: {output_csv_path}")
