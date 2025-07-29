@@ -1,9 +1,12 @@
+import joblib
 import numpy as np
+from sklearn.discriminant_analysis import StandardScaler
 import torch
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from torch.utils.data import TensorDataset, DataLoader
 
+from therapy_scorer.constants import TRAINING_SET_PATH
 from therapy_scorer.heuristic.score_generator import heuristic_label_to_session_CSV
 from therapy_scorer.ml_models.base_model import BaseScoringModel
 
@@ -12,21 +15,21 @@ BATCH_SIZE = 32
 EPOCHS = 50
 LR = 1e-3
 
-training_set_path = "/Users/boazcheung/asd_therapy_project/csv_output/test.csv"
 
-# Load data
-df = pd.read_csv(training_set_path)
+df = pd.read_csv(TRAINING_SET_PATH)
 
-# Select only numeric columns
 numeric_df = df.select_dtypes(include=np.number)
 
 X = numeric_df.values
-y = np.array(heuristic_label_to_session_CSV(training_set_path), dtype=np.float32)
+y = np.array(heuristic_label_to_session_CSV(TRAINING_SET_PATH), dtype=np.float32)
 
-# Split data
+scaler = StandardScaler()
+X = scaler.fit_transform(X)
+
+joblib.dump(scaler, "saved_models/base_model_scaler.pkl")
+
 X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.2, random_state=42)
 
-# Prepare tensors
 train_dataset = TensorDataset(torch.tensor(X_train, dtype=torch.float32),
                                torch.tensor(y_train, dtype=torch.float32))
 val_dataset = TensorDataset(torch.tensor(X_val, dtype=torch.float32),
@@ -51,12 +54,10 @@ for epoch in range(EPOCHS):
         optimizer.step()
         total_loss += loss.item()
 
-    # Validation
     model.eval()
     with torch.no_grad():
         val_loss = sum(loss_fn(model(xb), yb).item() for xb, yb in val_loader)
 
     print(f"Epoch {epoch+1}: Train Loss = {total_loss:.4f}, Val Loss = {val_loss:.4f}")
 
-# Save model
 torch.save(model.state_dict(), "saved_models/base_model.pt")

@@ -1,15 +1,10 @@
-import json
 import os
 import shelve
 from datetime import datetime
 import pandas as pd
-import statistics
 
 from metric_collection.body_language.find_patient import patient_finder
 from model.session import Session
-from model.metrics import (
-    MovementMetrics, RepetitiveBehaviorMetrics, GestureMetrics, LanguageMetrics, BehavioralMetrics
-)
 
 from metric_collection.body_language.openpose_parser import OpenPoseParser
 from metric_collection.body_language.movement_metrics_processer import find_movement_metrics
