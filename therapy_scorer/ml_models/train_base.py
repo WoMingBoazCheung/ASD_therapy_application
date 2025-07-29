@@ -16,8 +16,12 @@ training_set_path = "/Users/boazcheung/asd_therapy_project/csv_output/test.csv"
 
 # Load data
 df = pd.read_csv(training_set_path)
-X = df.values
-y = np.array(heuristic_label_to_session_CSV(training_set_path))
+
+# Select only numeric columns
+numeric_df = df.select_dtypes(include=np.number)
+
+X = numeric_df.values
+y = np.array(heuristic_label_to_session_CSV(training_set_path), dtype=np.float32)
 
 # Split data
 X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.2, random_state=42)
@@ -55,4 +59,4 @@ for epoch in range(EPOCHS):
     print(f"Epoch {epoch+1}: Train Loss = {total_loss:.4f}, Val Loss = {val_loss:.4f}")
 
 # Save model
-torch.save(model.state_dict(), "base_model.pt")
+torch.save(model.state_dict(), "saved_models/base_model.pt")

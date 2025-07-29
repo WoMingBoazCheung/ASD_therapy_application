@@ -1,6 +1,4 @@
-import torch
 import torch.nn as nn
-import torch.nn.functional as F
 
 class BaseScoringModel(nn.Module):
     def __init__(self, input_dim: int, hidden_dim: int = 64):
