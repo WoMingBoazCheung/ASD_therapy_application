@@ -10,6 +10,7 @@ class SessionComparison(models.Model):
 
 class Session(models.Model):
     name = models.CharField(max_length=255, unique=True)
+    data = models.JSONField(null=True) # Add this field
 
     def __str__(self):
         return self.name

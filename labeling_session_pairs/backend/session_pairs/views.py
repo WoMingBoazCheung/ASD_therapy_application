@@ -2,7 +2,6 @@ from django.http import JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_POST, require_GET
 import json
-import random
 from .models import SessionComparison, Session
 
 @csrf_exempt
@@ -33,16 +32,27 @@ def add_comparison(request):
 @require_GET
 def get_session_pair(request):
     try:
-        session_names = list(Session.objects.values_list('name', flat=True))
-        
-        if len(session_names) < 2:
+        # Get two random sessions from the database
+        random_sessions = Session.objects.order_by('?').values('name', 'data')[:2]
+
+        if len(random_sessions) < 2:
             return JsonResponse({
                 'error': 'Not enough sessions in the database to form a pair. Run the populate_sessions command.'
             }, status=500)
 
-        session_1, session_2 = random.sample(session_names, 2)
+        # Structure the data for the JSON response
+        response_data = {
+            'session_1': {
+                'name': random_sessions[0]['name'],
+                'data': random_sessions[0]['data']
+            },
+            'session_2': {
+                'name': random_sessions[1]['name'],
+                'data': random_sessions[1]['data']
+            }
+        }
         
-        return JsonResponse({'session_1': session_1, 'session_2': session_2}, status=200)
+        return JsonResponse(response_data, status=200)
 
     except Exception as e:
         return JsonResponse({'error': str(e)}, status=500)
