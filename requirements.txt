@@ -141,3 +141,4 @@ wheel==0.43.0
 whisper-timestamped==1.15.4
 yacs==0.1.8
 yarl==1.9.4
+Django==5.0.7
