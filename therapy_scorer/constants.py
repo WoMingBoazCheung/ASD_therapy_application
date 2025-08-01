@@ -3,7 +3,8 @@ This file contains constants and parameters for the ASD Heuristic Scorer.
 Storing these values here makes them easy to adjust and maintain.
 """
 
-TRAINING_SET_PATH = '/Users/boazcheung/asd_therapy_project/csv_output/test.csv'
+TRAINING_SET_PATH = '/Users/boazcheung/asd_therapy_project/csv_output/test_full.csv'
+COMPARISON_SET_PATH = '/Users/boazcheung/asd_therapy_project/labeling_session_pairs/backend/csv_output/session_comparisons_from_django.csv'
 
 # --- Age Normalization ---
 BASELINE_AGE_MONTHS = 60  # 5 years as a baseline for motor development
