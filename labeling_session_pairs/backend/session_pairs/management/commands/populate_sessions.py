@@ -4,7 +4,7 @@ from django.core.management.base import BaseCommand
 from session_pairs.models import Session
 
 class Command(BaseCommand):
-    help = 'Scans the sample_data directory, populates the Session model, and loads associated JSON data.'
+    help = 'Scans the sample_data directory and populates the Session model with optimized keypoint data for all people.'
 
     def handle(self, *args, **options):
         sample_data_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../../../../sample_data'))
@@ -14,39 +14,40 @@ class Command(BaseCommand):
             sessions_in_dir = {d for d in os.listdir(sample_data_dir) if os.path.isdir(os.path.join(sample_data_dir, d))}
             self.stdout.write(f'Found {len(sessions_in_dir)} directories.')
 
-            # Update or create sessions in the database
             for session_name in sessions_in_dir:
                 session_dir_path = os.path.join(sample_data_dir, session_name)
-                json_data_list = []
+                session_frames_data = []
                 
-                # Find and load all .json files in the directory
-                for filename in os.listdir(session_dir_path):
-                    if filename.endswith('.json'):
-                        file_path = os.path.join(session_dir_path, filename)
-                        try:
-                            with open(file_path, 'r') as f:
-                                json_data_list.append(json.load(f))
-                        except json.JSONDecodeError:
-                            self.stderr.write(self.style.ERROR(f'Error decoding JSON from {file_path}'))
-                        except Exception as e:
-                            self.stderr.write(self.style.ERROR(f'Error reading {file_path}: {e}'))
+                json_files = sorted([f for f in os.listdir(session_dir_path) if f.endswith('.json')])
+
+                for filename in json_files:
+                    file_path = os.path.join(session_dir_path, filename)
+                    try:
+                        with open(file_path, 'r') as f:
+                            data = json.load(f)
+                            people_in_frame = []
+                            if data.get('people'):
+                                for person in data['people']:
+                                    keypoints = person.get('pose_keypoints_2d', [])
+                                    if keypoints:
+                                        people_in_frame.append(keypoints)
+                            session_frames_data.append(people_in_frame)
+                    except (json.JSONDecodeError, IOError) as e:
+                        self.stderr.write(self.style.ERROR(f'Error processing {file_path}: {e}'))
+                        session_frames_data.append([]) # Append empty for corrupt files
                 
-                # Update or create the session object
                 session, created = Session.objects.update_or_create(
                     name=session_name,
-                    defaults={'data': json_data_list}
+                    defaults={'data': session_frames_data}
                 )
-                if created:
-                    self.stdout.write(f'Created new session: {session_name}')
-                else:
-                    self.stdout.write(f'Updated existing session: {session_name}')
+                status = "Created" if created else "Updated"
+                self.stdout.write(f'{status} session: {session_name} with {len(session_frames_data)} frames.')
 
-            # Remove sessions from DB that are no longer in the directory
             sessions_in_db = set(Session.objects.values_list('name', flat=True))
             old_sessions = sessions_in_db - sessions_in_dir
             if old_sessions:
-                Session.objects.filter(name__in=old_sessions).delete()
-                self.stdout.write(self.style.SUCCESS(f'Removed {len(old_sessions)} old sessions.'))
+                count, _ = Session.objects.filter(name__in=old_sessions).delete()
+                self.stdout.write(self.style.SUCCESS(f'Removed {count} old sessions.'))
 
             self.stdout.write(self.style.SUCCESS('Session database is now up to date.'))
 
