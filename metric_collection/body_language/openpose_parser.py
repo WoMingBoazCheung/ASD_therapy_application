@@ -132,8 +132,6 @@ class OpenPoseParser:
         """Load and parse multiple JSON files into structured session data"""
         all_frames_data = []
         
-        print(f"Processing {len(json_files)} JSON files...")
-        
         for file_idx, json_file in enumerate(json_files):
             try:
                 with open(json_file, 'r') as f:
@@ -152,12 +150,7 @@ class OpenPoseParser:
             except Exception as e:
                 print(f"Error processing {json_file}: {e}")
                 continue
-            
-            # Progress indicator
-            if (file_idx + 1) % 100 == 0:
-                print(f"Processed {file_idx + 1}/{len(json_files)} files...")
-        
-        print(f"Successfully processed {len(all_frames_data)} pose detections")
+
         return pd.DataFrame(all_frames_data)
     
     def load_session_data(self, openpose_frame_list: List[dict], session_id: str):

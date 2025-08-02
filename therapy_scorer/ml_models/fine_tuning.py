@@ -3,80 +3,103 @@ import joblib
 import pandas as pd
 import numpy as np
 from torch.utils.data import DataLoader
-from torch.optim import Adam
-import torch.nn as nn
 
-# Assume you have your base model architecture
+import logging
+
+# Your imports
 from therapy_scorer.constants import COMPARISON_SET_PATH, TRAINING_SET_PATH
 from therapy_scorer.ml_models.base_model import BaseScoringModel
 from therapy_scorer.ml_models.preference_dataset import PreferenceDataset
+from therapy_scorer.ml_models.preference_ranking_trainer import PreferenceRankingTrainer
+
+# Setup logging
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 
 INPUT_DIM = 56
-LEARNING_RATE = 1e-4
-BATCH_SIZE = 16
-NUM_EPOCHS = 5
 
-
-def train_preference_model():
-    """
-    Fine-tunes a scoring model using preference ranking loss (Bradley-Terry).
-    """
+# Main training script
+def main():
+    # Load base model
     base_model_path = "saved_models/base_model.pt"
-    model = BaseScoringModel(input_dim=INPUT_DIM)
-    model.load_state_dict(torch.load(base_model_path))
-    model.train()
-
+    reward_model = BaseScoringModel(input_dim=INPUT_DIM)
+    reward_model.load_state_dict(torch.load(base_model_path))
+    
+    # Load scaler
     scaler = joblib.load("saved_models/base_model_scaler.pkl")
-
+    
+    # Load and preprocess features
     features_df = pd.read_csv(TRAINING_SET_PATH)
-    numeric_cols = features_df.select_dtypes(include=np.number).columns
 
-    # Normalize features
-    normalized_numeric = scaler.transform(features_df[numeric_cols])
-    features_df[numeric_cols] = normalized_numeric
+    numeric_cols = [col for col in features_df.columns if 'id' not in col.lower()]
 
+    numeric_df = features_df[numeric_cols]
+
+    numeric_df = numeric_df.fillna(0)
+
+    normalized_numeric_df = scaler.transform(numeric_df)
+
+    features_df[numeric_cols] = normalized_numeric_df
+
+    
     feature_map = {
-        row["session_id"]: row[numeric_cols].values.astype(np.float32)
+        row["session_id"]: row[numeric_cols].values
         for _, row in features_df.iterrows()
     }
 
+
+    # Load preferences
     prefs = pd.read_csv(COMPARISON_SET_PATH)
-    dataset = PreferenceDataset(prefs, feature_map)
-    dataloader = DataLoader(dataset, batch_size=BATCH_SIZE, shuffle=True)
-
-    optimizer = Adam(model.parameters(), lr=LEARNING_RATE)
-    # Loss function based on Bradley-Terry model: P(A > B) = sigmoid(score(A) - score(B))
-    # This is equivalent to BCEWithLogitsLoss where logits are score_A - score_B
-    loss_fn = nn.BCEWithLogitsLoss()
-
-    for epoch in range(NUM_EPOCHS):
-        total_loss = 0
-        for batch in dataloader:
-            optimizer.zero_grad()
-            item_A, item_B, labels = batch
-
-            # The dataset label is 1 if A is preferred, 0 if B is preferred.
-            # We want to predict the probability of A being preferred.
-            score_A = model(item_A)
-            score_B = model(item_B)
-
-            score_diff = score_A - score_B
-
-            # BCEWithLogitsLoss expects logits and targets.
-            # Here, the logit is the score difference, and the target is the preference label.
-            loss = loss_fn(score_diff, labels.float())
-
-            loss.backward()
-            optimizer.step()
-            total_loss += loss.item()
-
-        avg_loss = total_loss / len(dataloader)
-        print(f"Epoch {epoch + 1}/{NUM_EPOCHS}, Loss: {avg_loss:.4f}")
-
-    # Save the fine-tuned model
-    torch.save(model.state_dict(), "saved_models/preference_tuned_model.pt")
-    print("Fine-tuned model saved to saved_models/preference_tuned_model.pt")
-
+    
+    # Create dataset
+    preference_dataset = PreferenceDataset(prefs, feature_map)
+    
+    train_size = int(0.8 * len(preference_dataset))
+    val_size = len(preference_dataset) - train_size
+    train_dataset, val_dataset = torch.utils.data.random_split(
+        preference_dataset, [train_size, val_size]
+    )
+    
+    # Create data loaders
+    train_dataloader = DataLoader(
+        train_dataset, 
+        batch_size=16, 
+        shuffle=True, 
+        num_workers=0  # Set to 0 if you have issues with multiprocessing
+    )
+    
+    val_dataloader = DataLoader(
+        val_dataset,
+        batch_size=16,
+        shuffle=False,
+        num_workers=0
+    )
+    
+    # Create trainer
+    trainer = PreferenceRankingTrainer(
+        model=reward_model,
+        learning_rate=1e-4,
+        beta=0.1  # Temperature parameter - equivalent to DPO's beta
+    )
+    
+    # Train the model
+    training_history = trainer.train(
+        train_dataloader=train_dataloader,
+        val_dataloader=val_dataloader,
+        num_epochs=5
+    )
+    
+    # Save final model
+    trainer.save_model("saved_models/final_preference_model.pt")
+    
+    # Print training summary
+    logger.info("\nTraining Summary:")
+    logger.info(f"Final train loss: {training_history['train_losses'][-1]:.4f}")
+    if training_history['val_losses']:
+        logger.info(f"Final val loss: {training_history['val_losses'][-1]:.4f}")
+        logger.info(f"Final val accuracy: {training_history['val_accuracies'][-1]:.4f}")
+    
+    return trainer, training_history
 
 if __name__ == "__main__":
-    train_preference_model()
+    trainer, history = main()

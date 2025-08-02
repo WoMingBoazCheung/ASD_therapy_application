@@ -137,6 +137,9 @@ def create_csv_from_directory_of_sessions(root_directory_path: str, output_csv_p
             # --- Flatten the entire session object for the CSV row ---
             session_row = _flatten_object_recursively(session_obj)
             session_row['session_id'] = session_id
+
+            session_row.pop('session_date', None)
+            session_row.pop('duration', None)
             all_session_rows.append(session_row)
             print(f"  Successfully processed session: {session_dir_name}")
 

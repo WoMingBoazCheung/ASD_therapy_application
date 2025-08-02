@@ -16,9 +16,13 @@ EPOCHS = 50
 LR = 1e-3
 
 
-df = pd.read_csv(TRAINING_SET_PATH)
+features_df = pd.read_csv(TRAINING_SET_PATH)
 
-numeric_df = df.select_dtypes(include=np.number)
+numeric_df = features_df.select_dtypes(include=np.number)
+
+numeric_cols = [col for col in numeric_df.columns if 'id' not in col.lower()]
+
+numeric_df = numeric_df[numeric_cols]
 
 X = numeric_df.values
 y = np.array(heuristic_label_to_session_CSV(TRAINING_SET_PATH), dtype=np.float32)
