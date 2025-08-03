@@ -16,7 +16,7 @@ from therapy_scorer.ml_models.preference_ranking_trainer import PreferenceRankin
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-INPUT_DIM = 56
+INPUT_DIM = 54
 
 # Main training script
 def main():
@@ -33,19 +33,18 @@ def main():
 
     numeric_cols = [col for col in features_df.columns if 'id' not in col.lower()]
 
-    numeric_df = features_df[numeric_cols]
 
-    numeric_df = numeric_df.fillna(0)
+    numeric_df = features_df[numeric_cols]
 
     normalized_numeric_df = scaler.transform(numeric_df)
 
     features_df[numeric_cols] = normalized_numeric_df
 
     
-    feature_map = {
-        row["session_id"]: row[numeric_cols].values
-        for _, row in features_df.iterrows()
-    }
+    feature_map = dict(zip(
+        features_df["session_id"], 
+        features_df[numeric_cols].to_numpy(dtype=np.float64)
+    ))
 
 
     # Load preferences

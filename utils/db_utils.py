@@ -1,4 +1,5 @@
 import os
+import re
 import shelve
 from datetime import datetime
 import pandas as pd
@@ -10,6 +11,24 @@ from metric_collection.body_language.openpose_parser import OpenPoseParser
 from metric_collection.body_language.movement_metrics_processer import find_movement_metrics
 from metric_collection.body_language.repetitive_metrics_processor import find_repetitive_behavior_metrics
 from metric_collection.body_language.gesture_metrics_processor import find_gesture_metrics
+
+
+def parse_duration(duration_str):
+    """Parses the duration string from the CSV file."""
+    if not isinstance(duration_str, str):
+        return 0.0
+    
+    time_match = re.match(r'(\d+) days (\d{2}):(\d{2}):(\d+(?:\.\d+)?)', duration_str)
+    if time_match:
+        days, hours, minutes, seconds = time_match.groups()
+        total_seconds = (int(days) * 86400 + 
+            int(hours) * 3600 + 
+            int(minutes) * 60 + 
+            float(seconds))
+        return total_seconds
+    
+    return 0.0
+
 
 def create_sessions_from_directory(patient_uuid: str, directory_paths: list[str]):
     """
@@ -137,9 +156,8 @@ def create_csv_from_directory_of_sessions(root_directory_path: str, output_csv_p
             # --- Flatten the entire session object for the CSV row ---
             session_row = _flatten_object_recursively(session_obj)
             session_row['session_id'] = session_id
-
+            session_row['duration'] = parse_duration(session_row['duration'])
             session_row.pop('session_date', None)
-            session_row.pop('duration', None)
             all_session_rows.append(session_row)
             print(f"  Successfully processed session: {session_dir_name}")
 
