@@ -122,6 +122,11 @@ class GestureMetrics(BaseMetrics):
     attention_seeking_rate: float  # hand raises per minute
 
 @dataclass
+class TherapyProgressionMetrics(BaseMetrics):
+    """Metrics related to therapy progression."""
+    score: float
+
+@dataclass
 class ComprehensiveAutismMetrics:
     movement: MovementMetrics
     repetitive_behavior: RepetitiveBehaviorMetrics

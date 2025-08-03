@@ -11,6 +11,7 @@ from metric_collection.body_language.openpose_apply_net import openpose_apply_ne
 from metric_collection.behavior.detection import densepose_apply_net
 from metric_collection.body_language.openpose_parser import OpenPoseParser
 from metric_collection.body_language.repetitive_metrics_processor import find_repetitive_behavior_metrics
+from metric_collection.body_language.therapy_progress_score import get_therapy_progression_score
 
 
 def preprocess_video(session_id: str, file_path: str, selected_metrics: list, use_body_position: bool):
@@ -62,6 +63,10 @@ def preprocess_video(session_id: str, file_path: str, selected_metrics: list, us
             gesture_metrics = find_gesture_metrics(session_df, person_id, session_id)
 
             body_language_metrics = [movement_metrics, behavior_metrics, gesture_metrics]
+
+            therapy_progression_score = get_therapy_progression_score(body_language_metrics)
+            if therapy_progression_score:
+                body_language_metrics.append(therapy_progression_score)
         else:
             body_language_metrics = []
 
