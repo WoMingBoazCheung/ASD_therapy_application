@@ -7,7 +7,7 @@ from dataclasses import asdict
 from therapy_scorer.ml_models.base_model import BaseScoringModel
 from model.metrics import TherapyProgressionMetrics, BaseMetrics, MovementMetrics, RepetitiveBehaviorMetrics, GestureMetrics
 
-def get_therapy_progression_score(body_language_metrics: list):
+def get_therapy_progress_score(body_language_metrics: list):
     """
     Calculates the therapy progression score based on pre-calculated metrics.
 
