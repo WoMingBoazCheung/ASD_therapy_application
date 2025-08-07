@@ -19,7 +19,7 @@ class Session:
     # Metadata:
     session_date: date
     duration: timedelta
-    therapy_progress_score: Optional[TherapyProgressionMetrics]
+    therapy_progress_score: Optional[TherapyProgressionMetrics] = field(default=None)
     session_df: Optional[pd.DataFrame] = field(default=None)
 
     # Audio Preprocessing Raw Data: (needed for visualization)

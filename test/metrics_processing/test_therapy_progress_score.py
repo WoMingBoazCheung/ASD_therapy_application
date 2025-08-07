@@ -6,7 +6,7 @@ import torch
 from datetime import datetime
 
 from model.metrics import MovementMetrics, RepetitiveBehaviorMetrics, GestureMetrics, TherapyProgressionMetrics
-from metric_collection.body_language.therapy_progress_score import get_therapy_progression_score
+from metric_collection.body_language.therapy_progress_score import get_therapy_progress_score
 
 class TestTherapyProgressScore(unittest.TestCase):
 
@@ -70,7 +70,7 @@ class TestTherapyProgressScore(unittest.TestCase):
     @patch('metric_collection.body_language.therapy_progress_score.joblib.load')
     @patch('metric_collection.body_language.therapy_progress_score.torch.load')
     @patch('metric_collection.body_language.therapy_progress_score.BaseScoringModel')
-    def test_get_therapy_progression_score_success(self, mock_model_class, mock_torch_load, mock_joblib_load):
+    def test_get_therapy_progress_score_success(self, mock_model_class, mock_torch_load, mock_joblib_load):
         """Test the successful calculation of the therapy progression score."""
         # Arrange: Configure mocks
         mock_model_instance = MagicMock()
@@ -85,7 +85,7 @@ class TestTherapyProgressScore(unittest.TestCase):
         mock_joblib_load.return_value = mock_scaler
 
         # Act: Call the function
-        result = get_therapy_progression_score(self.body_language_metrics)
+        result = get_therapy_progress_score(self.body_language_metrics)
 
         # Assert: Check the results
         self.assertIsInstance(result, TherapyProgressionMetrics)

@@ -24,7 +24,7 @@ numeric_cols = [col for col in numeric_df.columns if 'id' not in col.lower()]
 
 numeric_df = numeric_df[numeric_cols]
 
-X = numeric_df.values
+X = numeric_df
 y = np.array(heuristic_label_to_session_CSV(TRAINING_SET_PATH), dtype=np.float32)
 
 scaler = StandardScaler()
