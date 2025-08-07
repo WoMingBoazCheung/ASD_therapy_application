@@ -8,7 +8,7 @@ from typing import Optional
 import pandas as pd
 
 from metric_collection.language.preprocessing import PResults
-from model.metrics import BehavioralMetrics, GestureMetrics, LanguageMetrics, MovementMetrics, RepetitiveBehaviorMetrics
+from model.metrics import BehavioralMetrics, GestureMetrics, LanguageMetrics, MovementMetrics, RepetitiveBehaviorMetrics, TherapyProgressionMetrics
 
 @dataclass
 class Session:
@@ -19,6 +19,7 @@ class Session:
     # Metadata:
     session_date: date
     duration: timedelta
+    therapy_progress_score: Optional[TherapyProgressionMetrics] = field(default=None)
     session_df: Optional[pd.DataFrame] = field(default=None)
 
     # Audio Preprocessing Raw Data: (needed for visualization)

@@ -5,21 +5,6 @@ import re
 from therapy_scorer.heuristic.scorer import ASDHeuristicScorer
 from model.session_pose_metrics import SessionPoseMetrics
 
-def parse_duration(duration_str):
-    """Parses the duration string from the CSV file."""
-    if not isinstance(duration_str, str):
-        return 0.0
-    
-    time_match = re.match(r'(\d+) days (\d{2}):(\d{2}):(\d+(?:\.\d+)?)', duration_str)
-    if time_match:
-        days, hours, minutes, seconds = time_match.groups()
-        total_seconds = (int(days) * 86400 + 
-            int(hours) * 3600 + 
-            int(minutes) * 60 + 
-            float(seconds))
-        return total_seconds
-    
-    return 0.0
 
 def get_value(row, column_name, dtype=float, default=0.0):
     """Safely get and convert a value from a pandas Series."""
@@ -46,7 +31,7 @@ def heuristic_label_to_session_CSV(input_csv):
 
     for index, row in data.iterrows():
         try:
-            duration_in_seconds = parse_duration(row.get('duration', '0'))
+            duration_in_seconds = row.get('duration', '0')
 
             joint_velocities = [
                 get_value(row, 'movement_metrics_joint_angular_velocities_RElbow'),

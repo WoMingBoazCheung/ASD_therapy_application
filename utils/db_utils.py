@@ -1,20 +1,35 @@
-import json
 import os
+import re
 import shelve
 from datetime import datetime
 import pandas as pd
-import statistics
 
 from metric_collection.body_language.find_patient import patient_finder
+from metric_collection.body_language.therapy_progress_score import get_therapy_progress_score
 from model.session import Session
-from model.metrics import (
-    MovementMetrics, RepetitiveBehaviorMetrics, GestureMetrics, LanguageMetrics, BehavioralMetrics
-)
 
 from metric_collection.body_language.openpose_parser import OpenPoseParser
 from metric_collection.body_language.movement_metrics_processer import find_movement_metrics
 from metric_collection.body_language.repetitive_metrics_processor import find_repetitive_behavior_metrics
 from metric_collection.body_language.gesture_metrics_processor import find_gesture_metrics
+
+
+def parse_duration(duration_str):
+    """Parses the duration string from the CSV file."""
+    if not isinstance(duration_str, str):
+        return 0.0
+    
+    time_match = re.match(r'(\d+) days (\d{2}):(\d{2}):(\d+(?:\.\d+)?)', duration_str)
+    if time_match:
+        days, hours, minutes, seconds = time_match.groups()
+        total_seconds = (int(days) * 86400 + 
+            int(hours) * 3600 + 
+            int(minutes) * 60 + 
+            float(seconds))
+        return total_seconds
+    
+    return 0.0
+
 
 def create_sessions_from_directory(patient_uuid: str, directory_paths: list[str]):
     """
@@ -32,8 +47,13 @@ def create_sessions_from_directory(patient_uuid: str, directory_paths: list[str]
             person_id = patient_finder(session_df)
 
             movement_metrics = find_movement_metrics(session_df, person_id, session_id)
-            repetitive_behavior_metrics = find_repetitive_behavior_metrics(session_df, person_id, session_id)
+            behavior_metrics = find_repetitive_behavior_metrics(session_df, person_id, session_id)
             gesture_metrics = find_gesture_metrics(session_df, person_id, session_id)
+            
+
+            body_language_metrics = [movement_metrics, behavior_metrics, gesture_metrics]
+
+            therapy_progress_score = get_therapy_progress_score(body_language_metrics)
 
             session_date = datetime(2025, 1, 1).date()
             duration = pd.to_timedelta(session_df['timestamp'].max(), unit='s')
@@ -41,10 +61,11 @@ def create_sessions_from_directory(patient_uuid: str, directory_paths: list[str]
                 session_date=session_date,
                 duration=duration,
                 audio_preprocessing_data=None,
+                therapy_progress_score=therapy_progress_score,
                 language_metrics=None,
                 behavioral_metrics=None,
                 movement_metrics=movement_metrics,
-                repetitive_behavior_metrics=repetitive_behavior_metrics,
+                repetitive_behavior_metrics=behavior_metrics,
                 gesture_metrics=gesture_metrics,
                 session_df=session_df
             )
@@ -124,15 +145,19 @@ def create_csv_from_directory_of_sessions(root_directory_path: str, output_csv_p
 
             # --- Calculate all available metrics and create a Session object ---
             movement_metrics = find_movement_metrics(session_df, patient_id, session_id)
-            repetitive_behavior_metrics = find_repetitive_behavior_metrics(session_df, patient_id, session_id)
+            behavior_metrics = find_repetitive_behavior_metrics(session_df, patient_id, session_id)
             gesture_metrics = find_gesture_metrics(session_df, patient_id, session_id)
 
+            body_language_metrics = [movement_metrics, behavior_metrics, gesture_metrics]
+
+            therapy_progress_score = get_therapy_progress_score(body_language_metrics)
             session_obj = Session(
                 session_date=datetime.now().date(),  # Using current date as placeholder
                 duration=pd.to_timedelta(session_df['timestamp'].max(), unit='s'),
+                therapy_progress_score=therapy_progress_score,
                 session_df=session_df,
                 movement_metrics=movement_metrics,
-                repetitive_behavior_metrics=repetitive_behavior_metrics,
+                repetitive_behavior_metrics=behavior_metrics,
                 gesture_metrics=gesture_metrics,
                 language_metrics=None,
                 behavioral_metrics=None,
@@ -141,9 +166,9 @@ def create_csv_from_directory_of_sessions(root_directory_path: str, output_csv_p
 
             # --- Flatten the entire session object for the CSV row ---
             session_row = _flatten_object_recursively(session_obj)
-            # Manually add session_id and patient_id to the front
             session_row['session_id'] = session_id
-            session_row['patient_id'] = patient_id
+            session_row['duration'] = parse_duration(session_row['duration'])
+            session_row.pop('session_date', None)
             all_session_rows.append(session_row)
             print(f"  Successfully processed session: {session_dir_name}")
 
@@ -157,8 +182,6 @@ def create_csv_from_directory_of_sessions(root_directory_path: str, output_csv_p
 
     # Create DataFrame and save to CSV
     metrics_df = pd.DataFrame.from_records(all_session_rows)
-    # Reorder columns to have session_id and patient_id first
-    cols = ['session_id', 'patient_id'] + [col for col in metrics_df.columns if col not in ['session_id', 'patient_id']]
-    metrics_df = metrics_df[cols]
+
     metrics_df.to_csv(output_csv_path, index=False)
     print(f"Successfully created metrics CSV at: {output_csv_path}")

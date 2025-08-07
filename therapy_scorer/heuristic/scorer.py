@@ -3,7 +3,7 @@ from typing import Dict, Tuple
 
 
 from model.session_pose_metrics import SessionPoseMetrics
-import therapy_scorer.heuristic.constants as constants
+import therapy_scorer.constants as constants
 
 class ASDHeuristicScorer:
     """

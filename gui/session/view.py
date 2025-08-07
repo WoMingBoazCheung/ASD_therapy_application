@@ -273,6 +273,14 @@ class SessionViewWindow(QWidget):
             layout.addWidget(hand_raise_count, row, 1)
             row += 1
 
+        if self.session.therapy_progress_score:
+            therapy_score_label = QLabel("Therapy Progression Score: ")
+            therapy_score_label.setAlignment(L_ALIGNMENT_FLAG)
+            therapy_score = QLabel(f"{round(self.session.therapy_progress_score.score, 2)}")
+            layout.addWidget(therapy_score_label, row, 0)
+            layout.addWidget(therapy_score, row, 1)
+            row += 1
+
         layout.setRowMinimumHeight(row, 20)
         row += 1
 

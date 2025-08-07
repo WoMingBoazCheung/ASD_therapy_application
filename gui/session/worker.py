@@ -202,9 +202,9 @@ class Worker(QRunnable):
                         lang_metrics = None
 
                     if body_langugage_metrics:
-                        movement_metrics, repetitive_behavior_metrics, gesture_metrics = body_langugage_metrics
+                        movement_metrics, repetitive_behavior_metrics, gesture_metrics, therapy_progress_score = body_langugage_metrics
                     else:
-                        movement_metrics, repetitive_behavior_metrics, gesture_metrics = None, None, None
+                        movement_metrics, repetitive_behavior_metrics, gesture_metrics, therapy_progress_score = None, None, None, None
                     print(session_df)
                     patients[i].sessions.append(
                         Session(
@@ -217,6 +217,7 @@ class Worker(QRunnable):
                             movement_metrics=movement_metrics,
                             repetitive_behavior_metrics=repetitive_behavior_metrics,
                             gesture_metrics=gesture_metrics,
+                            therapy_progress_score=therapy_progress_score,
                         )
                     )
                     break
