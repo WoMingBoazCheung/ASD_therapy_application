@@ -48,73 +48,74 @@ The movement metrics collection part of the project depends on the OpenPose Pyth
 
 1. Prerequisites
 
-- **Git**
-- **CMake** (≥ 3.12)
-- **OpenCV** (≥ 3.0)
-- **C++ compiler**  
-  - GCC/Clang on Linux/macOS  
-  - Visual Studio (2019 or later) on Windows
-- **Python** (3.8+ recommended)
-- **(Optional)** CUDA + cuDNN if you want GPU acceleration
+    - **Git**
+    - **CMake** (≥ 3.12)
+    - **OpenCV** (≥ 3.0)
+    - **C++ compiler**  
+    - GCC/Clang on Linux/macOS  
+    - Visual Studio (2019 or later) on Windows
+    - **Python** (3.8+ recommended)
+    - **(Optional)** CUDA + cuDNN if you want GPU acceleration
 
 2. Clone OpenPose
 
-```bash
-git clone https://github.com/CMU-Perceptual-Computing-Lab/openpose.git
-cd openpose
-git submodule update --init --recursive --remote
-```
+    ```bash
+    git clone https://github.com/CMU-Perceptual-Computing-Lab/openpose.git
+    cd openpose
+    git submodule update --init --recursive --remote
+    ```
 
 3. Configure with CMake
 
-Create a build directory and configure OpenPose with Python support:
+    Create a build directory and configure OpenPose with Python support:
 
-```
-mkdir build
-cd build
-cmake .. -DBUILD_PYTHON=ON -DBUILD_EXAMPLES=OFF
-```
+    ```
+    mkdir build
+    cd build
+    cmake .. -DBUILD_PYTHON=ON -DBUILD_EXAMPLES=OFF
+    ```
+
 4. Build
 
-Linux/macOS:
-```
-make -j`nproc`
-```
+    Linux/macOS:
+    ```
+    make -j`nproc`
+    ```
 
-Windows:
-Open OpenPose.sln in Visual Studio
-Set configuration to Release
-Build the solution
+    Windows:
+    Open OpenPose.sln in Visual Studio
+    Set configuration to Release
+    Build the solution
 
 5. Locate the Python Module
 
-After building, you’ll find pyopenpose in:
+    After building, you’ll find pyopenpose in:
 
-Linux/macOS:
-```
-build/python/openpose/pyopenpose.cpython-<ver>-x86_64-linux-gnu.so
-```
+    Linux/macOS:
+    ```
+    build/python/openpose/pyopenpose.cpython-<ver>-x86_64-linux-gnu.so
+    ```
 
-Windows:
-```
-build/python/openpose/Release/pyopenpose.pyd
+    Windows:
+    ```
+    build/python/openpose/Release/pyopenpose.pyd
 ```
 
 6. Copy that module into your venv path
 
-Linux/macOS:
-```
-cp build/python/openpose/pyopenpose.cpython-312-x86_64-linux-gnu.so \
-   /Users/asd_therapy_project/venv/lib/python3.12/site-packages/pyopenpose.so
-```
+    Linux/macOS:
+    ```
+    cp build/python/openpose/pyopenpose.cpython-312-x86_64-linux-gnu.so \
+    /Users/asd_therapy_project/venv/lib/python3.12/site-packages/pyopenpose.so
+    ```
 
-Windows:
-```
-Copy-Item build\python\openpose\Release\pyopenpose.pyd `
-    -Destination .\venv\Lib\site-packages\pyopenpose.pyd
-```
+    Windows:
+    ```
+    Copy-Item build\python\openpose\Release\pyopenpose.pyd `
+        -Destination .\venv\Lib\site-packages\pyopenpose.pyd
+    ```
 
-For more help refer to the [offical documentation](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation/0_index.md) for installing openpose
+    For more help refer to the [offical documentation](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation/0_index.md) for installing openpose
 
 
 
