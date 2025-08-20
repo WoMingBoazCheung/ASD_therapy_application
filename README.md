@@ -16,9 +16,8 @@ Details can be found at: `https://git-lfs.com`.
 
 This project uses a Python Virtual Environment (through `virtualenv`) with Python version 3.12.3.
 
-Note that the virtual environment itself is NOT included in the repository, and needs to be set up locally.
+To set up the virtual environment, run `virtualenv venv` in the root directory of the project with the virtualenv package installed via pip3 (make sure to check that the Python version is >= 3.12.3).
 
-To set up the virtual environment, run `virtualenv venv` in the root directory of the project (i.e. where `main.py` is; or run `virtualenv [environment_name]`, since "venv" here is just the name of the virtual environment here) with the virtualenv package installed via pip3 (make sure to check that the Python version is >= 3.12.3).
 - If any issues occur with building Detectron 2 from the repo, then install its dependencies first manually by doing `pip3 install torch torchvision torchaudio wheel setuptools cython`
 - You might want to download torch manually. That is, go to https://pytorch.org/, scroll to the bottom and generate the correct command to install torch for your specific computer configuration, and run said command
 - There might be other build-from-repo-related issues occuring with using `requirements.txt`, if so, remove the long hash string appended to the repo links that starts with an @ symbol. 
@@ -42,6 +41,83 @@ export MACOSX_DEPLOYMENT_TARGET=[your current MacOS version, e.g. 14.3.1]
 The app (and each package & subpackage in it) currently has its dependencies stored in requirements.txt.
 To install all the dependencies in a virtual environment, simply run `pip3 install -r requirements.txt` while in the projects root directory.
 
+
+### Installing OpenPose
+
+The movement metrics collection part of the project depends on the OpenPose Python API (pyopenpose). To use it, you need to build OpenPose from source on your computer with the BUILD_PYTHON=ON option enabled.
+
+1. Prerequisites
+
+- **Git**
+- **CMake** (≥ 3.12)
+- **OpenCV** (≥ 3.0)
+- **C++ compiler**  
+  - GCC/Clang on Linux/macOS  
+  - Visual Studio (2019 or later) on Windows
+- **Python** (3.8+ recommended)
+- **(Optional)** CUDA + cuDNN if you want GPU acceleration
+
+2. Clone OpenPose
+
+```bash
+git clone https://github.com/CMU-Perceptual-Computing-Lab/openpose.git
+cd openpose
+git submodule update --init --recursive --remote
+```
+
+3. Configure with CMake
+
+Create a build directory and configure OpenPose with Python support:
+
+```
+mkdir build
+cd build
+cmake .. -DBUILD_PYTHON=ON -DBUILD_EXAMPLES=OFF
+```
+4. Build
+
+Linux/macOS:
+```
+make -j`nproc`
+```
+
+Windows:
+Open OpenPose.sln in Visual Studio
+Set configuration to Release
+Build the solution
+
+5. Locate the Python Module
+
+After building, you’ll find pyopenpose in:
+
+Linux/macOS:
+```
+build/python/openpose/pyopenpose.cpython-<ver>-x86_64-linux-gnu.so
+```
+
+Windows:
+```
+build/python/openpose/Release/pyopenpose.pyd
+```
+
+6. Copy that module into your venv path
+
+Linux/macOS:
+```
+cp build/python/openpose/pyopenpose.cpython-312-x86_64-linux-gnu.so \
+   /Users/asd_therapy_project/venv/lib/python3.12/site-packages/pyopenpose.so
+```
+
+Windows:
+```
+Copy-Item build\python\openpose\Release\pyopenpose.pyd `
+    -Destination .\venv\Lib\site-packages\pyopenpose.pyd
+```
+
+For more help refer to the [offical documentation](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation/0_index.md) for installing openpose
+
+
+
 ## Running the Project
 
 To run the project in development mode, simply run `python3 main.py` or `python main.py` after activating the virtual environment.
@@ -58,6 +134,7 @@ To run the project in development mode, simply run `python3 main.py` or `python 
 - whisper_timestamped (https://github.com/linto-ai/whisper-timestamped?tab=readme-ov-file#example-output)
 - pydub (https://github.com/jiaaro/pydub)
 
+- OpenPose (https://github.com/CMU-Perceptual-Computing-Lab/openpose)
 - DensePose (sub-project within https://github.com/facebookresearch/detectron2)
     - Detectron2 (https://github.com/facebookresearch/detectron2)
     - PyTorch, Wheel, SetupTools, Cython (dependencies of the above)
