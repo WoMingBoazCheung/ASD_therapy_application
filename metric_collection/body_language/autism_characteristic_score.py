@@ -5,14 +5,14 @@ import numpy as np
 from dataclasses import asdict
 
 from therapy_scorer.ml_models.base_model import BaseScoringModel
-from model.metrics import TherapyProgressionMetrics, BaseMetrics, MovementMetrics, RepetitiveBehaviorMetrics, GestureMetrics
+from model.metrics import AutismCharacteristicMetrics, BaseMetrics, MovementMetrics, RepetitiveBehaviorMetrics, GestureMetrics
 
-def get_therapy_progress_score(body_language_metrics: list):
+def get_autism_characteristic_score(body_language_metrics: list):
     """
-    Calculates the therapy progression score based on pre-calculated metrics.
+        Calculates the autism characteristic score based on pre-calculated metrics.
 
-    @param body_language_metrics: A list of metric dataclass objects.
-    @return A TherapyProgressionMetrics object, or None if scoring fails.
+        @param body_language_metrics: A list of metric dataclass objects.
+        @return A AutismCharacteristicMetrics object, or None if scoring fails.
     """
     try:
         if not body_language_metrics:
@@ -99,14 +99,14 @@ def get_therapy_progress_score(body_language_metrics: list):
         with torch.no_grad():
             score = reward_model(features_tensor).item()
 
-        return TherapyProgressionMetrics(score=score, **base_info)
+            return AutismCharacteristicMetrics(score=score, **base_info)
 
     except ImportError as e:
-        print(f"Could not import dependencies for therapy progression score: {e}")
+        print(f"Could not import dependencies for autism characteristic score: {e}")
         return None
     except KeyError as e:
-        print(f"A required metric is missing for the therapy progression score: {e}")
+        print(f"A required metric is missing for the autism characteristic score: {e}")
         return None
     except Exception as e:
-        print(f"Could not calculate therapy progression score: {e}")
+        print(f"Could not calculate autism characteristic score: {e}")
         return None
