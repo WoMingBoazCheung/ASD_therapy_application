@@ -99,7 +99,7 @@ The movement metrics collection part of the project depends on the OpenPose Pyth
     Windows:
     ```
     build/python/openpose/Release/pyopenpose.pyd
-```
+    ```
 
 6. Copy that module into your venv path
 
