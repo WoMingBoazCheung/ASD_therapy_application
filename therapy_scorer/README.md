@@ -2,6 +2,10 @@
 
 This document provides instructions on how to train the base model and fine-tune it for the therapy scorer project.
 
+## Data
+
+The data is from https://github.com/Li-Jicheng/MMASD-A-Multimodal-Dataset-for-Autism-Intervention-Analysis.
+
 ## Prerequisites
 
 Ensure you have all the necessary Python libraries installed.
