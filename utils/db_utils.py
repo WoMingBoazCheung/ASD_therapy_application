@@ -5,7 +5,7 @@ from datetime import datetime
 import pandas as pd
 
 from metric_collection.body_language.find_patient import patient_finder
-from metric_collection.body_language.therapy_progress_score import get_therapy_progress_score
+from metric_collection.body_language.autism_characteristic_score import get_autism_characteristic_score
 from model.session import Session
 
 from metric_collection.body_language.openpose_parser import OpenPoseParser
@@ -53,7 +53,7 @@ def create_sessions_from_directory(patient_uuid: str, directory_paths: list[str]
 
             body_language_metrics = [movement_metrics, behavior_metrics, gesture_metrics]
 
-            therapy_progress_score = get_therapy_progress_score(body_language_metrics)
+            autism_characteristic_score = get_autism_characteristic_score(body_language_metrics)
 
             session_date = datetime(2025, 1, 1).date()
             duration = pd.to_timedelta(session_df['timestamp'].max(), unit='s')
@@ -61,7 +61,7 @@ def create_sessions_from_directory(patient_uuid: str, directory_paths: list[str]
                 session_date=session_date,
                 duration=duration,
                 audio_preprocessing_data=None,
-                therapy_progress_score=therapy_progress_score,
+                autism_characteristic_score=autism_characteristic_score,
                 language_metrics=None,
                 behavioral_metrics=None,
                 movement_metrics=movement_metrics,
@@ -154,7 +154,7 @@ def create_csv_from_directory_of_sessions(root_directory_path: str, output_csv_p
             session_obj = Session(
                 session_date=datetime.now().date(),  # Using current date as placeholder
                 duration=pd.to_timedelta(session_df['timestamp'].max(), unit='s'),
-                therapy_progress_score=therapy_progress_score,
+                                autism_characteristic_score=autism_characteristic_score,
                 session_df=session_df,
                 movement_metrics=movement_metrics,
                 repetitive_behavior_metrics=behavior_metrics,

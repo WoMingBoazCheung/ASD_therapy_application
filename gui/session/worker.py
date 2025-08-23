@@ -74,6 +74,7 @@ class Worker(QRunnable):
         super().__init__()
 
         self.patient_uuid = patient_uuid
+        print(patient_uuid)
 
         self.session_date = session_date
         self.file_path = file_path
@@ -217,7 +218,7 @@ class Worker(QRunnable):
                             movement_metrics=movement_metrics,
                             repetitive_behavior_metrics=repetitive_behavior_metrics,
                             gesture_metrics=gesture_metrics,
-                            therapy_progress_score=therapy_progress_score,
+                                                        autism_characteristic_score=autism_characteristic_score,
                         )
                     )
                     break

@@ -8,7 +8,7 @@ from typing import Optional
 import pandas as pd
 
 from metric_collection.language.preprocessing import PResults
-from model.metrics import BehavioralMetrics, GestureMetrics, LanguageMetrics, MovementMetrics, RepetitiveBehaviorMetrics, TherapyProgressionMetrics
+from model.metrics import AutismCharacteristicMetrics, BehavioralMetrics, GestureMetrics, LanguageMetrics, MovementMetrics, RepetitiveBehaviorMetrics
 
 @dataclass
 class Session:
