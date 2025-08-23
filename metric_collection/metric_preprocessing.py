@@ -64,9 +64,9 @@ def preprocess_video(session_id: str, file_path: str, selected_metrics: list, us
 
             body_language_metrics = [movement_metrics, behavior_metrics, gesture_metrics]
 
-            therapy_progress_score = get_autism_characteristic_score(body_language_metrics)
-            if therapy_progress_score:
-                        body_language_metrics.append(autism_characteristic_score)
+            autism_characteristic_score = get_autism_characteristic_score(body_language_metrics)
+            if autism_characteristic_score:
+                body_language_metrics.append(autism_characteristic_score)
         else:
             body_language_metrics = []
 
