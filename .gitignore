@@ -3,7 +3,6 @@ temp
 sample_data
 venv
 csv_output
-saved_models
 
 .DS_Store
 # for the python built-in 'shelve' module database files
